@@ -1,0 +1,15 @@
+# Comfy Dhows Hotel, Kilifi, Kenya
+
+> A small garden hotel two minutes from Mnarani Junction, Kilifi, on the Kenyan coast (south side of Kilifi Creek, off the Mombasa–Malindi road). Pool, breakfast included, free Wi-Fi and secure parking. Garden restaurant serving Swahili coast food, open to visitors.
+
+- Rooms: Garden Room (sleeps 2, king bed), Standard Double (sleeps 2), Family Room (sleeps 4). Rooms from KES 5,000 per night (about US$39), breakfast included.
+- Check-in from 2 pm, check-out by 10 am.
+- Payment: online by M-Pesa, card or Airtel Money (Paystack), or at the hotel by M-Pesa, card or cash.
+- Contact and bookings: WhatsApp +254 716 114 989.
+- Website languages: English, Italiano, Deutsch, Français, Español, Português, 中文.
+
+## Pages
+- [Home](https://comfy-dhows.comfy-dhows-preview.workers.dev/)
+- [Rooms and prices](https://comfy-dhows.comfy-dhows-preview.workers.dev/rooms)
+- [Food menu and table booking](https://comfy-dhows.comfy-dhows-preview.workers.dev/menu)
+- [Book a stay](https://comfy-dhows.comfy-dhows-preview.workers.dev/book)

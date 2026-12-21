@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api/
+
+Sitemap: https://comfy-dhows.comfy-dhows-preview.workers.dev/sitemap.xml

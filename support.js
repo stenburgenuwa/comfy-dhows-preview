@@ -64,6 +64,7 @@
       const vals = c.renderVals();
       const frag = document.createDocumentFragment();
       [...tpl.childNodes].forEach((n) => proc(n, vals, frag));
+      if (window.CDH_TRANSLATE) window.CDH_TRANSLATE(frag);
       host.replaceChildren(frag);
       if (idx >= 0) { const t = host.querySelectorAll(FOC)[idx]; if (t) { t.focus(); if (sel && sel[0] != null) try { t.setSelectionRange(sel[0], sel[1]); } catch (e) {} } }
     };

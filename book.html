@@ -2,15 +2,35 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>Comfy Dhows Hotel – Book your stay</title>
+<title>Book your stay | Comfy Dhows Hotel, Kilifi</title>
 <script>if(/github\.io$/.test(location.hostname))location.replace("https://comfy-dhows.comfy-dhows-preview.workers.dev/"+location.pathname.split("/").pop()+location.search);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<meta name="description" content="Comfy Dhows Hotel: a small garden hotel at Mnarani, Kilifi, on the Kenyan coast.">
+<meta name="description" content="Book a room at Comfy Dhows, Kilifi in three short steps. Pay securely with M-Pesa, card or Airtel Money through Paystack, or pay on arrival.">
+<link rel="canonical" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/book">
+<link rel="alternate" hreflang="en" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/book">
+<link rel="alternate" hreflang="it" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/it/book">
+<link rel="alternate" hreflang="de" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/de/book">
+<link rel="alternate" hreflang="fr" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/fr/book">
+<link rel="alternate" hreflang="es" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/es/book">
+<link rel="alternate" hreflang="pt" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/pt/book">
+<link rel="alternate" hreflang="zh-Hans" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/zh/book">
+<link rel="alternate" hreflang="x-default" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/book">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Comfy Dhows Hotel">
+<meta property="og:title" content="Book your stay | Comfy Dhows Hotel, Kilifi">
+<meta property="og:description" content="Book a room at Comfy Dhows, Kilifi in three short steps. Pay securely with M-Pesa, card or Airtel Money through Paystack, or pay on arrival.">
+<meta property="og:url" content="https://comfy-dhows.comfy-dhows-preview.workers.dev/book">
+<meta property="og:image" content="https://comfy-dhows.comfy-dhows-preview.workers.dev/img/hero.jpg">
+<meta property="og:locale" content="en_GB">
+<meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#1F3A30">
-<script src="support.js"></script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Hotel","name":"Comfy Dhows Hotel","url":"https://comfy-dhows.comfy-dhows-preview.workers.dev/","description":"Small garden hotel at Mnarani Junction, Kilifi, on the Kenyan coast. Pool, breakfast included, free Wi-Fi and parking.","telephone":"+254716114989","image":"https://comfy-dhows.comfy-dhows-preview.workers.dev/img/hero.jpg","address":{"@type":"PostalAddress","streetAddress":"Mnarani Junction, off the Mombasa–Malindi road","addressLocality":"Kilifi","addressRegion":"Kilifi County","addressCountry":"KE"},"priceRange":"KES 5,000–9,500 per night","currenciesAccepted":"KES","paymentAccepted":"M-Pesa, card, cash, Airtel Money","checkinTime":"14:00","checkoutTime":"10:00","amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Free Wi-Fi","value":true},{"@type":"LocationFeatureSpecification","name":"Free parking","value":true},{"@type":"LocationFeatureSpecification","name":"Outdoor pool","value":true},{"@type":"LocationFeatureSpecification","name":"Breakfast included","value":true},{"@type":"LocationFeatureSpecification","name":"Air conditioning","value":true},{"@type":"LocationFeatureSpecification","name":"Garden","value":true}],"hasMap":"https://www.google.com/maps/search/?api=1&query=Mnarani+Junction+Kilifi","containsPlace":{"@type":"Restaurant","name":"Comfy Dhows garden restaurant","servesCuisine":["Swahili","Kenyan","Seafood"],"hasMenu":"https://comfy-dhows.comfy-dhows-preview.workers.dev/menu","acceptsReservations":true}}</script>
+<script src="/i18n.js"></script>
+<script src="/support.js"></script>
 </head>
 <body>
+<noscript><h1>Book your stay | Comfy Dhows Hotel, Kilifi</h1><p>Book a room at Comfy Dhows, Kilifi in three short steps. Pay securely with M-Pesa, card or Airtel Money through Paystack, or pay on arrival.</p><p>WhatsApp +254 716 114 989 · Mnarani Junction, Kilifi, Kenya</p></noscript>
 <x-dc></x-dc>
 <template id="dc-tpl">
 <helmet>
@@ -53,7 +73,7 @@ html.scrolled header.site .logo svg{stroke:#8C6B3E}
 html.scrolled header.site .logo span:first-of-type{font-size:28px !important}
 .logo span:first-of-type{transition:font-size 300ms}
 html.scrolled header.site .nav a{color:#1F1A17}
-html.scrolled header.site button[aria-label="Open menu"]{color:#1F1A17 !important}
+html.scrolled header.site button.hbm{color:#1F1A17 !important}
 .hp{box-sizing:border-box;padding-top:115px}
 @media (max-width:600px){.hp{padding-top:105px}html.scrolled header.site .logo span:first-of-type{font-size:22px !important}html.scrolled header.site .logo span:last-of-type{display:none}}
 #start,[id]{scroll-margin-top:96px}
@@ -76,33 +96,39 @@ html.far .totop{opacity:1;transform:none;pointer-events:auto}
 footer .fl{gap:0 !important}.fl a{display:block;padding:8px 0}
 footer>div:last-child a{display:inline-block;padding:10px 0}
 .usd{display:block;font-size:12px;font-weight:500;color:#6B5F57;letter-spacing:0}
+.lang{position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#FFFFFF;font-size:12px;font-weight:600;letter-spacing:.08em;cursor:pointer;flex:none;margin-left:auto}
+.lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
+.lang:focus-within{outline:2px solid #0E5A69;outline-offset:3px}
+html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
+@media (max-width:600px){.lang{height:40px;padding:0 10px;gap:4px}}
 </style>
 </helmet>
 <div style="background: #FBF6EE; color: #1F1A17; font-family: 'Figtree', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
 
 <section class="hp" aria-label="Book your stay" style="position: relative; height: 380px; background: #1F1A17">
 <div style="position: absolute; inset: 0; overflow: hidden">
-<img src="img/ab8960e259542de9f3dae45fafbb704b.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: center 60%">
+<img src="/img/ab8960e259542de9f3dae45fafbb704b.jpg" alt="" style="width: 100%; height: 100%; object-fit: cover; object-position: center 60%">
 <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(90deg, rgba(20,16,13,0.75) 0%, rgba(20,16,13,0.45) 50%, rgba(20,16,13,0.2) 100%), linear-gradient(180deg, rgba(20,16,13,0.5) 0%, rgba(20,16,13,0) 35%)"></div>
 </div>
 <header class="site" style="position: relative; z-index: 4; max-width: 1320px; margin: 0 auto; padding: 22px clamp(18px, 3vw, 40px); display: flex; align-items: center; justify-content: space-between; gap: 24px">
-<a href="index.html" class="logo" aria-label="Comfy Dhows Hotel, home" style="display: flex; flex-direction: column; align-items: center; color: #FFFFFF; text-decoration: none; line-height: 1; white-space: nowrap">
+<a href="./" class="logo" aria-label="Comfy Dhows Hotel, home" style="display: flex; flex-direction: column; align-items: center; color: #FFFFFF; text-decoration: none; line-height: 1; white-space: nowrap">
 <svg width="56" height="16" viewBox="0 0 56 16" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"><path d="M4 11 C 16 3, 34 2, 52 7"></path><path d="M12 14 C 24 9, 36 8, 46 10"></path></svg>
 <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 36px; letter-spacing: -0.02em; margin-top: 2px">Comfy Dhows</span>
 <span style="font-size: 10px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span>
 </a>
 <nav aria-label="Main" class="nav" style="display: flex; gap: 34px; font-size: 13px; font-weight: 500; letter-spacing: 0.1em">
-<a href="index.html">HOME</a>
-<a href="rooms.html">ROOMS &amp; SUITES</a>
-<a href="menu.html">MENU</a>
-<a href="index.html#experiences">EXPERIENCES</a>
-<a href="index.html#location">LOCATION</a>
+<a href="./">HOME</a>
+<a href="rooms">ROOMS &amp; SUITES</a>
+<a href="menu">MENU</a>
+<a href="./#experiences">EXPERIENCES</a>
+<a href="./#location">LOCATION</a>
 <a href="#contact">CONTACT</a>
 </nav>
-<button type="button" aria-label="Open menu" aria-expanded="{{ menuOpenStr }}" onClick="{{ openMenu }}" style="width: 46px; height: 46px; border: 0; background: none; color: #FFFFFF; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 6.5h18M3 12h18M3 17.5h18"></path></svg></button>
+<label class="lang" data-noi18n><span class="lang-g" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><span class="lang-code" aria-hidden="true">EN</span><select aria-label="Language / Lingua / Sprache / Langue / Idioma / 语言"><option value="en" lang="en">English</option><option value="it" lang="it">Italiano</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="zh" lang="zh-Hans">中文</option></select></label>
+<button type="button" class="hbm" aria-label="Open menu" aria-expanded="{{ menuOpenStr }}" onClick="{{ openMenu }}" style="width: 46px; height: 46px; border: 0; background: none; color: #FFFFFF; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 6.5h18M3 12h18M3 17.5h18"></path></svg></button>
 </header>
 <div style="position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; padding: 40px clamp(20px, 3vw, 40px) 0 clamp(20px, 6.3vw, 91px)">
-<nav aria-label="Breadcrumb" style="margin: 0 0 16px; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; color: #F1EAE0"><a href="index.html" class="bc" style="color: #FFFFFF; text-decoration: none">HOME</a><span aria-hidden="true" style="margin: 0 12px; opacity: 0.7">/</span><span aria-current="page">BOOK YOUR STAY</span></nav>
+<nav aria-label="Breadcrumb" style="margin: 0 0 16px; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; color: #F1EAE0"><a href="./" class="bc" style="color: #FFFFFF; text-decoration: none">HOME</a><span aria-hidden="true" style="margin: 0 12px; opacity: 0.7">/</span><span aria-current="page">BOOK YOUR STAY</span></nav>
 <h1 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(42px, 4.6vw, 64px); line-height: 1.04; letter-spacing: -0.02em; color: #FFFFFF">Book your stay</h1>
 <p style="margin: 14px 0 0; max-width: 460px; font-size: 16px; color: #F1EAE0">Three short steps. Pay securely online with M-Pesa or card, or pay when you arrive.</p>
 </div>
@@ -219,7 +245,7 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 <sc-if value="{{ paid }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 auto 28px; display: inline-block; padding: 10px 16px; background: #E4EEE8; color: #1F3A30; font-size: 14px; font-weight: 600">Paid KES {{ totalText }} · Ref {{ paidRef }} · test mode</p></sc-if>
 <sc-if value="{{ hasBookingRef }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 auto 24px; display: inline-block; padding: 10px 16px; background: #F3EADB; font-size: 14px; font-weight: 600">Booking ref {{ bookingRef }} · pay on arrival</p></sc-if>
 <sc-if value="{{ notPaid }}" hint-placeholder-val="{{ true }}"><a href="{{ doneWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; max-width: 340px; margin: 0 auto 12px; min-height: 52px; border-radius: 2px; background: #1F3A30; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.1em">ALSO MESSAGE US ON WHATSAPP</a></sc-if>
-<a href="index.html" class="bz" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 28px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.14em">BACK TO HOME</a>
+<a href="./" class="bz" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 28px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.14em">BACK TO HOME</a>
 </section>
 </sc-if>
 </div>
@@ -236,10 +262,10 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 <div style="display: flex; justify-content: space-between; gap: 16px; padding: 11px 0; border-top: 1px solid #E6DCCB; border-bottom: 1px solid #E6DCCB"><dt style="color: #6B5F57">Guests</dt><dd style="margin: 0; font-weight: 500">{{ guestsText }}</dd></div>
 </dl>
 <div style="display: flex; justify-content: space-between; align-items: baseline; padding: 16px 0 6px"><span style="font-weight: 600">Estimated total</span><strong style="font-size: 20px; color: #8C6B3E">KES {{ totalText }}</strong></div>
-<p style="margin: -2px 0 10px; font-size: 12px; color: #8F2A10">Demo rates for the payment test. Replace with real prices.</p>
+<p style="margin: -2px 0 10px; font-size: 12px; color: #8F2A10">Prices per room, per night, in Kenya shillings.</p>
 <p style="margin: 0 0 18px; font-size: 13px; color: #6B5F57">Breakfast and parking included. Pay online now, or at the hotel by M-Pesa, card or cash.</p>
 <ul style="margin: 0; padding: 16px 0 0; list-style: none; border-top: 1px solid #E6DCCB; display: flex; flex-direction: column; gap: 8px; font-size: 13px; color: #4E4540">
-<li style="display: flex; gap: 10px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg>Best rate when you book direct</li>
+<li style="display: flex; gap: 10px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg>Book direct with the hotel</li>
 <li style="display: flex; gap: 10px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg>Questions? We reply on WhatsApp</li>
 <li style="display: flex; gap: 10px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg>Questions? WhatsApp <a href="https://wa.me/254716114989" target="_blank" rel="noopener" style="color: #8C6B3E">+254 716 114 989</a></li>
 </ul>
@@ -257,8 +283,8 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 <span style="font-size: 10px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span></div>
 <p style="margin: 20px 0 0; font-size: 14px; line-height: 1.7">Mnarani Junction, Kilifi, Kenya<br>WhatsApp <a href="https://wa.me/254716114989" target="_blank" rel="noopener" style="color: inherit">+254 716 114 989</a></p>
 </div>
-<div style="flex: 1 1 150px"><p style="margin: 0 0 18px; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px"><a href="index.html">Home</a><a href="rooms.html">Rooms &amp; Suites</a><a href="menu.html">Menu</a><a href="index.html#experiences">Experiences</a></p></div>
-<div style="flex: 1 1 170px"><p style="margin: 0 0 18px; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">GUEST INFORMATION</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px"><a href="rooms.html#faq">FAQ</a><a href="rooms.html#faq">House Rules</a><a href="rooms.html#faq">Cancellation Policy</a></p></div>
+<div style="flex: 1 1 150px"><p style="margin: 0 0 18px; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px"><a href="./">Home</a><a href="rooms">Rooms &amp; Suites</a><a href="menu">Menu</a><a href="./#experiences">Experiences</a></p></div>
+<div style="flex: 1 1 170px"><p style="margin: 0 0 18px; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">GUEST INFORMATION</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px"><a href="rooms#faq">FAQ</a><a href="rooms#faq">House Rules</a><a href="rooms#faq">Cancellation Policy</a></p></div>
 </div>
 <div style="max-width: 1120px; margin: 0 auto; padding: 22px 40px 30px; border-top: 1px solid rgba(255,255,255,0.14); display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 32px; font-size: 13px; color: #B9C7BD">
 <span>© 2026 Comfy Dhows Hotel. All Rights Reserved.</span><a href="#contact" style="color: #B9C7BD">Privacy Policy</a><a href="#contact" style="color: #B9C7BD">Terms &amp; Conditions</a>
@@ -268,7 +294,7 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 <a href="#" class="totop" aria-label="Back to top" onClick="{{ toTopClick }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></a>
 <nav class="mbar" aria-label="Quick actions" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; grid-template-columns: 1.35fr 1fr 1fr 1fr; gap: 4px; padding: 8px 8px calc(8px + env(safe-area-inset-bottom)); background: #FFFFFF; border-top: 1px solid #E6DCCB; box-shadow: 0 -8px 24px rgba(31,26,23,0.08)">
 <a href="{{ bookHref }}" class="mp"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a2 2 0 012-2h14a2 2 0 012 2v6M3 18h18M3 21v-3M21 21v-3M6 10V7a2 2 0 012-2h8a2 2 0 012 2v3"></path></svg>Book a room</a>
-<a href="menu.html"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8M5 3v4a2 2 0 004 0V3M7 11v10M17 21V3c-2 0-3.5 2.5-3.5 6s1.5 4 3.5 4"></path></svg>Menu</a>
+<a href="menu"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8M5 3v4a2 2 0 004 0V3M7 11v10M17 21V3c-2 0-3.5 2.5-3.5 6s1.5 4 3.5 4"></path></svg>Menu</a>
 <a href="{{ waHref }}" target="{{ waTarget }}" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"></path></svg>WhatsApp</a>
 <a href="{{ mapHref }}" target="_blank" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>Directions</a>
 </nav>
@@ -283,7 +309,7 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 <button type="button" aria-label="Close" onClick="{{ closeTable }}" style="width: 44px; height: 44px; border: 0; background: #F3EADB; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1F1A17" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
 </div>
 <sc-if value="{{ tableForm }}" hint-placeholder-val="{{ true }}">
-<p style="margin: 4px 0 18px; font-size: 14.5px; color: #6B5F57">Lunch or dinner in the garden. Hotel guests and visitors welcome. <a href="menu.html" style="color: #8C6B3E; font-weight: 600">See the menu and choose dishes →</a></p>
+<p style="margin: 4px 0 18px; font-size: 14.5px; color: #6B5F57">Lunch or dinner in the garden. Hotel guests and visitors welcome. <a href="menu" style="color: #8C6B3E; font-weight: 600">See the menu and choose dishes →</a></p>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Date<input type="date" min="{{ tToday }}" value="{{ tDate }}" onChange="{{ setTDate }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px; background: #FFFFFF"></label>
 <p style="margin: 18px 0 8px; font-size: 13px; font-weight: 600; color: #4E4540">Time</p>
 <div role="group" aria-label="Time" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
@@ -324,11 +350,11 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 <button type="button" aria-label="Close menu" onClick="{{ closeMenu }}" style="width: 48px; height: 48px; border: 0; background: none; color: #FFFFFF; cursor: pointer"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M5 5l14 14M19 5L5 19"></path></svg></button>
 </div>
 <nav aria-label="Menu" style="margin: auto 0; display: flex; flex-direction: column; gap: 8px; padding: 40px 0">
-<a href="index.html" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Home</a>
-<a href="rooms.html" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Rooms &amp; Suites</a>
-<a href="menu.html" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Menu</a>
-<a href="index.html#experiences" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Experiences</a>
-<a href="index.html#location" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Location</a>
+<a href="./" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Home</a>
+<a href="rooms" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Rooms &amp; Suites</a>
+<a href="menu" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Menu</a>
+<a href="./#experiences" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Experiences</a>
+<a href="./#location" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Location</a>
 <a href="#contact" onClick="{{ closeMenu }}" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Contact</a>
 </nav>
 </div>
@@ -398,7 +424,7 @@ class Component extends DCLogic {
     const n = Math.round((new Date(leave) - new Date(arrive)) / 86400000);
     return n > 0 ? n : 0;
   }
-  fmt(d) { return d ? new Date(d + 'T12:00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : 'Not chosen'; }
+  fmt(d) { return d ? new Date(d + 'T12:00:00').toLocaleDateString(window.CDH_LOCALE||'en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : 'Not chosen'; }
   toTop() { setTimeout(() => { const el = document.getElementById('booking-card'); if (!el) return; const r = el.getBoundingClientRect(); if (r.top < 0) el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }, 0); }
   validate() {
     const s = this.state;
@@ -448,7 +474,7 @@ class Component extends DCLogic {
     if (s.adults) p.set('adults', String(s.adults));
     if (s.children != null) p.set('children', String(s.children));
     if (room) p.set('room', room);
-    return 'book.html?' + p.toString();
+    return 'book?' + p.toString();
   }
   quick() {
     const s = this.state;
@@ -457,7 +483,7 @@ class Component extends DCLogic {
     const wa = (t) => WHATSAPP ? 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t) : '#contact';
     const d0 = new Date(); const iso = (d) => d.toISOString().slice(0, 10);
     const tDate = s.tDate || iso(d0);
-    const nice = new Date(tDate + 'T12:00:00').toLocaleDateString('en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
+    const nice = new Date(tDate + 'T12:00:00').toLocaleDateString(window.CDH_LOCALE||'en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
     const summary = nice + ' · ' + (s.tTime || '') + ' · ' + s.tPeople + (s.tPeople === 1 ? ' person' : ' people');
     return {
       toTopClick: (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); },
@@ -491,9 +517,9 @@ class Component extends DCLogic {
     const total = s.adults + s.children;
     const nextDay = (d) => { const x = new Date(d + 'T12:00:00'); x.setDate(x.getDate() + 1); return x.toISOString().slice(0, 10); };
     const roomDefs = [
-      { id: 'garden', name: 'Garden Room', desc: 'King bed, door onto the garden', cap: 2, img: 'img/f0808175559db8e3a134261c9b3ea04e.jpg' },
-      { id: 'standard', name: 'Standard Double', desc: 'Double bed, desk by the window', cap: 2, img: 'img/6d37be6f7d4b93014a46d53815143155.jpg' },
-      { id: 'family', name: 'Family Room', desc: 'Two beds, a fridge and a ceiling fan', cap: 4, img: 'img/e0668e5b0fc05cb6ae3e639976581dec.jpg' }
+      { id: 'garden', name: 'Garden Room', desc: 'King bed, door onto the garden', cap: 2, img: '/img/f0808175559db8e3a134261c9b3ea04e.jpg' },
+      { id: 'standard', name: 'Standard Double', desc: 'Double bed, desk by the window', cap: 2, img: '/img/6d37be6f7d4b93014a46d53815143155.jpg' },
+      { id: 'family', name: 'Family Room', desc: 'Two beds, a fridge and a ceiling fan', cap: 4, img: '/img/e0668e5b0fc05cb6ae3e639976581dec.jpg' }
     ];
     const rooms = roomDefs.map((r) => ({
       ...this.priced(r), selected: s.room === r.id, disabled: total > r.cap,
@@ -535,7 +561,7 @@ class Component extends DCLogic {
       setLeave: set('leave'), setName: set('name'), setPhone: set('phone'), setEmail: set('email'), setNotes: set('notes'),
       error: s.error, hasError: !!s.error,
       arriveText: this.fmt(s.arrive), leaveText: this.fmt(s.leave), nightsText: n ? String(n) : '–',
-      roomName: picked ? picked.name : 'Choose a room', summaryImg: picked ? picked.img : 'img/69f3d0668abd38b51999cb36dc49fad2.jpg',
+      roomName: picked ? picked.name : 'Choose a room', summaryImg: picked ? picked.img : '/img/69f3d0668abd38b51999cb36dc49fad2.jpg',
       firstName: s.name.trim().split(' ')[0] || 'friend',
       doneTitle: (s.paidRef ? 'You’re booked, ' : 'Your request is in, ') + (s.name.trim().split(' ')[0] || 'friend'),
       menuOpen: s.menuOpen, menuOpenStr: s.menuOpen ? 'true' : 'false',
