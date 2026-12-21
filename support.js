@@ -65,7 +65,10 @@
       const frag = document.createDocumentFragment();
       [...tpl.childNodes].forEach((n) => proc(n, vals, frag));
       if (window.CDH_TRANSLATE) window.CDH_TRANSLATE(frag);
+      const keep = 'moveBefore' in Element.prototype ? [...host.querySelectorAll('iframe[data-keep]')] : [], marks = [];
+      frag.querySelectorAll('iframe[data-keep]').forEach((nf) => { const i = keep.findIndex((o) => o.getAttribute('src') === nf.getAttribute('src')); if (i < 0) return; const o = keep.splice(i, 1)[0]; const m = document.createComment('keep'); nf.replaceWith(m); document.body.moveBefore(o, null); marks.push([m, o]); });
       host.replaceChildren(frag);
+      marks.forEach(([m, o]) => { m.parentNode.moveBefore(o, m); m.remove(); });
       if (idx >= 0) { const t = host.querySelectorAll(FOC)[idx]; if (t) { t.focus(); if (sel && sel[0] != null) try { t.setSelectionRange(sel[0], sel[1]); } catch (e) {} } }
     };
     c.__render();

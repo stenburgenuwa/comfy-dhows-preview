@@ -240,7 +240,7 @@ table.subs td,table.subs th{padding:10px 14px;border-bottom:1px solid var(--line
     </article>`;
   }
   function enqCard(e) {
-    const src = e.source === 'manual' ? 'Logged by staff' : 'WhatsApp button on ' + (e.page || 'site');
+    const src = e.source === 'manual' ? 'Logged by staff' : e.source === 'form' ? 'Contact form' : e.source === 'itinerary' ? 'Trip plan from the website' : 'WhatsApp button on ' + (e.page || 'site');
     return `<article class="card">
       <div><div class="who">${esc(e.name || (e.source === 'manual' ? 'Guest' : 'Website visitor'))}</div>
         <div class="meta"><span>${esc(src)}</span><span>${fmtT(e.created_at)}</span>${e.phone ? `<span><a href="${wa(e.phone)}" target="_blank" rel="noopener">${esc(e.phone)}</a></span>` : ''}</div></div>

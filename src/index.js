@@ -196,8 +196,11 @@ async function createEnquiry(req, env) {
   const d = await readJson(req, 4000);
   const message = str(d.message, 1500);
   if (!message) return json({ ok: true });
+  const source = ["manual", "form", "itinerary"].includes(d.source) ? d.source : "whatsapp";
+  const named = source === "form" || source === "itinerary";
+  if (named && (!str(d.name, 120) || str(d.phone, 40).replace(/\D/g, "").length < 9)) return bad("Add your name and a phone or WhatsApp number.");
   await env.DB.prepare("INSERT INTO enquiries (source, page, name, phone, message, status, created_at, updated_at) VALUES (?,?,?,?,?,'new',?,?)")
-    .bind(d.source === "manual" ? "manual" : "whatsapp", str(d.page, 60), "", "", message, now(), now()).run();
+    .bind(source, str(d.page, 60), named ? str(d.name, 120) : "", named ? str(d.phone, 40) : "", message, now(), now()).run();
   return json({ ok: true });
 }
 
