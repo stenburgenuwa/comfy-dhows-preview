@@ -1,0 +1,1 @@
+ALTER TABLE tables ADD COLUMN meals TEXT;

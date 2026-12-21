@@ -223,12 +223,19 @@ table.subs td,table.subs th{padding:10px 14px;border-bottom:1px solid var(--line
       <div class="acts">${sel('booking', b.ref, b.status, B_ST)}${note('booking', b.ref, b.staff_note)}<span class="meta" style="font-size:12px">Booked ${fmtT(b.created_at)}</span></div>
     </article>`;
   }
+  function mealsBlock(raw) {
+    let m = []; try { m = JSON.parse(raw || '[]') || []; } catch (e) {}
+    if (!m.length) return '';
+    const tot = m.reduce((a, x) => a + x.qty * x.price, 0);
+    return `<div class="msg"><strong>Dishes ordered:</strong> ${m.map((x) => esc(x.qty + ' × ' + x.name)).join(', ')}<br><span style="color:var(--muted)">About ${KES(tot)}, to pay at the hotel</span></div>`;
+  }
   function tableCard(t) {
     return `<article class="card">
       <div><div class="who">${esc(t.name)}<span class="ref">${esc(t.ref)}</span></div>
         <div class="meta"><span>${fmtD(t.date)} at ${esc(t.time)}</span><span>${t.people} ${t.people === 1 ? 'person' : 'people'}</span></div>
         <div class="meta"><span><a href="tel:${esc(t.phone)}">${esc(t.phone)}</a></span><span><a href="${wa(t.phone, 'Hello ' + t.name.split(' ')[0] + ', this is Comfy Dhows about your table on ' + fmtD(t.date) + ' at ' + t.time + '.')}" target="_blank" rel="noopener">WhatsApp</a></span></div></div>
       <div class="right">${badge(t.status)}</div>
+      ${mealsBlock(t.meals)}
       <div class="acts">${sel('table', t.ref, t.status, T_ST)}${note('table', t.ref, t.staff_note)}<span class="meta" style="font-size:12px">Sent ${fmtT(t.created_at)}</span></div>
     </article>`;
   }

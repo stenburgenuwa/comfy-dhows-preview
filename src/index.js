@@ -182,9 +182,13 @@ async function createTable(req, env) {
   if (!isDate(date) || date < today()) return bad("Check the date.");
   if (!/^\d{2}:\d{2}$/.test(time)) return bad("Pick a time.");
   if (!name || digits(phone).length < 9) return bad("Add your name and phone.");
+  // Dishes picked on the menu page: a pre-order request, paid at the hotel. Kept short and plain.
+  const meals = (Array.isArray(d.meals) ? d.meals : []).slice(0, 30).map((m) => ({
+    name: str(m && m.name, 80), qty: Math.max(1, Math.min(20, parseInt(m && m.qty, 10) || 1)), price: Math.max(0, Math.min(100000, parseInt(m && m.price, 10) || 0)),
+  })).filter((m) => m.name);
   const ref = makeRef("TBL");
-  await env.DB.prepare("INSERT INTO tables (ref, date, time, people, name, phone, status, created_at, updated_at) VALUES (?,?,?,?,?,?,'new',?,?)")
-    .bind(ref, date, time, people, name, phone, now(), now()).run();
+  await env.DB.prepare("INSERT INTO tables (ref, date, time, people, name, phone, status, meals, created_at, updated_at) VALUES (?,?,?,?,?,?,'new',?,?,?)")
+    .bind(ref, date, time, people, name, phone, meals.length ? JSON.stringify(meals) : null, now(), now()).run();
   return json({ ref });
 }
 
