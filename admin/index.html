@@ -78,6 +78,14 @@ input.search{padding:10px 12px;border:1px solid var(--line-2);background:#fff;mi
 .card .acts{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;padding-top:12px;border-top:1px solid var(--line)}
 .card .acts select{padding:8px 10px;border:1px solid var(--line-2);background:#fff;border-radius:2px;min-height:36px}
 .card .acts .note{flex:1;min-width:180px;padding:8px 10px;border:1px solid var(--line-2);border-radius:2px;min-height:36px}
+.tcard{grid-template-columns:auto minmax(0,1fr) auto}
+.tcard .msg,.tcard .acts{grid-column:1/-1}
+.when{grid-row:span 1;display:flex;flex-direction:column;align-items:flex-start;gap:2px;min-width:132px;padding:10px 14px;background:var(--sand);border-left:4px solid var(--bronze)}
+.when .ml{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--muted)}
+.when .tm{font-size:26px;font-weight:700;line-height:1.1;color:var(--ink)}
+.when .dt{font-size:13px;color:#4E4540}
+.when .due{margin-top:4px;padding:2px 8px;border-radius:999px;background:#1F3A30;color:#fff;font-size:11px;font-weight:700;letter-spacing:.06em}
+.m-breakfast{border-left-color:#C8902E}.m-lunch{border-left-color:#2F6B5A}.m-dinner{border-left-color:#1F1A17}
 .card .msg{grid-column:1/-1;background:var(--sand);padding:10px 12px;font-size:14px;white-space:pre-wrap;word-break:break-word}
 .card .gnote{grid-column:1/-1;font-size:14px;color:#4E4540}
 .st-paid,.st-confirmed,.st-checked_in,.st-seated,.st-replied{background:#E3F0E8;color:var(--green)}
@@ -102,6 +110,7 @@ table.subs td,table.subs th{padding:10px 14px;border-bottom:1px solid var(--line
   .top .brand{font-size:19px}.top .mode{order:3}.top .in{gap:10px}.top .btn.sm{min-height:34px;padding:6px 10px}
   .two{grid-template-columns:1fr}
   .card{grid-template-columns:minmax(0,1fr);padding:14px}
+  .when{flex-direction:row;flex-wrap:wrap;align-items:baseline;gap:4px 10px}
   .card .acts select{flex:1 1 100%}
   .card .acts .note{min-width:0;flex:1 1 100%}
   .card .meta{overflow-wrap:anywhere}
@@ -229,14 +238,36 @@ table.subs td,table.subs th{padding:10px 14px;border-bottom:1px solid var(--line
     const tot = m.reduce((a, x) => a + x.qty * x.price, 0);
     return `<div class="msg"><strong>Dishes ordered:</strong> ${m.map((x) => esc(x.qty + ' × ' + x.name)).join(', ')}<br><span style="color:var(--muted)">About ${KES(tot)}, to pay at the hotel</span></div>`;
   }
+  const mealOf = (tm) => { const h = +tm.slice(0, 2) + +tm.slice(3, 5) / 60; return h < 11 ? 'Breakfast' : h < 16.5 ? 'Lunch' : 'Dinner'; };
+  const t12 = (tm) => { let h = +tm.slice(0, 2); const m = tm.slice(3, 5), ap = h >= 12 ? 'pm' : 'am'; h = h % 12 || 12; return h + ':' + m + ' ' + ap; };
+  function dueText(date, tm) {
+    const td = D.today;
+    if (date < td) return '';
+    if (date === td) {
+      const n = new Date(), mins = (+tm.slice(0, 2) * 60 + +tm.slice(3, 5)) - (n.getHours() * 60 + n.getMinutes());
+      if (mins < -30) return 'Today, earlier';
+      if (mins <= 0) return 'Due now';
+      return mins < 90 ? 'In ' + mins + ' min' : 'Today';
+    }
+    return date === addD(td, 1) ? 'Tomorrow' : '';
+  }
   function tableCard(t) {
-    return `<article class="card">
+    const meal = mealOf(t.time), first = t.name.split(' ')[0], when = fmtD(t.date) + ' at ' + t12(t.time), due = dueText(t.date, t.time);
+    let dishes = []; try { dishes = JSON.parse(t.meals || '[]') || []; } catch (e) {}
+    const dishText = dishes.length ? ' We will have your order ready: ' + dishes.map((x) => x.qty + ' x ' + x.name).join(', ') + '.' : '';
+    const confirm = 'Hello ' + first + ', your table for ' + t.people + ' at Comfy Dhows is confirmed for ' + meal.toLowerCase() + ' on ' + when + '.' + dishText + ' See you then!';
+    const ready = 'Hello ' + first + ', your ' + (dishes.length ? 'meal' : 'table') + ' is ready at Comfy Dhows. We are waiting for you in the garden.';
+    return `<article class="card tcard">
+      <div class="when m-${meal.toLowerCase()}"><span class="ml">${meal}</span><span class="tm">${t12(t.time)}</span><span class="dt">${fmtD(t.date)}</span>${due ? `<span class="due">${due}</span>` : ''}</div>
       <div><div class="who">${esc(t.name)}<span class="ref">${esc(t.ref)}</span></div>
-        <div class="meta"><span>${fmtD(t.date)} at ${esc(t.time)}</span><span>${t.people} ${t.people === 1 ? 'person' : 'people'}</span></div>
-        <div class="meta"><span><a href="tel:${esc(t.phone)}">${esc(t.phone)}</a></span><span><a href="${wa(t.phone, 'Hello ' + t.name.split(' ')[0] + ', this is Comfy Dhows about your table on ' + fmtD(t.date) + ' at ' + t.time + '.')}" target="_blank" rel="noopener">WhatsApp</a></span></div></div>
+        <div class="meta"><span>${t.people} ${t.people === 1 ? 'person' : 'people'}</span><span><a href="tel:${esc(t.phone)}">${esc(t.phone)}</a></span><span>Sent ${fmtT(t.created_at)}</span></div></div>
       <div class="right">${badge(t.status)}</div>
       ${mealsBlock(t.meals)}
-      <div class="acts">${sel('table', t.ref, t.status, T_ST)}${note('table', t.ref, t.staff_note)}<span class="meta" style="font-size:12px">Sent ${fmtT(t.created_at)}</span></div>
+      <div class="acts">
+        <a class="btn sm" href="${wa(t.phone, confirm)}" target="_blank" rel="noopener">WHATSAPP: CONFIRM TABLE</a>
+        <a class="btn sm" href="${wa(t.phone, ready)}" target="_blank" rel="noopener">WHATSAPP: ${dishes.length ? 'MEAL' : 'TABLE'} IS READY</a>
+        <a class="btn sm ghost" href="${wa(t.phone, 'Hello ' + first + ', this is Comfy Dhows about your table on ' + when + '.')}" target="_blank" rel="noopener">OTHER MESSAGE</a>
+        ${sel('table', t.ref, t.status, T_ST)}${note('table', t.ref, t.staff_note)}</div>
     </article>`;
   }
   function enqCard(e) {

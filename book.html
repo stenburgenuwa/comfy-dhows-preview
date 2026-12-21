@@ -101,7 +101,16 @@ html.far .totop{opacity:1;transform:none;pointer-events:auto}
 footer .fl{gap:0 !important}.fl a{display:block;padding:8px 0}
 footer>div:last-child a{display:inline-block;padding:10px 0}
 .usd{display:block;font-size:13.5px;font-weight:500;color:#6B5F57;letter-spacing:0}
-@media (max-width:600px){ol[aria-label="Booking steps"] li{white-space:nowrap}ol[aria-label="Booking steps"] li:not([aria-current="step"]){font-size:0 !important;gap:0 !important}.rprice strong{margin:0 6px}.rprice .usd{display:inline !important}}
+@media (max-width:600px){ol[aria-label="Booking steps"]{flex-wrap:nowrap !important}ol[aria-label="Booking steps"] li{white-space:nowrap;flex:none}ol[aria-label="Booking steps"] li .slab{width:auto !important;height:auto !important;border:0 !important;background:none !important}ol[aria-label="Booking steps"] li:not([aria-current="step"]){font-size:0 !important;gap:0 !important}.rprice strong{margin:0 6px}.rprice .usd{display:inline !important}}
+@media (max-width:820px){
+.stepnav{position:fixed;left:0;right:0;bottom:0;z-index:45;margin:0 !important;padding:10px 14px calc(10px + env(safe-area-inset-bottom)) !important;background:#FFFFFF;border-top:1px solid #E6DCCB !important;box-shadow:0 -8px 24px rgba(31,26,23,.12);flex-wrap:nowrap !important;gap:10px !important}
+.stepnav>span:empty{display:none}
+.stepnav>button:not(.bz){flex:none;min-height:52px !important;padding:0 16px !important;border:1px solid #CDBFA9 !important;border-radius:2px;background:#FFFFFF !important}
+.stepnav .bz{flex:1 1 auto;min-height:52px;padding:0 16px !important;white-space:nowrap}
+body:has(.stepnav) .mbar{display:none !important}
+body:has(.stepnav) footer{padding-bottom:96px}
+body:has(.stepnav) .totop{bottom:92px}
+}
 .lang{position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#FFFFFF;font-size:12px;font-weight:600;letter-spacing:.08em;cursor:pointer;flex:none;margin-left:auto}
 .lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
 .lang:focus-within{outline:2px solid #0E5A69;outline-offset:3px}
@@ -228,7 +237,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </sc-if>
 
 <sc-if value="{{ notDone }}" hint-placeholder-val="{{ true }}">
-<div style="margin-top: 32px; padding-top: 24px; border-top: 1px solid #E6DCCB; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
+<div class="stepnav" style="margin-top: 32px; padding-top: 24px; border-top: 1px solid #E6DCCB; display: flex; flex-wrap: wrap; gap: 16px; align-items: center; justify-content: space-between">
 <sc-if value="{{ canBack }}" hint-placeholder-val="{{ false }}"><button type="button" onClick="{{ back }}" style="min-height: 48px; padding: 0 4px; border: 0; background: none; color: #1F1A17; font: inherit; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">← BACK</button></sc-if>
 <sc-if value="{{ isStep1 }}" hint-placeholder-val="{{ true }}"><span></span></sc-if>
 <button type="button" class="bz" onClick="{{ next }}" disabled="{{ paying }}" style="min-height: 52px; padding: 0 32px; border: 0; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">{{ nextLabel }}</button>
