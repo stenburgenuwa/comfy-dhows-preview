@@ -115,6 +115,7 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 .cinfo span{font-size:17px}
 @media (max-width:900px){.cgrid{grid-template-columns:1fr !important;gap:36px !important}}
 @media (max-width:600px){.ccard{padding:24px 18px !important}}
+@media (min-width:901px){.cgrid{align-items:stretch !important}.caside{display:flex;flex-direction:column}.cmap{flex:1 1 auto;min-height:260px;height:auto !important}.cdir{margin-top:14px !important;justify-content:center;min-height:52px !important;border:1.5px solid #8C6B3E;border-radius:2px;color:#74572F !important}.cdir:hover{background:#8C6B3E;color:#FFFFFF !important}}
 .lang{position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#FFFFFF;font-size:12px;font-weight:600;letter-spacing:.08em;cursor:pointer;flex:none;margin-left:auto}
 .lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
 .lang:focus-within{outline:2px solid #0E5A69;outline-offset:3px}
@@ -190,7 +191,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </div>
 </sc-if>
 </div>
-<aside aria-labelledby="h-details">
+<aside aria-labelledby="h-details" class="caside">
 <h2 id="h-details" style="margin: 0 0 18px; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 28px">Contact details</h2>
 <ul class="cinfo">
 <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"></path></svg><div><strong>WhatsApp</strong><a href="https://wa.me/254716114989" target="_blank" rel="noopener">+254 716 114 989</a></div></li>
@@ -198,8 +199,8 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><div><strong>Address</strong><span>Mnarani Junction, off the Mombasa–Malindi road, Kilifi, Kenya</span></div></li>
 <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><div><strong>Replies</strong><span>Every day, usually within a few hours</span></div></li>
 </ul>
-<iframe data-keep title="Map: Comfy Dhows Hotel at Mnarani, Kilifi" src="https://maps.google.com/maps?q=-3.6424376,39.8500443&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="display: block; width: 100%; height: 240px; margin-top: 22px; border: 0; background: #EFE6D6"></iframe>
-<a href="directions" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; color: #8C6B3E; font-weight: 700; font-size: 15.5px; letter-spacing: 0.06em; text-decoration: none">GET DIRECTIONS →</a>
+<iframe data-keep title="Map: Comfy Dhows Hotel at Mnarani, Kilifi" src="https://maps.google.com/maps?q=-3.6424376,39.8500443&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="cmap" style="display: block; width: 100%; height: 240px; margin-top: 22px; border: 0; background: #EFE6D6"></iframe>
+<a href="directions" class="cdir" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; color: #8C6B3E; font-weight: 700; font-size: 15.5px; letter-spacing: 0.06em; text-decoration: none">GET DIRECTIONS →</a>
 </aside>
 </div>
 </section>

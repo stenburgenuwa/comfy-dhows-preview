@@ -142,6 +142,11 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 .tlist img{width:56px;height:56px;object-fit:cover;border-radius:4px;flex:none}
 .tlist div{flex:1;min-width:0}.tlist strong{display:block;font-size:17px}.tlist span{font-size:15px;color:#6B5F57}
 .tlist button{flex:none;width:44px;height:44px;border:0;border-radius:999px;background:#F3EADB;cursor:pointer;font-size:19px}
+.vbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid #8C6B3E;border-radius:2px;background:#FBF6EE;color:#74572F;font-size:13.5px;font-weight:700;letter-spacing:.12em;white-space:nowrap;transition:background .2s,color .2s}
+.vbtn span{transition:transform .2s}
+.card:hover .vbtn,.card:focus-visible .vbtn{background:#8C6B3E;color:#FFFFFF}.card:hover .vbtn span{transform:translateX(3px)}
+@media (min-width:1024px){.glance li>span>span,.glance strong{white-space:nowrap}.glance{grid-template-columns:repeat(2,auto) !important;justify-content:space-around;max-width:900px !important}}
+@media (min-width:1280px){.glance{grid-template-columns:repeat(4,auto) !important;justify-content:space-between;column-gap:18px !important;max-width:1220px !important}.glance li{gap:12px !important}.glance svg{width:30px;height:30px}.glance strong{font-size:16.5px !important}.glance li>span>span{font-size:15px !important}}
 .lang{position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#FFFFFF;font-size:12px;font-weight:600;letter-spacing:.08em;cursor:pointer;flex:none;margin-left:auto}
 .lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
 .lang:focus-within{outline:2px solid #0E5A69;outline-offset:3px}
@@ -231,7 +236,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 
 <main id="start">
 <section class="first" aria-label="At a glance" style="padding: 104px 40px 0">
-<ul style="max-width: 1120px; margin: 0 auto; padding: 0 0 56px; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px 28px; border-bottom: 1px solid #E6DCCB">
+<ul class="glance" style="max-width: 1120px; margin: 0 auto; padding: 0 0 56px; list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 24px 28px; border-bottom: 1px solid #E6DCCB">
 <li style="display: flex; gap: 16px; align-items: flex-start"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><span><strong style="display: block; font-size: 17px; font-weight: 600">2 minutes from Mnarani</strong><span style="font-size: 16px; color: #6B5F57">Off the Mombasa–Malindi road</span></span></li>
 <li style="display: flex; gap: 16px; align-items: flex-start"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M4 11h13v3a6 6 0 01-6 6H10a6 6 0 01-6-6z"></path><path d="M17 12h1.5a2.5 2.5 0 010 5H16M8 3c0 2 1.5 2 1.5 4M12 3c0 2 1.5 2 1.5 4"></path></svg><span><strong style="display: block; font-size: 17px; font-weight: 600">Breakfast included</strong><span style="font-size: 16px; color: #6B5F57">Home-cooked, in the garden</span></span></li>
 <li style="display: flex; gap: 16px; align-items: flex-start"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" style="flex: none"><path d="M3 9.5a13 13 0 0118 0M6 13a8.5 8.5 0 0112 0M9 16.5a4 4 0 016 0"></path><circle cx="12" cy="19.5" r="0.8" fill="#8C6B3E"></circle></svg><span><strong style="display: block; font-size: 17px; font-weight: 600">Free Wi-Fi &amp; parking</strong><span style="font-size: 16px; color: #6B5F57">For road trips and remote work</span></span></li>
@@ -274,7 +279,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <span style="display: block; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.2">{{ r.name }}</span>
 <span style="display: block; margin: 6px 0 14px; font-size: 15.5px; color: #6B5F57">{{ r.specs }}</span>
 <span style="display: block; margin: 0 0 22px; font-size: 17px; line-height: 1.65; color: #4E4540">{{ r.desc }}</span>
-<span style="margin-top: auto; padding-top: 18px; border-top: 1px solid #E6DCCB; display: flex; justify-content: space-between; align-items: baseline; gap: 12px"><span style="font-size: 15.5px; color: #6B5F57">From <strong style="font-size: 19px; font-weight: 600; color: #1F1A17">KES {{ r.price }}</strong> / night<span class="usd">≈ US${{ r.usd }} a night</span></span><span style="font-size: 14.5px; font-weight: 600; letter-spacing: 0.1em; color: #8C6B3E; white-space: nowrap">VIEW ROOM →</span></span>
+<span style="margin-top: auto; padding-top: 18px; border-top: 1px solid #E6DCCB; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px 12px"><span style="font-size: 15.5px; color: #6B5F57; white-space: nowrap">From <strong style="font-size: 19px; font-weight: 600; color: #1F1A17">KES {{ r.price }}</strong> / night<span class="usd">≈ US${{ r.usd }} a night</span></span><span class="vbtn">VIEW ROOM <span aria-hidden="true">→</span></span></span>
 </span></a>
 </sc-for>
 </div>
