@@ -56,9 +56,9 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 h1,h2,h3{text-wrap:balance}
 
 .mbar{display:none}
-.mbar a,.mbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border:0;background:none;font:inherit;font-size:11.5px;font-weight:600;letter-spacing:0.02em;color:#1F1A17;text-decoration:none;cursor:pointer;border-radius:10px;white-space:nowrap}
+.mbar a,.mbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border:0;background:none;font:inherit;font-size:13px;font-weight:600;letter-spacing:0.02em;color:#1F1A17;text-decoration:none;cursor:pointer;border-radius:10px;white-space:nowrap}
 .mbar .mp{background:#8C6B3E;color:#FFFFFF}
-.chip{min-height:44px;padding:0 4px;border-radius:999px;border:1px solid #CDBFA9;font:inherit;font-size:15px;font-weight:500;cursor:pointer}
+.chip{min-height:44px;padding:0 4px;border-radius:999px;border:1px solid #CDBFA9;font:inherit;font-size:16.5px;font-weight:500;cursor:pointer}
 .sheet{position:fixed;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;background:#FFFFFF;border-radius:18px 18px 0 0;padding:10px 22px calc(24px + env(safe-area-inset-bottom));box-shadow:0 -20px 50px rgba(31,26,23,0.25)}
 @media (min-width:821px){.sheet{left:50%;right:auto;bottom:auto;top:50%;width:460px;transform:translate(-50%,-50%);border-radius:4px;padding:28px 32px 32px}.grab{display:none}}
 @media (max-width:820px){.mbar{display:grid !important}.bn{display:none !important}footer{padding-bottom:84px}}
@@ -78,7 +78,7 @@ html.scrolled header.site button.hbm{color:#1F1A17 !important}
 @media (max-width:600px){.hp{padding-top:105px}html.scrolled header.site .logo span:first-of-type{font-size:22px !important}html.scrolled header.site .logo span:last-of-type{display:none}}
 #start,[id]{scroll-margin-top:96px}
 /* scroll cue */
-.cue{position:absolute;left:50%;bottom:66px;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:10px;color:rgba(255,255,255,.82);text-decoration:none;font-size:10px;font-weight:600;letter-spacing:.32em;padding-left:.32em;transition:opacity 400ms,color 200ms}
+.cue{position:absolute;left:50%;bottom:66px;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:10px;color:rgba(255,255,255,.82);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.32em;padding-left:.32em;transition:opacity 400ms,color 200ms}
 .cue:hover{color:#FFFFFF}
 .cue i{position:relative;display:block;width:22px;height:34px;border:1.5px solid rgba(255,255,255,.75);border-radius:12px}
 .cue i svg{display:none}
@@ -100,19 +100,19 @@ html.far .totop{opacity:1;transform:none;pointer-events:auto}
 .bc{display:inline-block;padding:12px 0}
 footer .fl{gap:0 !important}.fl a{display:block;padding:8px 0}
 footer>div:last-child a{display:inline-block;padding:10px 0}
-.usd{display:block;font-size:12px;font-weight:500;color:#6B5F57;letter-spacing:0}
+.usd{display:block;font-size:13.5px;font-weight:500;color:#6B5F57;letter-spacing:0}
 .phero{display:flex;flex-direction:column}
 @media (max-width:820px){.phero{height:auto !important;padding-bottom:40px}}
 .topics{display:flex;flex-wrap:wrap;gap:8px}
-.topic{min-height:44px;padding:0 16px;border:1px solid #CDBFA9;border-radius:999px;background:#FFFFFF;color:#1F1A17;font:inherit;font-size:14px;font-weight:600;cursor:pointer}
+.topic{min-height:44px;padding:0 16px;border:1px solid #CDBFA9;border-radius:999px;background:#FFFFFF;color:#1F1A17;font:inherit;font-size:15.5px;font-weight:600;cursor:pointer}
 .topic[aria-pressed="true"]{background:#1F3A30;border-color:#1F3A30;color:#FFFFFF}
 .cinfo{list-style:none;margin:0;padding:0}
 .cinfo li{display:flex;gap:14px;align-items:flex-start;padding:14px 0;border-top:1px solid #E6DCCB}
 .cinfo li:last-child{border-bottom:1px solid #E6DCCB}
 .cinfo svg{flex:none;margin-top:2px}
-.cinfo strong{display:block;font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#6B5F57}
-.cinfo a{color:#1F1A17;font-size:17px;font-weight:600;text-decoration:none}.cinfo a:hover{color:#8C6B3E}
-.cinfo span{font-size:15.5px}
+.cinfo strong{display:block;font-size:13.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#6B5F57}
+.cinfo a{color:#1F1A17;font-size:18px;font-weight:600;text-decoration:none}.cinfo a:hover{color:#8C6B3E}
+.cinfo span{font-size:17px}
 @media (max-width:900px){.cgrid{grid-template-columns:1fr !important;gap:36px !important}}
 @media (max-width:600px){.ccard{padding:24px 18px !important}}
 .lang{position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#FFFFFF;font-size:12px;font-weight:600;letter-spacing:.08em;cursor:pointer;flex:none;margin-left:auto}
@@ -121,8 +121,8 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 @media (max-width:600px){.lang{height:40px;padding:0 10px;gap:4px}}
 </style>
-</helmet>
-<div style="background: #FBF6EE; color: #1F1A17; font-family: 'Figtree', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+<!-- type-scale-2 --></helmet>
+<div style="background: #FBF6EE; color: #1F1A17; font-family: 'Figtree', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 
 <section class="hp phero" aria-label="Contact" style="position: relative; height: 420px; background: #1F1A17">
 <div style="position: absolute; inset: 0; overflow: hidden">
@@ -133,9 +133,9 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <a href="./" class="logo" aria-label="Comfy Dhows Hotel, home" style="display: flex; flex-direction: column; align-items: center; color: #FFFFFF; text-decoration: none; line-height: 1; white-space: nowrap">
 <svg width="56" height="16" viewBox="0 0 56 16" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"><path d="M4 11 C 16 3, 34 2, 52 7"></path><path d="M12 14 C 24 9, 36 8, 46 10"></path></svg>
 <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 36px; letter-spacing: -0.02em; margin-top: 2px">Comfy Dhows</span>
-<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span>
+<span style="font-size: 12px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span>
 </a>
-<nav aria-label="Main" class="nav" style="display: flex; gap: 34px; font-size: 13px; font-weight: 500; letter-spacing: 0.1em">
+<nav aria-label="Main" class="nav" style="display: flex; gap: 34px; font-size: 14.5px; font-weight: 500; letter-spacing: 0.1em">
 <a href="./">HOME</a>
 <a href="rooms">ROOMS &amp; SUITES</a>
 <a href="menu">MENU</a>
@@ -144,15 +144,15 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <a href="contact" aria-current="page">CONTACT</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 18px">
-<a href="book" class="bz bn" style="display: inline-flex; align-items: center; white-space: nowrap; min-height: 46px; padding: 0 26px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.14em">BOOK NOW</a>
+<a href="book" class="bz bn" style="display: inline-flex; align-items: center; white-space: nowrap; min-height: 46px; padding: 0 26px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em">BOOK NOW</a>
 <label class="lang" data-noi18n><span class="lang-g" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><span class="lang-code" aria-hidden="true">EN</span><select aria-label="Language / Lingua / Sprache / Langue / Idioma / 语言"><option value="en" lang="en">English</option><option value="it" lang="it">Italiano</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="zh" lang="zh-Hans">中文</option></select></label>
 <button type="button" class="hbm" aria-label="Open menu" aria-expanded="{{ menuOpenStr }}" onClick="{{ openMenu }}" style="width: 46px; height: 46px; border: 0; background: none; color: #FFFFFF; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 6.5h18M3 12h18M3 17.5h18"></path></svg></button>
 </div>
 </header>
 <div style="position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; padding: 48px clamp(20px, 3vw, 40px) 0 clamp(20px, 6.3vw, 91px)">
-<nav aria-label="Breadcrumb" class="rise" style="margin: 0 0 14px; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; color: #F1EAE0"><a href="./" class="bc" style="color: #FFFFFF; text-decoration: none">HOME</a><span aria-hidden="true" style="margin: 0 12px; opacity: 0.7">/</span><span aria-current="page">CONTACT</span></nav>
+<nav aria-label="Breadcrumb" class="rise" style="margin: 0 0 14px; font-size: 13.5px; font-weight: 500; letter-spacing: 0.2em; color: #F1EAE0"><a href="./" class="bc" style="color: #FFFFFF; text-decoration: none">HOME</a><span aria-hidden="true" style="margin: 0 12px; opacity: 0.7">/</span><span aria-current="page">CONTACT</span></nav>
 <h1 class="rise2" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(42px, 5vw, 68px); line-height: 1.04; letter-spacing: -0.02em; color: #FFFFFF">Get in touch</h1>
-<p class="rise2" style="margin: 16px 0 0; max-width: 520px; font-size: 17px; line-height: 1.6; color: #F1EAE0">Questions about rooms, tables, trips or transfers? Send a message and we’ll reply within a few hours.</p>
+<p class="rise2" style="margin: 16px 0 0; max-width: 520px; font-size: 18px; line-height: 1.6; color: #F1EAE0">Questions about rooms, tables, trips or transfers? Send a message and we’ll reply within a few hours.</p>
 </div>
 </section>
 
@@ -162,30 +162,30 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <div class="ccard" style="background: #FFFFFF; border: 1px solid #E6DCCB; padding: 36px">
 <sc-if value="{{ cForm }}" hint-placeholder-val="{{ true }}">
 <h2 id="h-form" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 32px; line-height: 1.15">Send us a message</h2>
-<p style="margin: 8px 0 22px; font-size: 15px; color: #6B5F57">We reply within a few hours, every day.</p>
-<p id="l-topic" style="margin: 0 0 10px; font-size: 13px; font-weight: 600; color: #4E4540">What is it about?</p>
+<p style="margin: 8px 0 22px; font-size: 16.5px; color: #6B5F57">We reply within a few hours, every day.</p>
+<p id="l-topic" style="margin: 0 0 10px; font-size: 14.5px; font-weight: 600; color: #4E4540">What is it about?</p>
 <div role="group" aria-labelledby="l-topic" class="topics">
 <sc-for list="{{ topics }}" as="t" hint-placeholder-count="5"><button type="button" class="topic" aria-pressed="{{ t.pressed }}" onClick="{{ t.pick }}">{{ t.label }}</button></sc-for>
 </div>
 <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 20px">
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" value="{{ cName }}" onChange="{{ setCName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px; background: #FFFFFF"></label>
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ cPhone }}" onChange="{{ setCPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px; background: #FFFFFF"></label>
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Email (optional)<input type="text" inputmode="email" autocomplete="email" value="{{ cEmail }}" onChange="{{ setCEmail }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px; background: #FFFFFF"></label>
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Dates (optional)<input type="text" placeholder="e.g. 28–30 Dec" value="{{ cDates }}" onChange="{{ setCDates }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px; background: #FFFFFF"></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" value="{{ cName }}" onChange="{{ setCName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ cPhone }}" onChange="{{ setCPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Email (optional)<input type="text" inputmode="email" autocomplete="email" value="{{ cEmail }}" onChange="{{ setCEmail }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
+<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Dates (optional)<input type="text" placeholder="e.g. 28–30 Dec" value="{{ cDates }}" onChange="{{ setCDates }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
 </div>
-<label style="margin-top: 14px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Your message<textarea rows="5" onChange="{{ setCMsg }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px; background: #FFFFFF; padding: 12px 14px; resize: vertical">{{ cMsg }}</textarea></label>
-<sc-if value="{{ hasCErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 14px">{{ cErr }}</p></sc-if>
-<button type="button" class="bz" onClick="{{ sendContact }}" disabled="{{ cBusy }}" style="margin-top: 20px; width: 100%; min-height: 56px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 700; letter-spacing: 0.1em; cursor: pointer">{{ cBtn }}</button>
-<p style="margin: 12px 0 0; font-size: 13px; color: #6B5F57">We only use your details to reply to you.</p>
+<label style="margin-top: 14px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Your message<textarea rows="5" onChange="{{ setCMsg }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF; padding: 12px 14px; resize: vertical">{{ cMsg }}</textarea></label>
+<sc-if value="{{ hasCErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 15.5px">{{ cErr }}</p></sc-if>
+<button type="button" class="bz" onClick="{{ sendContact }}" disabled="{{ cBusy }}" style="margin-top: 20px; width: 100%; min-height: 56px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 15.5px; font-weight: 700; letter-spacing: 0.1em; cursor: pointer">{{ cBtn }}</button>
+<p style="margin: 12px 0 0; font-size: 14.5px; color: #6B5F57">We only use your details to reply to you.</p>
 </sc-if>
 <sc-if value="{{ cDone }}" hint-placeholder-val="{{ false }}">
 <div role="status" style="text-align: center; padding: 30px 0 10px">
 <span aria-hidden="true" style="display: inline-flex; width: 60px; height: 60px; border-radius: 999px; background: #8C6B3E; align-items: center; justify-content: center"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"></path></svg></span>
 <h2 id="h-form" style="margin: 18px 0 8px; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 30px">Message sent</h2>
-<p style="margin: 0 auto 24px; max-width: 380px; font-size: 15.5px; color: #4E4540">Thank you. We’ll reply on WhatsApp at {{ cPhone }}, usually within a few hours.</p>
+<p style="margin: 0 auto 24px; max-width: 380px; font-size: 17px; color: #4E4540">Thank you. We’ll reply on WhatsApp at {{ cPhone }}, usually within a few hours.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 10px">
-<a href="./" class="bz" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border-radius: 4px; font: inherit; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-decoration: none; cursor: pointer; white-space: nowrap; background: #8C6B3E; color: #FFFFFF">BACK TO HOME</a>
-<a href="{{ cWaHref }}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border-radius: 4px; font: inherit; font-size: 13px; font-weight: 700; letter-spacing: 0.1em; text-decoration: none; cursor: pointer; white-space: nowrap; border: 1px solid #1F3A30; color: #1F3A30">WHATSAPP US</a>
+<a href="./" class="bz" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border-radius: 4px; font: inherit; font-size: 14.5px; font-weight: 700; letter-spacing: 0.1em; text-decoration: none; cursor: pointer; white-space: nowrap; background: #8C6B3E; color: #FFFFFF">BACK TO HOME</a>
+<a href="{{ cWaHref }}" target="_blank" rel="noopener" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 24px; border-radius: 4px; font: inherit; font-size: 14.5px; font-weight: 700; letter-spacing: 0.1em; text-decoration: none; cursor: pointer; white-space: nowrap; border: 1px solid #1F3A30; color: #1F3A30">WHATSAPP US</a>
 </div>
 </div>
 </sc-if>
@@ -199,7 +199,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><div><strong>Replies</strong><span>Every day, usually within a few hours</span></div></li>
 </ul>
 <iframe data-keep title="Map: Comfy Dhows Hotel at Mnarani, Kilifi" src="https://maps.google.com/maps?q=-3.6424376,39.8500443&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" style="display: block; width: 100%; height: 240px; margin-top: 22px; border: 0; background: #EFE6D6"></iframe>
-<a href="directions" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; color: #8C6B3E; font-weight: 700; font-size: 14px; letter-spacing: 0.06em; text-decoration: none">GET DIRECTIONS →</a>
+<a href="directions" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; color: #8C6B3E; font-weight: 700; font-size: 15.5px; letter-spacing: 0.06em; text-decoration: none">GET DIRECTIONS →</a>
 </aside>
 </div>
 </section>
@@ -211,29 +211,29 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <div style="display: inline-flex; flex-direction: column; align-items: center; color: #FFFFFF; line-height: 1">
 <svg width="56" height="16" viewBox="0 0 56 16" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"><path d="M4 11 C 16 3, 34 2, 52 7"></path><path d="M12 14 C 24 9, 36 8, 46 10"></path></svg>
 <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 34px; letter-spacing: -0.02em; margin-top: 2px">Comfy Dhows</span>
-<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span></div>
-<p style="margin: 22px 0 6px; max-width: 300px; font-size: 14px; line-height: 1.7">A boutique garden hotel at Mnarani, Kilifi: calm rooms, a palm-shaded pool and warm Swahili-coast hospitality.</p>
-<p style="margin: 0 0 22px; font-size: 14px; line-height: 1.7">WhatsApp <a href="https://wa.me/254716114989" target="_blank" rel="noopener" style="color: inherit">+254 716 114 989</a><br><a href="contact" style="color: #FFFFFF">Send us a message</a></p>
+<span style="font-size: 12px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span></div>
+<p style="margin: 22px 0 6px; max-width: 300px; font-size: 15.5px; line-height: 1.7">A boutique garden hotel at Mnarani, Kilifi: calm rooms, a palm-shaded pool and warm Swahili-coast hospitality.</p>
+<p style="margin: 0 0 22px; font-size: 15.5px; line-height: 1.7">WhatsApp <a href="https://wa.me/254716114989" target="_blank" rel="noopener" style="color: inherit">+254 716 114 989</a><br><a href="contact" style="color: #FFFFFF">Send us a message</a></p>
 <div style="display: flex; gap: 6px">
 <a href="#contact" aria-label="Facebook" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg></a>
 <a href="#contact" aria-label="Instagram" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"></circle></svg></a>
 <a href="https://wa.me/254716114989" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path></svg></a>
 </div>
 </div>
-<div style="flex: 1 1 150px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px"><a href="./">Home</a><a href="rooms">Rooms &amp; Suites</a><a href="menu">Menu</a><a href="./#experiences">Experiences</a><a href="book">Book a Stay</a><a href="#contact">Contact</a></p></div>
-<div style="flex: 1 1 170px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">GUEST INFORMATION</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px"><a href="directions">How to Get Here</a><a href="#faq">FAQ</a><a href="#faq">House Rules</a><a href="#faq">Cancellation Policy</a></p></div>
-<div style="flex: 1.5 1 280px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">STAY IN THE LOOP</p><p style="margin: 0 0 18px; font-size: 14px; line-height: 1.6">Subscribe to receive special offers and Kilifi news.</p>
-<sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; padding: 14px 16px; border: 1px solid rgba(255,255,255,0.35); font-size: 14px; color: #FFFFFF">Asante! You’re on the list.</p></sc-if>
+<div style="flex: 1 1 150px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="./">Home</a><a href="rooms">Rooms &amp; Suites</a><a href="menu">Menu</a><a href="./#experiences">Experiences</a><a href="book">Book a Stay</a><a href="#contact">Contact</a></p></div>
+<div style="flex: 1 1 170px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">GUEST INFORMATION</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="directions">How to Get Here</a><a href="#faq">FAQ</a><a href="#faq">House Rules</a><a href="#faq">Cancellation Policy</a></p></div>
+<div style="flex: 1.5 1 280px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">STAY IN THE LOOP</p><p style="margin: 0 0 18px; font-size: 15.5px; line-height: 1.6">Subscribe to receive special offers and Kilifi news.</p>
+<sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; padding: 14px 16px; border: 1px solid rgba(255,255,255,0.35); font-size: 15.5px; color: #FFFFFF">Asante! You’re on the list.</p></sc-if>
 <sc-if value="{{ notSubscribed }}" hint-placeholder-val="{{ true }}">
 <div style="display: flex">
-<label style="flex: 1; display: flex; min-width: 0"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email address</span><input type="text" inputmode="email" autocomplete="email" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Enter your email" value="{{ email }}" onChange="{{ setEmail }}" style="flex: 1; min-width: 0; min-height: 48px; border: 1px solid rgba(255,255,255,0.45); border-right: 0; background: transparent; padding: 0 16px; font: inherit; font-size: 14px; color: #FFFFFF"></label>
-<button type="button" class="bz" onClick="{{ subscribe }}" style="min-height: 50px; padding: 0 20px; border: 0; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">SUBSCRIBE</button>
+<label style="flex: 1; display: flex; min-width: 0"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email address</span><input type="text" inputmode="email" autocomplete="email" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Enter your email" value="{{ email }}" onChange="{{ setEmail }}" style="flex: 1; min-width: 0; min-height: 48px; border: 1px solid rgba(255,255,255,0.45); border-right: 0; background: transparent; padding: 0 16px; font: inherit; font-size: 15.5px; color: #FFFFFF"></label>
+<button type="button" class="bz" onClick="{{ subscribe }}" style="min-height: 50px; padding: 0 20px; border: 0; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">SUBSCRIBE</button>
 </div>
-<sc-if value="{{ hasEmailError }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 8px 0 0; font-size: 13px; color: #FFD9C7">{{ emailError }}</p></sc-if>
+<sc-if value="{{ hasEmailError }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 8px 0 0; font-size: 14.5px; color: #FFD9C7">{{ emailError }}</p></sc-if>
 </sc-if>
 </div>
 </div>
-<div style="max-width: 1120px; margin: 0 auto; padding: 22px 40px 30px; border-top: 1px solid rgba(255,255,255,0.14); display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 32px; font-size: 13px; color: #B9C7BD">
+<div style="max-width: 1120px; margin: 0 auto; padding: 22px 40px 30px; border-top: 1px solid rgba(255,255,255,0.14); display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 32px; font-size: 14.5px; color: #B9C7BD">
 <span>© 2026 Comfy Dhows Hotel. All Rights Reserved.</span><a href="#contact" style="color: #B9C7BD">Privacy Policy</a><a href="#contact" style="color: #B9C7BD">Terms &amp; Conditions</a>
 </div>
 </footer>
@@ -256,34 +256,34 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <button type="button" aria-label="Close" onClick="{{ closeTable }}" style="width: 44px; height: 44px; border: 0; background: #F3EADB; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1F1A17" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
 </div>
 <sc-if value="{{ tableForm }}" hint-placeholder-val="{{ true }}">
-<p style="margin: 4px 0 18px; font-size: 14.5px; color: #6B5F57">Lunch or dinner in the garden. Hotel guests and visitors welcome. <a href="menu" style="color: #8C6B3E; font-weight: 600">See the menu and choose dishes →</a></p>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Date<input type="date" min="{{ tToday }}" value="{{ tDate }}" onChange="{{ setTDate }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px; background: #FFFFFF"></label>
-<p style="margin: 18px 0 8px; font-size: 13px; font-weight: 600; color: #4E4540">Time</p>
+<p style="margin: 4px 0 18px; font-size: 16px; color: #6B5F57">Lunch or dinner in the garden. Hotel guests and visitors welcome. <a href="menu" style="color: #8C6B3E; font-weight: 600">See the menu and choose dishes →</a></p>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Date<input type="date" min="{{ tToday }}" value="{{ tDate }}" onChange="{{ setTDate }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
+<p style="margin: 18px 0 8px; font-size: 14.5px; font-weight: 600; color: #4E4540">Time</p>
 <div role="group" aria-label="Time" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
 <sc-for list="{{ times }}" as="t" hint-placeholder-count="5"><button type="button" class="chip" aria-pressed="{{ t.pressed }}" onClick="{{ t.pick }}" style="background: {{ t.bg }}; color: {{ t.fg }}; border-color: {{ t.bd }}">{{ t.t }}</button></sc-for>
 </div>
 <div style="display: flex; align-items: center; justify-content: space-between; margin: 18px 0 4px">
-<span style="font-size: 13px; font-weight: 600; color: #4E4540">People</span>
+<span style="font-size: 14.5px; font-weight: 600; color: #4E4540">People</span>
 <span style="display: flex; align-items: center; gap: 8px">
 <button type="button" aria-label="Fewer people" disabled="{{ tAtMin }}" onClick="{{ tLess }}" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #6B5F57; background: #FFFFFF; font-size: 20px; cursor: pointer">−</button>
-<span aria-live="polite" style="min-width: 26px; text-align: center; font-size: 17px; font-weight: 600">{{ tPeople }}</span>
+<span aria-live="polite" style="min-width: 26px; text-align: center; font-size: 18px; font-weight: 600">{{ tPeople }}</span>
 <button type="button" aria-label="More people" disabled="{{ tAtMax }}" onClick="{{ tMore }}" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #6B5F57; background: #FFFFFF; font-size: 20px; cursor: pointer">+</button>
 </span></div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px">
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" value="{{ tName }}" onChange="{{ setTName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px"></label>
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" value="{{ tName }}" onChange="{{ setTName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
 </div>
-<sc-if value="{{ hasTErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 14px">{{ tErr }}</p></sc-if>
-<button type="button" class="bz" onClick="{{ sendTable }}" disabled="{{ tSaving }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">{{ tBtn }}</button>
+<sc-if value="{{ hasTErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 15.5px">{{ tErr }}</p></sc-if>
+<button type="button" class="bz" onClick="{{ sendTable }}" disabled="{{ tSaving }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 15.5px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">{{ tBtn }}</button>
 </sc-if>
 <sc-if value="{{ tableDone }}" hint-placeholder-val="{{ false }}">
 <div role="status" style="text-align: center; padding: 18px 0 6px">
 <span aria-hidden="true" style="display: inline-flex; width: 56px; height: 56px; border-radius: 999px; background: #8C6B3E; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg></span>
 <sc-if value="{{ tSaved }}" hint-placeholder-val="{{ true }}"><p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Table requested</p></sc-if><sc-if value="{{ tNotSaved }}" hint-placeholder-val="{{ false }}"><p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Almost done</p></sc-if>
-<p style="margin: 0 0 6px; font-size: 16px; font-weight: 600">{{ tSummary }}</p>
-<sc-if value="{{ tSaved }}" hint-placeholder-val="{{ true }}"><p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">We’ve got your request and will confirm on WhatsApp at {{ tPhone }}.</p></sc-if><sc-if value="{{ tNotSaved }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">We couldn’t save it online. Tap below to send it to us on WhatsApp instead.</p></sc-if>
-<sc-if value="{{ hasWa }}" hint-placeholder-val="{{ false }}"><a href="{{ tWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 50px; margin-bottom: 10px; border-radius: 4px; background: #1F3A30; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600">Send on WhatsApp</a></sc-if>
-<button type="button" onClick="{{ closeTable }}" style="width: 100%; min-height: 50px; border: 1px solid #1F1A17; border-radius: 4px; background: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Done</button>
+<p style="margin: 0 0 6px; font-size: 17px; font-weight: 600">{{ tSummary }}</p>
+<sc-if value="{{ tSaved }}" hint-placeholder-val="{{ true }}"><p style="margin: 0 0 18px; font-size: 16px; color: #6B5F57">We’ve got your request and will confirm on WhatsApp at {{ tPhone }}.</p></sc-if><sc-if value="{{ tNotSaved }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 18px; font-size: 16px; color: #6B5F57">We couldn’t save it online. Tap below to send it to us on WhatsApp instead.</p></sc-if>
+<sc-if value="{{ hasWa }}" hint-placeholder-val="{{ false }}"><a href="{{ tWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 50px; margin-bottom: 10px; border-radius: 4px; background: #1F3A30; color: #FFFFFF; text-decoration: none; font-size: 15.5px; font-weight: 600">Send on WhatsApp</a></sc-if>
+<button type="button" onClick="{{ closeTable }}" style="width: 100%; min-height: 50px; border: 1px solid #1F1A17; border-radius: 4px; background: #FFFFFF; font: inherit; font-size: 15.5px; font-weight: 600; cursor: pointer">Done</button>
 </div>
 </sc-if>
 </div>
@@ -304,8 +304,8 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <a href="directions" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Location</a>
 <a href="contact" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Contact</a>
 </nav>
-<a href="book" class="bz" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.14em">BOOK YOUR STAY</a>
-<button type="button" onClick="{{ openTable }}" style="margin-top: 12px; align-self: flex-start; min-height: 52px; padding: 0 30px; border: 1px solid #FFFFFF; border-radius: 2px; background: none; color: #FFFFFF; font: inherit; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">BOOK A TABLE</button>
+<a href="book" class="bz" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em">BOOK YOUR STAY</a>
+<button type="button" onClick="{{ openTable }}" style="margin-top: 12px; align-self: flex-start; min-height: 52px; padding: 0 30px; border: 1px solid #FFFFFF; border-radius: 2px; background: none; color: #FFFFFF; font: inherit; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">BOOK A TABLE</button>
 </div>
 </sc-if>
 </div>

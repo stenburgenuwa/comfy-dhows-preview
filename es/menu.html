@@ -56,9 +56,9 @@ summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:n
 h1,h2,h3{text-wrap:balance}
 
 .mbar{display:none}
-.mbar a,.mbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border:0;background:none;font:inherit;font-size:11.5px;font-weight:600;letter-spacing:0.02em;color:#1F1A17;text-decoration:none;cursor:pointer;border-radius:10px;white-space:nowrap}
+.mbar a,.mbar button{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;min-height:56px;border:0;background:none;font:inherit;font-size:13px;font-weight:600;letter-spacing:0.02em;color:#1F1A17;text-decoration:none;cursor:pointer;border-radius:10px;white-space:nowrap}
 .mbar .mp{background:#8C6B3E;color:#FFFFFF}
-.chip{min-height:44px;padding:0 4px;border-radius:999px;border:1px solid #CDBFA9;font:inherit;font-size:15px;font-weight:500;cursor:pointer}
+.chip{min-height:44px;padding:0 4px;border-radius:999px;border:1px solid #CDBFA9;font:inherit;font-size:16.5px;font-weight:500;cursor:pointer}
 .sheet{position:fixed;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;background:#FFFFFF;border-radius:18px 18px 0 0;padding:10px 22px calc(24px + env(safe-area-inset-bottom));box-shadow:0 -20px 50px rgba(31,26,23,0.25)}
 @media (min-width:821px){.sheet{left:50%;right:auto;bottom:auto;top:50%;width:460px;transform:translate(-50%,-50%);border-radius:4px;padding:28px 32px 32px}.grab{display:none}}
 @media (max-width:820px){.mbar{display:grid !important}.bn{display:none !important}footer{padding-bottom:84px}}
@@ -78,7 +78,7 @@ html.scrolled header.site button.hbm{color:#1F1A17 !important}
 @media (max-width:600px){.hp{padding-top:105px}html.scrolled header.site .logo span:first-of-type{font-size:22px !important}html.scrolled header.site .logo span:last-of-type{display:none}}
 #start,[id]{scroll-margin-top:96px}
 /* scroll cue */
-.cue{position:absolute;left:50%;bottom:66px;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:10px;color:rgba(255,255,255,.82);text-decoration:none;font-size:10px;font-weight:600;letter-spacing:.32em;padding-left:.32em;transition:opacity 400ms,color 200ms}
+.cue{position:absolute;left:50%;bottom:66px;transform:translateX(-50%);z-index:3;display:flex;flex-direction:column;align-items:center;gap:10px;color:rgba(255,255,255,.82);text-decoration:none;font-size:12px;font-weight:600;letter-spacing:.32em;padding-left:.32em;transition:opacity 400ms,color 200ms}
 .cue:hover{color:#FFFFFF}
 .cue i{position:relative;display:block;width:22px;height:34px;border:1.5px solid rgba(255,255,255,.75);border-radius:12px}
 .cue i svg{display:none}
@@ -100,36 +100,65 @@ html.far .totop{opacity:1;transform:none;pointer-events:auto}
 .bc{display:inline-block;padding:12px 0}
 footer .fl{gap:0 !important}.fl a{display:block;padding:8px 0}
 footer>div:last-child a{display:inline-block;padding:10px 0}
-.usd{display:block;font-size:12px;font-weight:500;color:#6B5F57;letter-spacing:0}
+.usd{display:block;font-size:13.5px;font-weight:500;color:#6B5F57;letter-spacing:0}
+
+/* meals */
+.meal{padding:64px 40px;scroll-margin-top:140px}
+.mwrap{max-width:1120px;margin:0 auto}
+.meal.morn{background:#FBF0DA}.meal.noon{background:#E7F0EA}.meal.eve{background:#18221E;color:#F4EEE6}.meal.day{background:#FBF6EE}
+.mban{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px;align-items:center;margin-bottom:20px}
+.mban img{display:block;width:100%;height:360px;object-fit:cover}
+.mtop{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:14.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.mico{flex:none;width:30px;height:30px;background:center/contain no-repeat}
+.morn .mico{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27%23A2701C%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M4%2022h24M9%2022a7%207%200%200114%200%27%2F%3E%3Cpath%20d%3D%27M16%208v4M7.5%2012.5l2.5%202.5M24.5%2012.5L22%2015M3%2017h3M26%2017h3%27%2F%3E%3C%2Fsvg%3E")}.noon .mico{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27%232F6B5A%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%3E%3Ccircle%20cx%3D%2716%27%20cy%3D%2716%27%20r%3D%275.5%27%2F%3E%3Cpath%20d%3D%27M16%203v4M16%2025v4M3%2016h4M25%2016h4M6.8%206.8l2.8%202.8M22.4%2022.4l2.8%202.8M6.8%2025.2l2.8-2.8M22.4%209.6l2.8-2.8%27%2F%3E%3C%2Fsvg%3E")}
+.eve .mico{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27%23D9B377%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M21%205.5A11%2011%200%201026.5%2021%209%209%200%200121%205.5z%27%2F%3E%3Cpath%20d%3D%27M25%207v4M23%209h4%27%2F%3E%3C%2Fsvg%3E")}.day .mico{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27%238C6B3E%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M7%2012h16v6a7%207%200%2001-7%207h-2a7%207%200%2001-7-7z%27%2F%3E%3Cpath%20d%3D%27M23%2014h2a3%203%200%20010%206h-2.5M11%204c-1%202%201%203%200%205M16%204c-1%202%201%203%200%205%27%2F%3E%3C%2Fsvg%3E")}
+.morn .mtop,.morn .gname{color:#9A6A17}.noon .mtop,.noon .gname{color:#2F6B5A}.eve .mtop,.eve .gname{color:#D9B377}.day .mtop,.day .gname{color:#8C6B3E}
+.mnow{padding:4px 11px;border:1px solid currentColor;border-radius:999px;font-size:13px;letter-spacing:.12em}
+.meal h3{margin:12px 0 0;font-family:'Fraunces',Georgia,serif;font-weight:300;font-size:clamp(42px,4.6vw,64px);line-height:1.02;letter-spacing:-.02em}
+.day h3{font-size:clamp(34px,3.4vw,46px)}
+.msw{margin:6px 0 0;font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:300;font-size:21px;opacity:.8}
+.mmood{margin:16px 0 0;max-width:470px;font-size:18px;line-height:1.65;color:#4E4540}
+.eve .mmood{color:#D4CBC0}
+.gname{margin:30px 0 2px;font-size:14.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.dishes{list-style:none;margin:0;padding:0}
+@media (min-width:900px){.dishes{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}}
+.morn .dish{border-color:#EAD7AE}.noon .dish{border-color:#C9DBCF}
+.morn .tag{background:#F2DDB1;color:#5E410E}.noon .tag{background:#D3E4D8;color:#1F4A3D}
+.eve .dish{border-color:rgba(255,255,255,.14)}.eve .dish h4,.eve .dprice strong{color:#FFFFFF}.eve .dish p{color:#CFC6BB}
+.eve .tag{background:rgba(217,179,119,.16);color:#EBD3A8}.eve .usd{color:#B9AFA4}
+.eve .add{background:transparent;border-color:#D9B377;color:#D9B377}.eve .add:hover{background:#D9B377;color:#18221E}
+.eve .step{background:#D9B377;border-color:#D9B377;color:#18221E}.eve .step button{color:#18221E}
+.cats a.on::before{content:"";width:8px;height:8px;margin-right:8px;border-radius:999px;background:#2F8A5E}
+@media (max-width:820px){.meal{padding:44px 16px;scroll-margin-top:124px}.mban{grid-template-columns:1fr;gap:22px}.mban img{height:230px}.mmood{font-size:17px}}
 
 /* menu page */
 .cats{position:sticky;top:82px;z-index:30;background:#FBF6EE;border-bottom:1px solid #E6DCCB}
 .cats div{max-width:1120px;margin:0 auto;display:flex;gap:8px;overflow-x:auto;padding:12px 40px;scrollbar-width:none}
 .cats div::-webkit-scrollbar{display:none}
-.cats a{flex:none;display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border:1px solid #CDBFA9;border-radius:999px;background:#FFFFFF;color:#1F1A17;text-decoration:none;font-size:14px;font-weight:600;white-space:nowrap}
+.cats a{flex:none;display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border:1px solid #CDBFA9;border-radius:999px;background:#FFFFFF;color:#1F1A17;text-decoration:none;font-size:15.5px;font-weight:600;white-space:nowrap}
 .cats a:hover{border-color:#8C6B3E;color:#8C6B3E}
 .cat{scroll-margin-top:150px}
 .dish{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 18px;padding:18px 0;border-bottom:1px solid #E6DCCB}
-.dish h4{margin:0;font-size:17px;font-weight:600;line-height:1.35}
-.dish p{margin:4px 0 0;font-size:14.5px;line-height:1.55;color:#4E4540}
-.tag{display:inline-block;margin:6px 6px 0 0;padding:2px 9px;border-radius:999px;font-size:11.5px;font-weight:600;letter-spacing:.02em;background:#F3EADB;color:#5C4527}
+.dish h4{margin:0;font-size:18px;font-weight:600;line-height:1.35}
+.dish p{margin:4px 0 0;font-size:16px;line-height:1.55;color:#4E4540}
+.tag{display:inline-block;margin:6px 6px 0 0;padding:2px 9px;border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.02em;background:#F3EADB;color:#5C4527}
 .dprice{text-align:right;white-space:nowrap}
-.dprice strong{display:block;font-size:17px;color:#1F1A17}
+.dprice strong{display:block;font-size:18px;color:#1F1A17}
 .dact{grid-column:1 / -1;justify-self:end;margin-top:-6px}
-.add{min-height:44px;min-width:92px;padding:0 18px;border:1px solid #8C6B3E;border-radius:999px;background:#FFFFFF;color:#8C6B3E;font:inherit;font-size:13px;font-weight:700;letter-spacing:.08em;cursor:pointer}
+.add{min-height:44px;min-width:92px;padding:0 18px;border:1px solid #8C6B3E;border-radius:999px;background:#FFFFFF;color:#8C6B3E;font:inherit;font-size:14.5px;font-weight:700;letter-spacing:.08em;cursor:pointer}
 .add:hover{background:#8C6B3E;color:#FFFFFF}
 .step{display:inline-flex;align-items:center;gap:4px;border:1px solid #8C6B3E;border-radius:999px;background:#8C6B3E;color:#FFFFFF}
 .step button{width:44px;height:44px;border:0;border-radius:999px;background:none;color:#FFFFFF;font-size:20px;cursor:pointer}
 .step span{min-width:18px;text-align:center;font-weight:700}
 .tray{position:fixed;left:0;right:0;bottom:0;z-index:41;background:#1F1A17;color:#FFFFFF;box-shadow:0 -10px 30px rgba(31,26,23,.25)}
 .tray>div{max-width:1120px;margin:0 auto;padding:12px 40px;display:flex;align-items:center;gap:16px}
-.tray .tsum{flex:1;min-width:0;font-size:15px;line-height:1.35}
-.tray .tsum span{display:block;font-size:12.5px;color:#D9CFC2}
-.tray button.go{min-height:50px;padding:0 22px;border:0;border-radius:4px;background:#8C6B3E;color:#FFFFFF;font:inherit;font-size:13px;font-weight:700;letter-spacing:.08em;cursor:pointer;white-space:nowrap}
-.tray button.clr{min-height:44px;padding:0 8px;border:0;background:none;color:#D9CFC2;font:inherit;font-size:13px;text-decoration:underline;cursor:pointer}
+.tray .tsum{flex:1;min-width:0;font-size:16.5px;line-height:1.35}
+.tray .tsum span{display:block;font-size:14px;color:#D9CFC2}
+.tray button.go{min-height:50px;padding:0 22px;border:0;border-radius:4px;background:#8C6B3E;color:#FFFFFF;font:inherit;font-size:14.5px;font-weight:700;letter-spacing:.08em;cursor:pointer;white-space:nowrap}
+.tray button.clr{min-height:44px;padding:0 8px;border:0;background:none;color:#D9CFC2;font:inherit;font-size:14.5px;text-decoration:underline;cursor:pointer}
 .has-tray footer{padding-bottom:80px}
 .picks{margin:0 0 16px;padding:14px 16px;background:#FBF6EE;border:1px solid #E6DCCB}
-.picks ul{list-style:none;margin:8px 0;padding:0;font-size:14.5px}
+.picks ul{list-style:none;margin:8px 0;padding:0;font-size:16px}
 .picks li{display:flex;justify-content:space-between;gap:12px;padding:4px 0}
 .totop{bottom:96px}
 @media (min-width:821px){.cue-low{bottom:34px}}
@@ -150,8 +179,8 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 @media (max-width:600px){.lang{height:40px;padding:0 10px;gap:4px}}
 </style>
-</helmet>
-<div class="{{ wrapClass }}" style="background: #FBF6EE; color: #1F1A17; font-family: 'Figtree', system-ui, sans-serif; font-size: 16px; line-height: 1.6">
+<!-- type-scale-2 --></helmet>
+<div class="{{ wrapClass }}" style="background: #FBF6EE; color: #1F1A17; font-family: 'Figtree', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
 
 <section class="hp mhero" aria-label="Our menu" style="position: relative; height: 460px; background: #1F1A17">
 <div style="position: absolute; inset: 0; overflow: hidden">
@@ -162,9 +191,9 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <a href="./" class="logo" aria-label="Comfy Dhows Hotel, home" style="display: flex; flex-direction: column; align-items: center; color: #FFFFFF; text-decoration: none; line-height: 1; white-space: nowrap">
 <svg width="56" height="16" viewBox="0 0 56 16" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"><path d="M4 11 C 16 3, 34 2, 52 7"></path><path d="M12 14 C 24 9, 36 8, 46 10"></path></svg>
 <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 36px; letter-spacing: -0.02em; margin-top: 2px">Comfy Dhows</span>
-<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span>
+<span style="font-size: 12px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span>
 </a>
-<nav aria-label="Main" class="nav" style="display: flex; gap: 34px; font-size: 13px; font-weight: 500; letter-spacing: 0.1em">
+<nav aria-label="Main" class="nav" style="display: flex; gap: 34px; font-size: 14.5px; font-weight: 500; letter-spacing: 0.1em">
 <a href="./">HOME</a>
 <a href="rooms">ROOMS &amp; SUITES</a>
 <a href="menu" aria-current="page">MENU</a>
@@ -173,18 +202,18 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <a href="contact">CONTACT</a>
 </nav>
 <div style="display: flex; align-items: center; gap: 18px">
-<a href="book" class="bz bn" style="display: inline-flex; align-items: center; white-space: nowrap; min-height: 46px; padding: 0 26px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.14em">BOOK NOW</a>
+<a href="book" class="bz bn" style="display: inline-flex; align-items: center; white-space: nowrap; min-height: 46px; padding: 0 26px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em">BOOK NOW</a>
 <label class="lang" data-noi18n><span class="lang-g" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><span class="lang-code" aria-hidden="true">EN</span><select aria-label="Language / Lingua / Sprache / Langue / Idioma / 语言"><option value="en" lang="en">English</option><option value="it" lang="it">Italiano</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="zh" lang="zh-Hans">中文</option></select></label>
 <button type="button" class="hbm" aria-label="Open menu" aria-expanded="{{ menuOpenStr }}" onClick="{{ openMenu }}" style="width: 46px; height: 46px; border: 0; background: none; color: #FFFFFF; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 6.5h18M3 12h18M3 17.5h18"></path></svg></button>
 </div>
 </header>
 <div style="position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; padding: 48px clamp(20px, 3vw, 40px) 0 clamp(20px, 6.3vw, 91px)">
-<nav aria-label="Breadcrumb" class="rise" style="margin: 0 0 14px; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; color: #F1EAE0"><a href="./" class="bc" style="color: #FFFFFF; text-decoration: none">HOME</a><span aria-hidden="true" style="margin: 0 12px; opacity: 0.7">/</span><span aria-current="page">MENU</span></nav>
+<nav aria-label="Breadcrumb" class="rise" style="margin: 0 0 14px; font-size: 13.5px; font-weight: 500; letter-spacing: 0.2em; color: #F1EAE0"><a href="./" class="bc" style="color: #FFFFFF; text-decoration: none">HOME</a><span aria-hidden="true" style="margin: 0 12px; opacity: 0.7">/</span><span aria-current="page">MENU</span></nav>
 <h1 class="rise2" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(44px, 5vw, 72px); line-height: 1.02; letter-spacing: -0.02em; color: #FFFFFF">Our menu</h1>
-<p class="rise2" style="margin: 16px 0 0; max-width: 470px; font-size: 17px; line-height: 1.6; color: #F1EAE0">Swahili coast cooking, served in the garden. Pick your dishes now and we’ll have them ready, or just book a table.</p>
+<p class="rise2" style="margin: 16px 0 0; max-width: 470px; font-size: 18px; line-height: 1.6; color: #F1EAE0">Swahili coast cooking, served in the garden. Pick your dishes now and we’ll have them ready, or just book a table.</p>
 <div class="rise2" style="margin-top: 26px; display: flex; flex-wrap: wrap; gap: 12px">
-<button type="button" class="bz" onClick="{{ openTable }}" style="min-height: 52px; padding: 0 26px; border: 0; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 13px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">BOOK A TABLE</button>
-<a href="#start" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; border: 1px solid rgba(255,255,255,0.7); border-radius: 2px; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.14em">SEE THE DISHES</a>
+<button type="button" class="bz" onClick="{{ openTable }}" style="min-height: 52px; padding: 0 26px; border: 0; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 14.5px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">BOOK A TABLE</button>
+<a href="#start" style="display: inline-flex; align-items: center; min-height: 52px; padding: 0 22px; border: 1px solid rgba(255,255,255,0.7); border-radius: 2px; color: #FFFFFF; text-decoration: none; font-size: 14.5px; font-weight: 600; letter-spacing: 0.14em">SEE THE DISHES</a>
 </div>
 </div>
 <a href="#start" class="cue cue-low" aria-label="Scroll down to the dishes"><span>SCROLL</span><i aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></i></a>
@@ -194,10 +223,10 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <section aria-labelledby="h-menu" style="padding: 56px 40px 28px">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 20px 64px">
 <div>
-<p style="margin: 0 0 14px; font-size: 13px; font-weight: 600; letter-spacing: 0.2em; color: #8C6B3E">CHAKULA · FOOD &amp; DRINK</p>
+<p style="margin: 0 0 14px; font-size: 14.5px; font-weight: 600; letter-spacing: 0.2em; color: #8C6B3E">CHAKULA · FOOD &amp; DRINK</p>
 <h2 id="h-menu" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(32px, 3vw, 44px); line-height: 1.15; letter-spacing: -0.015em">Coast cooking, made fresh</h2>
 </div>
-<div style="max-width: 430px; font-size: 15px; line-height: 1.7; color: #4E4540">
+<div style="max-width: 430px; font-size: 16.5px; line-height: 1.7; color: #4E4540">
 <p style="margin: 0">Breakfast 7–10 · Lunch 12–3 · Dinner 6:30–10. Hotel guests and visitors welcome.</p>
 <p style="margin: 8px 0 0">Tap <strong>Add</strong> on the dishes you’d like, then book your table. You pay at the hotel. Tell us about allergies when you book.</p>
 </div>
@@ -205,17 +234,32 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </section>
 
 <nav class="cats" aria-label="Menu sections"><div>
-<sc-for list="{{ cats }}" as="c" hint-placeholder-count="7"><a href="#{{ c.id }}">{{ c.name }}</a></sc-for>
+<sc-for list="{{ cats }}" as="c" hint-placeholder-count="5"><a href="#{{ c.id }}" class="{{ c.chip }}">{{ c.name }}</a></sc-for>
 </div></nav>
 
-<div style="padding: 12px 40px 100px">
-<div style="max-width: 1120px; margin: 0 auto">
-<sc-for list="{{ cats }}" as="c" hint-placeholder-count="7">
-<section class="cat" id="{{ c.id }}" aria-labelledby="{{ c.hid }}" style="padding-top: 36px">
-<h3 id="{{ c.hid }}" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 30px">{{ c.name }}</h3>
-<p style="margin: 4px 0 6px; font-size: 14px; color: #6B5F57">{{ c.note }}</p>
-<ul style="list-style: none; margin: 0; padding: 0">
-<sc-for list="{{ c.items }}" as="d" hint-placeholder-count="4">
+<sc-for list="{{ cats }}" as="c" hint-placeholder-count="5">
+<section class="meal {{ c.theme }}" id="{{ c.id }}" aria-labelledby="{{ c.hid }}">
+<div class="mwrap">
+<sc-if value="{{ c.hasImg }}" hint-placeholder-val="{{ true }}">
+<div class="mban">
+<img src="{{ c.img }}" alt="{{ c.alt }}" loading="lazy">
+<div>
+<p class="mtop" style="margin: 0"><span class="mico" aria-hidden="true"></span><span>{{ c.time }}</span><sc-if value="{{ c.now }}" hint-placeholder-val="{{ false }}"><span class="mnow">SERVING NOW</span></sc-if></p>
+<h3 id="{{ c.hid }}">{{ c.name }}</h3>
+<p class="msw" lang="sw" data-noi18n="">{{ c.sw }}</p>
+<p class="mmood">{{ c.mood }}</p>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{ c.noImg }}" hint-placeholder-val="{{ false }}">
+<p class="mtop" style="margin: 0"><span class="mico" aria-hidden="true"></span><span>{{ c.time }}</span></p>
+<h3 id="{{ c.hid }}">{{ c.name }}</h3>
+<p class="mmood">{{ c.mood }}</p>
+</sc-if>
+<sc-for list="{{ c.groups }}" as="g" hint-placeholder-count="2">
+<sc-if value="{{ g.hasName }}" hint-placeholder-val="{{ true }}"><h4 class="gname">{{ g.name }}</h4></sc-if>
+<ul class="dishes">
+<sc-for list="{{ g.items }}" as="d" hint-placeholder-count="4">
 <li class="dish">
 <div><h4>{{ d.name }}</h4><p>{{ d.desc }}</p><sc-for list="{{ d.tags }}" as="t" hint-placeholder-count="1"><span class="tag">{{ t }}</span></sc-for></div>
 <div class="dprice"><strong>KES {{ d.priceText }}</strong><span class="usd">≈ US${{ d.usd }}</span></div>
@@ -226,10 +270,12 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </li>
 </sc-for>
 </ul>
+</sc-for>
+</div>
 </section>
 </sc-for>
-<p style="margin: 40px 0 0; font-size: 13.5px; color: #6B5F57">Prices in Kenya shillings; US dollar amounts are a rough guide. Dishes and prices may change with the season.</p>
-</div>
+<div style="padding: 28px 40px 110px; background: #FBF6EE">
+<p style="max-width: 1120px; margin: 0 auto; font-size: 15.5px; color: #6B5F57">Prices in Kenya shillings; US dollar amounts are a rough guide. Dishes and prices may change with the season.</p>
 </div>
 </main>
 
@@ -247,29 +293,29 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <div style="display: inline-flex; flex-direction: column; align-items: center; color: #FFFFFF; line-height: 1">
 <svg width="56" height="16" viewBox="0 0 56 16" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"><path d="M4 11 C 16 3, 34 2, 52 7"></path><path d="M12 14 C 24 9, 36 8, 46 10"></path></svg>
 <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 34px; letter-spacing: -0.02em; margin-top: 2px">Comfy Dhows</span>
-<span style="font-size: 10px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span></div>
-<p style="margin: 22px 0 6px; max-width: 300px; font-size: 14px; line-height: 1.7">A boutique garden hotel at Mnarani, Kilifi: calm rooms, a palm-shaded pool and warm Swahili-coast hospitality.</p>
-<p style="margin: 0 0 22px; font-size: 14px; line-height: 1.7">WhatsApp <a href="https://wa.me/254716114989" target="_blank" rel="noopener" style="color: inherit">+254 716 114 989</a><br><a href="contact" style="color: #FFFFFF">Send us a message</a></p>
+<span style="font-size: 12px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span></div>
+<p style="margin: 22px 0 6px; max-width: 300px; font-size: 15.5px; line-height: 1.7">A boutique garden hotel at Mnarani, Kilifi: calm rooms, a palm-shaded pool and warm Swahili-coast hospitality.</p>
+<p style="margin: 0 0 22px; font-size: 15.5px; line-height: 1.7">WhatsApp <a href="https://wa.me/254716114989" target="_blank" rel="noopener" style="color: inherit">+254 716 114 989</a><br><a href="contact" style="color: #FFFFFF">Send us a message</a></p>
 <div style="display: flex; gap: 6px">
 <a href="#contact" aria-label="Facebook" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg></a>
 <a href="#contact" aria-label="Instagram" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"></circle></svg></a>
 <a href="https://wa.me/254716114989" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path></svg></a>
 </div>
 </div>
-<div style="flex: 1 1 150px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px"><a href="./">Home</a><a href="rooms">Rooms &amp; Suites</a><a href="menu">Menu</a><a href="./#experiences">Experiences</a><a href="book">Book a Stay</a><a href="#contact">Contact</a></p></div>
-<div style="flex: 1 1 170px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">GUEST INFORMATION</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px"><a href="directions">How to Get Here</a><a href="#faq">FAQ</a><a href="#faq">House Rules</a><a href="#faq">Cancellation Policy</a></p></div>
-<div style="flex: 1.5 1 280px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">STAY IN THE LOOP</p><p style="margin: 0 0 18px; font-size: 14px; line-height: 1.6">Subscribe to receive special offers and Kilifi news.</p>
-<sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; padding: 14px 16px; border: 1px solid rgba(255,255,255,0.35); font-size: 14px; color: #FFFFFF">Asante! You’re on the list.</p></sc-if>
+<div style="flex: 1 1 150px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="./">Home</a><a href="rooms">Rooms &amp; Suites</a><a href="menu">Menu</a><a href="./#experiences">Experiences</a><a href="book">Book a Stay</a><a href="#contact">Contact</a></p></div>
+<div style="flex: 1 1 170px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">GUEST INFORMATION</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="directions">How to Get Here</a><a href="#faq">FAQ</a><a href="#faq">House Rules</a><a href="#faq">Cancellation Policy</a></p></div>
+<div style="flex: 1.5 1 280px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">STAY IN THE LOOP</p><p style="margin: 0 0 18px; font-size: 15.5px; line-height: 1.6">Subscribe to receive special offers and Kilifi news.</p>
+<sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; padding: 14px 16px; border: 1px solid rgba(255,255,255,0.35); font-size: 15.5px; color: #FFFFFF">Asante! You’re on the list.</p></sc-if>
 <sc-if value="{{ notSubscribed }}" hint-placeholder-val="{{ true }}">
 <div style="display: flex">
-<label style="flex: 1; display: flex; min-width: 0"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email address</span><input type="text" inputmode="email" autocomplete="email" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Enter your email" value="{{ email }}" onChange="{{ setEmail }}" style="flex: 1; min-width: 0; min-height: 48px; border: 1px solid rgba(255,255,255,0.45); border-right: 0; background: transparent; padding: 0 16px; font: inherit; font-size: 14px; color: #FFFFFF"></label>
-<button type="button" class="bz" onClick="{{ subscribe }}" style="min-height: 50px; padding: 0 20px; border: 0; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">SUBSCRIBE</button>
+<label style="flex: 1; display: flex; min-width: 0"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email address</span><input type="text" inputmode="email" autocomplete="email" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Enter your email" value="{{ email }}" onChange="{{ setEmail }}" style="flex: 1; min-width: 0; min-height: 48px; border: 1px solid rgba(255,255,255,0.45); border-right: 0; background: transparent; padding: 0 16px; font: inherit; font-size: 15.5px; color: #FFFFFF"></label>
+<button type="button" class="bz" onClick="{{ subscribe }}" style="min-height: 50px; padding: 0 20px; border: 0; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">SUBSCRIBE</button>
 </div>
-<sc-if value="{{ hasEmailError }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 8px 0 0; font-size: 13px; color: #FFD9C7">{{ emailError }}</p></sc-if>
+<sc-if value="{{ hasEmailError }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 8px 0 0; font-size: 14.5px; color: #FFD9C7">{{ emailError }}</p></sc-if>
 </sc-if>
 </div>
 </div>
-<div style="max-width: 1120px; margin: 0 auto; padding: 22px 40px 30px; border-top: 1px solid rgba(255,255,255,0.14); display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 32px; font-size: 13px; color: #B9C7BD">
+<div style="max-width: 1120px; margin: 0 auto; padding: 22px 40px 30px; border-top: 1px solid rgba(255,255,255,0.14); display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 32px; font-size: 14.5px; color: #B9C7BD">
 <span>© 2026 Comfy Dhows Hotel. All Rights Reserved.</span><a href="#contact" style="color: #B9C7BD">Privacy Policy</a><a href="#contact" style="color: #B9C7BD">Terms &amp; Conditions</a>
 </div>
 </footer>
@@ -292,36 +338,36 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <button type="button" aria-label="Close" onClick="{{ closeTable }}" style="width: 44px; height: 44px; border: 0; background: #F3EADB; border-radius: 999px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1F1A17" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"></path></svg></button>
 </div>
 <sc-if value="{{ tableForm }}" hint-placeholder-val="{{ true }}">
-<p style="margin: 4px 0 18px; font-size: 14.5px; color: #6B5F57">Lunch or dinner in the garden. Hotel guests and visitors welcome.</p>
-<sc-if value="{{ hasPicks }}" hint-placeholder-val="{{ false }}"><div class="picks"><p style="margin: 0; font-size: 12px; font-weight: 700; letter-spacing: 0.14em; color: #6B5F57">YOUR DISHES</p><ul><sc-for list="{{ picks }}" as="p" hint-placeholder-count="2"><li><span>{{ p.qty }} × {{ p.name }}</span><span>KES {{ p.lineText }}</span></li></sc-for></ul><p style="margin: 0; font-size: 14px; font-weight: 600">Total KES {{ pickTotal }} <span style="font-weight: 400; color: #6B5F57">≈ US${{ pickUsd }} · pay at the hotel</span></p></div></sc-if>
-<sc-if value="{{ noPicks }}" hint-placeholder-val="{{ true }}"><p style="margin: -8px 0 16px; font-size: 14px; color: #6B5F57">No dishes chosen yet. That’s fine: order when you arrive, or close this and tap <strong>Add</strong> on the menu.</p></sc-if>
-<label style="display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Date<input type="date" min="{{ tToday }}" value="{{ tDate }}" onChange="{{ setTDate }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px; background: #FFFFFF"></label>
-<p style="margin: 18px 0 8px; font-size: 13px; font-weight: 600; color: #4E4540">Time</p>
+<p style="margin: 4px 0 18px; font-size: 16px; color: #6B5F57">Lunch or dinner in the garden. Hotel guests and visitors welcome.</p>
+<sc-if value="{{ hasPicks }}" hint-placeholder-val="{{ false }}"><div class="picks"><p style="margin: 0; font-size: 13.5px; font-weight: 700; letter-spacing: 0.14em; color: #6B5F57">YOUR DISHES</p><ul><sc-for list="{{ picks }}" as="p" hint-placeholder-count="2"><li><span>{{ p.qty }} × {{ p.name }}</span><span>KES {{ p.lineText }}</span></li></sc-for></ul><p style="margin: 0; font-size: 15.5px; font-weight: 600">Total KES {{ pickTotal }} <span style="font-weight: 400; color: #6B5F57">≈ US${{ pickUsd }} · pay at the hotel</span></p></div></sc-if>
+<sc-if value="{{ noPicks }}" hint-placeholder-val="{{ true }}"><p style="margin: -8px 0 16px; font-size: 15.5px; color: #6B5F57">No dishes chosen yet. That’s fine: order when you arrive, or close this and tap <strong>Add</strong> on the menu.</p></sc-if>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Date<input type="date" min="{{ tToday }}" value="{{ tDate }}" onChange="{{ setTDate }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
+<p style="margin: 18px 0 8px; font-size: 14.5px; font-weight: 600; color: #4E4540">Time</p>
 <div role="group" aria-label="Time" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
 <sc-for list="{{ times }}" as="t" hint-placeholder-count="5"><button type="button" class="chip" aria-pressed="{{ t.pressed }}" onClick="{{ t.pick }}" style="background: {{ t.bg }}; color: {{ t.fg }}; border-color: {{ t.bd }}">{{ t.t }}</button></sc-for>
 </div>
 <div style="display: flex; align-items: center; justify-content: space-between; margin: 18px 0 4px">
-<span style="font-size: 13px; font-weight: 600; color: #4E4540">People</span>
+<span style="font-size: 14.5px; font-weight: 600; color: #4E4540">People</span>
 <span style="display: flex; align-items: center; gap: 8px">
 <button type="button" aria-label="Fewer people" disabled="{{ tAtMin }}" onClick="{{ tLess }}" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #6B5F57; background: #FFFFFF; font-size: 20px; cursor: pointer">−</button>
-<span aria-live="polite" style="min-width: 26px; text-align: center; font-size: 17px; font-weight: 600">{{ tPeople }}</span>
+<span aria-live="polite" style="min-width: 26px; text-align: center; font-size: 18px; font-weight: 600">{{ tPeople }}</span>
 <button type="button" aria-label="More people" disabled="{{ tAtMax }}" onClick="{{ tMore }}" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #6B5F57; background: #FFFFFF; font-size: 20px; cursor: pointer">+</button>
 </span></div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px">
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" value="{{ tName }}" onChange="{{ setTName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px"></label>
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" value="{{ tName }}" onChange="{{ setTName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
 </div>
-<sc-if value="{{ hasTErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 14px">{{ tErr }}</p></sc-if>
-<button type="button" class="bz" onClick="{{ sendTable }}" disabled="{{ tSaving }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">{{ tBtn }}</button>
+<sc-if value="{{ hasTErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 15.5px">{{ tErr }}</p></sc-if>
+<button type="button" class="bz" onClick="{{ sendTable }}" disabled="{{ tSaving }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 15.5px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">{{ tBtn }}</button>
 </sc-if>
 <sc-if value="{{ tableDone }}" hint-placeholder-val="{{ false }}">
 <div role="status" style="text-align: center; padding: 18px 0 6px">
 <span aria-hidden="true" style="display: inline-flex; width: 56px; height: 56px; border-radius: 999px; background: #8C6B3E; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg></span>
 <sc-if value="{{ tSaved }}" hint-placeholder-val="{{ true }}"><p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Table requested</p></sc-if><sc-if value="{{ tNotSaved }}" hint-placeholder-val="{{ false }}"><p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Almost done</p></sc-if>
-<p style="margin: 0 0 6px; font-size: 16px; font-weight: 600">{{ tSummary }}</p><sc-if value="{{ hasPicks }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 6px; font-size: 14px; color: #4E4540">{{ pickCountText }} ready for you · KES {{ pickTotal }}</p></sc-if>
-<sc-if value="{{ tSaved }}" hint-placeholder-val="{{ true }}"><p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">We’ve got your request and will confirm on WhatsApp at {{ tPhone }}.</p></sc-if><sc-if value="{{ tNotSaved }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">We couldn’t save it online. Tap below to send it to us on WhatsApp instead.</p></sc-if>
-<sc-if value="{{ hasWa }}" hint-placeholder-val="{{ false }}"><a href="{{ tWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 50px; margin-bottom: 10px; border-radius: 4px; background: #1F3A30; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600">Send on WhatsApp</a></sc-if>
-<button type="button" onClick="{{ closeTable }}" style="width: 100%; min-height: 50px; border: 1px solid #1F1A17; border-radius: 4px; background: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Done</button>
+<p style="margin: 0 0 6px; font-size: 17px; font-weight: 600">{{ tSummary }}</p><sc-if value="{{ hasPicks }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 6px; font-size: 15.5px; color: #4E4540">{{ pickCountText }} ready for you · KES {{ pickTotal }}</p></sc-if>
+<sc-if value="{{ tSaved }}" hint-placeholder-val="{{ true }}"><p style="margin: 0 0 18px; font-size: 16px; color: #6B5F57">We’ve got your request and will confirm on WhatsApp at {{ tPhone }}.</p></sc-if><sc-if value="{{ tNotSaved }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 18px; font-size: 16px; color: #6B5F57">We couldn’t save it online. Tap below to send it to us on WhatsApp instead.</p></sc-if>
+<sc-if value="{{ hasWa }}" hint-placeholder-val="{{ false }}"><a href="{{ tWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 50px; margin-bottom: 10px; border-radius: 4px; background: #1F3A30; color: #FFFFFF; text-decoration: none; font-size: 15.5px; font-weight: 600">Send on WhatsApp</a></sc-if>
+<button type="button" onClick="{{ closeTable }}" style="width: 100%; min-height: 50px; border: 1px solid #1F1A17; border-radius: 4px; background: #FFFFFF; font: inherit; font-size: 15.5px; font-weight: 600; cursor: pointer">Done</button>
 </div>
 </sc-if>
 </div>
@@ -342,8 +388,8 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <a href="directions" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Location</a>
 <a href="contact" style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(36px, 5vw, 60px); color: #FFFFFF; text-decoration: none">Contact</a>
 </nav>
-<a href="book" class="bz" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.14em">BOOK YOUR STAY</a>
-<button type="button" onClick="{{ openTable }}" style="margin-top: 12px; align-self: flex-start; min-height: 52px; padding: 0 30px; border: 1px solid #FFFFFF; border-radius: 2px; background: none; color: #FFFFFF; font: inherit; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">BOOK A TABLE</button>
+<a href="book" class="bz" style="align-self: flex-start; display: inline-flex; align-items: center; min-height: 52px; padding: 0 30px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em">BOOK YOUR STAY</a>
+<button type="button" onClick="{{ openTable }}" style="margin-top: 12px; align-self: flex-start; min-height: 52px; padding: 0 30px; border: 1px solid #FFFFFF; border-radius: 2px; background: none; color: #FFFFFF; font: inherit; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">BOOK A TABLE</button>
 </div>
 </sc-if>
 </div>
@@ -433,11 +479,11 @@ class Component extends DCLogic {
 
   menuData() {
     // Generic dishes and prices (KES) until the hotel sends its own menu.
-    return [{"id":"breakfast","name":"Breakfast","note":"Served 7–10. Included for hotel guests; visitors welcome.","items":[["full-breakfast","Full Swahili breakfast","Mandazi, eggs your way, sausages, grilled tomato, fresh fruit and a pot of chai.",900,["House favourite"]],["mandazi-chai","Mandazi and chai","Warm coconut doughnuts with spiced Kenyan tea.",350,["Vegetarian"]],["omelette","Spanish omelette","Eggs with onion, peppers and tomato, toast on the side.",600,["Vegetarian"]],["fruit-plate","Fresh fruit plate","Mango, pawpaw, pineapple and passion fruit, as the season brings.",500,["Vegan"]]]},{"id":"starters","name":"Starters","note":"Light bites for the garden.","items":[["samosas","Samosas (3)","Beef or vegetable, with tamarind dip.",450,[]],["bhajia","Bhajia","Crisp spiced potato fritters with chilli and lime.",400,["Vegetarian","Spicy"]],["kachumbari","Kachumbari salad","Tomato, red onion, coriander and a little chilli.",300,["Vegan"]],["wings","Pili pili chicken wings","Grilled with chilli and honey.",750,["Spicy"]]]},{"id":"swahili","name":"Swahili mains","note":"Served with rice, chapati or ugali.","items":[["samaki-kupaka","Fish in coconut curry","Catch of the day in a tamarind and coconut sauce (samaki wa kupaka).",1450,["House favourite"]],["biryani","Chicken biryani","Lamu-style spiced rice with raita and kachumbari.",1250,[]],["pilau","Beef pilau","Slow-cooked spiced rice with tender beef.",1100,[]],["maharagwe","Coconut bean curry","Red beans simmered in coconut milk, with chapati.",750,["Vegetarian"]]]},{"id":"grill","name":"Grill & seafood","note":"Cooked over charcoal.","items":[["prawns","Grilled prawns","Garlic, lime and pili pili butter, with chips or rice.",2200,[]],["snapper","Whole grilled snapper","With coconut rice and kachumbari.",1900,[]],["nyama-choma","Nyama choma (500 g)","Goat grilled slowly over charcoal, with ugali and kachumbari.",1400,[]],["burger","Beef burger","Toasted bun, cheese, pickles and fries.",1050,[]]]},{"id":"kids","name":"For children","note":"Smaller plates for under-12s.","items":[["kids-chicken","Chicken and chips","Grilled chicken pieces with fries.",650,[]],["kids-fish","Fish fingers and chips","With a little tomato sauce.",650,[]],["kids-pasta","Pasta with tomato sauce","Simple and mild.",550,["Vegetarian"]]]},{"id":"desserts","name":"Desserts","note":"","items":[["sorbet","Mango sorbet","Made with ripe coast mangoes.",450,["Vegan"]],["rice-pudding","Coconut rice pudding","With cardamom and a little cinnamon.",450,["Vegetarian"]],["fruit-salad","Fruit salad","Seasonal fruit with honey yoghurt.",400,["Vegetarian"]]]},{"id":"drinks","name":"Drinks","note":"Alcohol served to guests 18 and over.","items":[["passion","Fresh passion juice","Squeezed to order.",300,["Vegan"]],["coffee","Kenyan coffee","Freshly brewed, black or white.",250,[]],["dawa","Dawa cocktail","Vodka, lime and honey, muddled over ice.",700,[]],["tusker","Tusker lager","Cold, 500 ml.",350,[]],["soda","Soda or water","Coke, Fanta, Sprite or still water.",150,["Vegan"]]]}];
+    return [{"id":"breakfast","name":"Breakfast","sw":"Kiamsha kinywa","time":"Served 7–10 am","from":7,"to":10,"theme":"morn","img":"/img/69f3d0668abd38b51999cb36dc49fad2.jpg","alt":"The veranda in soft morning light, set for breakfast","mood":"Slow mornings on the veranda: fresh chai, warm mandazi and fruit from the coast. Included for hotel guests; visitors welcome.","groups":[{"name":"","items":[["full-breakfast","Full Swahili breakfast","Mandazi, eggs your way, sausages, grilled tomato, fresh fruit and a pot of chai.",900,["House favourite"]],["mandazi-chai","Mandazi and chai","Warm coconut doughnuts with spiced Kenyan tea.",350,["Vegetarian"]],["vitumbua","Vitumbua","Little Swahili coconut rice cakes, golden and soft, with honey.",400,["Vegetarian"]],["omelette","Spanish omelette","Eggs with onion, peppers and tomato, toast on the side.",600,["Vegetarian"]],["fruit-plate","Fresh fruit plate","Mango, pawpaw, pineapple and passion fruit, as the season brings.",500,["Vegan"]],["coffee","Kenyan coffee","Freshly brewed, black or white.",250,[]]]}]},{"id":"lunch","name":"Lunch","sw":"Chakula cha mchana","time":"Served 12–3 pm","from":12,"to":15,"theme":"noon","img":"/img/6a6cbb38f1bfd461aacada8cb987f3ed.jpg","alt":"Loungers and a shaded umbrella beside the garden pool","mood":"Light, bright plates by the pool. Coast salads, crisp samosas and Lamu-style biryani, with a cold juice on the side.","groups":[{"name":"Light bites","items":[["samosas","Samosas (3)","Beef or vegetable, with tamarind dip.",450,[]],["bhajia","Bhajia","Crisp spiced potato fritters with chilli and lime.",400,["Vegetarian","Spicy"]],["kachumbari","Kachumbari salad","Tomato, red onion, coriander and a little chilli.",300,["Vegan"]],["wings","Pili pili chicken wings","Grilled with chilli and honey.",750,["Spicy"]]]},{"name":"Lunch plates","items":[["biryani","Chicken biryani","Lamu-style spiced rice with raita and kachumbari.",1250,[]],["pilau","Beef pilau","Slow-cooked spiced rice with tender beef.",1100,[]],["maharagwe","Coconut bean curry","Red beans simmered in coconut milk, with chapati.",750,["Vegetarian"]],["burger","Beef burger","Toasted bun, cheese, pickles and fries.",1050,[]]]}]},{"id":"dinner","name":"Dinner","sw":"Chakula cha jioni","time":"Served 6:30–10 pm","from":18.5,"to":22,"theme":"eve","img":"/img/ab8960e259542de9f3dae45fafbb704b.jpg","alt":"The pool and garden lit up with warm lights in the evening","mood":"Lantern-lit evenings in the garden. Seafood and nyama choma off the charcoal grill, slow Swahili curries and something sweet to finish.","groups":[{"name":"From the charcoal grill","items":[["prawns","Grilled prawns","Garlic, lime and pili pili butter, with chips or rice.",2200,[]],["snapper","Whole grilled snapper","With coconut rice and kachumbari.",1900,[]],["nyama-choma","Nyama choma (500 g)","Goat grilled slowly over charcoal, with ugali and kachumbari.",1400,[]]]},{"name":"Swahili classics","items":[["samaki-kupaka","Fish in coconut curry","Catch of the day in a tamarind and coconut sauce (samaki wa kupaka).",1450,["House favourite"]],["kuku-kupaka","Chicken in coconut sauce","Charcoal-grilled chicken in a creamy coconut and lime sauce (kuku wa kupaka).",1300,[]]]},{"name":"To finish","items":[["sorbet","Mango sorbet","Made with ripe coast mangoes.",450,["Vegan"]],["rice-pudding","Coconut rice pudding","With cardamom and a little cinnamon.",450,["Vegetarian"]],["fruit-salad","Fruit salad","Seasonal fruit with honey yoghurt.",400,["Vegetarian"]]]}]},{"id":"drinks","name":"Drinks","sw":"","time":"All day","theme":"day","img":"","alt":"","mood":"Fresh juices, Kenyan coffee and cold drinks by the pool. Alcohol served to guests 18 and over.","groups":[{"name":"","items":[["passion","Fresh passion juice","Squeezed to order.",300,["Vegan"]],["dawa","Dawa cocktail","Vodka, lime and honey, muddled over ice.",700,[]],["tusker","Tusker lager","Cold, 500 ml.",350,[]],["soda","Soda or water","Coke, Fanta, Sprite or still water.",150,["Vegan"]]]}]},{"id":"kids","name":"For children","sw":"","time":"Lunch and dinner","theme":"day","img":"","alt":"","mood":"Smaller, milder plates for under-12s.","groups":[{"name":"","items":[["kids-chicken","Chicken and chips","Grilled chicken pieces with fries.",650,[]],["kids-fish","Fish fingers and chips","With a little tomato sauce.",650,[]],["kids-pasta","Pasta with tomato sauce","Simple and mild.",550,["Vegetarian"]]]}]}];
   }
   pickList() {
     const s = this.state, out = [];
-    this.menuData().forEach((c) => c.items.forEach(([id, name, , price]) => { const q = (s.picks || {})[id] || 0; if (q) out.push({ id, name, qty: q, price, line: q * price }); }));
+    this.menuData().forEach((c) => c.groups.forEach((g) => g.items.forEach(([id, name, , price]) => { const q = (s.picks || {})[id] || 0; if (q) out.push({ id, name, qty: q, price, line: q * price }); })));
     return out;
   }
   pickText() {
@@ -456,9 +502,19 @@ class Component extends DCLogic {
     const picks = this.pickList();
     const total = picks.reduce((a, p) => a + p.line, 0);
     const count = picks.reduce((a, p) => a + p.qty, 0);
+    const nowH = (() => { try { const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Africa/Nairobi', hour: 'numeric', minute: 'numeric', hourCycle: 'h23' }).formatToParts(new Date()); const g = (t) => +p.find((x) => x.type === t).value; return g('hour') + g('minute') / 60; } catch (e) { return -1; } })();
+    const item = ([id, name, desc, price, tags]) => {
+        const q = (s.picks || {})[id] || 0;
+        return { id, name, desc, tags, priceText: price.toLocaleString('en-KE'), usd: usd(price), qty: q, none: !q, some: !!q,
+          addLabel: 'Add ' + name, lessLabel: 'Remove one ' + name, qtyLabel: name + ' quantity',
+          add: () => this.setQty(id, q + 1), less: () => this.setQty(id, q - 1) };
+      };
     const cats = this.menuData().map((c) => ({
-      id: c.id, hid: 'h-' + c.id, name: c.name, note: c.note,
-      items: c.items.map(([id, name, desc, price, tags]) => {
+      id: c.id, hid: 'h-' + c.id, name: c.name, sw: c.sw, time: c.time, theme: c.theme, mood: c.mood, img: c.img, alt: c.alt,
+      hasImg: !!c.img, noImg: !c.img, now: !!c.from && nowH >= c.from && nowH < c.to,
+      chip: c.from && nowH >= c.from && nowH < c.to ? 'on' : '',
+      groups: c.groups.map((g) => ({ name: g.name, hasName: !!g.name, items: g.items.map(item) })),
+      _old: [].map(([id, name, desc, price, tags]) => {
         const q = (s.picks || {})[id] || 0;
         return { id, name, desc, tags, priceText: price.toLocaleString('en-KE'), usd: usd(price), qty: q, none: !q, some: !!q,
           addLabel: 'Add ' + name, lessLabel: 'Remove one ' + name, qtyLabel: name + ' quantity',

@@ -121,7 +121,7 @@ async function createBooking(req, env, url) {
 
   if (!payNow) return json({ ref, amount });
 
-  if (!env.PAYSTACK_SECRET_KEY) return bad("Online payment isn’t switched on yet.", 503);
+  if (!env.PAYSTACK_SECRET_KEY) return bad(/^(localhost|127\.0\.0\.1)$/.test(url.hostname) ? "this local preview has no Paystack key, so pay online on the live site." : "Online payment isn’t switched on yet.", 503);
   try {
     const tx = await paystack(env, "/transaction/initialize", {
       method: "POST",
