@@ -179,7 +179,7 @@ h1,h2,h3{text-wrap:balance}
 <section class="step-in" aria-labelledby="h-done" style="text-align: center; padding: 24px 0">
 <span aria-hidden="true" style="display: inline-flex; width: 64px; height: 64px; border-radius: 999px; background: #8C6B3E; color: #FFFFFF; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg></span>
 <p style="margin: 22px 0 8px; font-size: 13px; font-weight: 600; letter-spacing: 0.2em; color: #8C6B3E">ASANTE SANA</p>
-<h2 id="h-done" style="margin: 0 0 14px; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 36px; line-height: 1.15">Your request is in, {{ firstName }}</h2>
+<h2 id="h-done" style="margin: 0 0 14px; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 36px; line-height: 1.15">{{ doneTitle }}</h2>
 <p style="margin: 0 auto 16px; max-width: 460px; color: #4E4540">{{ doneText }}</p>
 <sc-if value="{{ paid }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 auto 28px; display: inline-block; padding: 10px 16px; background: #E4EEE8; color: #1F3A30; font-size: 14px; font-weight: 600">Paid KES {{ totalText }} · Ref {{ paidRef }} · test mode</p></sc-if>
 <sc-if value="{{ hasBookingRef }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 auto 24px; display: inline-block; padding: 10px 16px; background: #F3EADB; font-size: 14px; font-weight: 600">Booking ref {{ bookingRef }} · pay on arrival</p></sc-if>
@@ -485,6 +485,7 @@ class Component extends DCLogic {
       arriveText: this.fmt(s.arrive), leaveText: this.fmt(s.leave), nightsText: n ? String(n) : '–',
       roomName: picked ? picked.name : 'Choose a room', summaryImg: picked ? picked.img : 'img/69f3d0668abd38b51999cb36dc49fad2.jpg',
       firstName: s.name.trim().split(' ')[0] || 'friend',
+      doneTitle: (s.paidRef ? 'You’re booked, ' : 'Your request is in, ') + (s.name.trim().split(' ')[0] || 'friend'),
       menuOpen: s.menuOpen, menuOpenStr: s.menuOpen ? 'true' : 'false',
       openMenu: () => this.setState({ menuOpen: true }), closeMenu: () => this.setState({ menuOpen: false }),
       next: () => { const err = this.validate(); if (err) this.setState({ error: err }); else if (s.step === 3 && s.pay === 'now') { this.pay(); } else if (s.step === 3) { this.reserve(); } else { this.setState({ step: s.step + 1, error: '' }); this.toTop(); } },

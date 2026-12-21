@@ -101,7 +101,10 @@ table.subs td,table.subs th{padding:10px 14px;border-bottom:1px solid var(--line
   .top .upd{display:none}
   .top .brand{font-size:19px}.top .mode{order:3}.top .in{gap:10px}.top .btn.sm{min-height:34px;padding:6px 10px}
   .two{grid-template-columns:1fr}
-  .card{grid-template-columns:1fr}
+  .card{grid-template-columns:minmax(0,1fr);padding:14px}
+  .card .acts select{flex:1 1 100%}
+  .card .acts .note{min-width:0;flex:1 1 100%}
+  .card .meta{overflow-wrap:anywhere}
   .card .right{text-align:left;align-items:flex-start;flex-direction:row;flex-wrap:wrap}
   input.search{max-width:none}
   .tiles{grid-template-columns:repeat(2,1fr)}
