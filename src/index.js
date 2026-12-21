@@ -160,7 +160,14 @@ async function paystackWebhook(req, env) {
   const sig = req.headers.get("x-paystack-signature") || "";
   if (!env.PAYSTACK_SECRET_KEY || !sameText(sig, await hmac("SHA-512", env.PAYSTACK_SECRET_KEY, body))) return new Response("bad signature", { status: 401 });
   const ev = JSON.parse(body || "{}");
-  if (ev.event === "charge.success" && ev.data && /^CDH-/.test(ev.data.reference || "")) {
+  const ours = /^CDH-/.test((ev.data && ev.data.reference) || "");
+  // One Paystack account serves several sites, and Paystack allows one webhook URL per mode.
+  // Events for other sites are passed on unchanged (same body and signature) so they verify there.
+  if (!ours && env.WEBHOOK_FORWARD_URL) {
+    const fwd = await fetch(env.WEBHOOK_FORWARD_URL, { method: "POST", headers: { "content-type": "application/json", "x-paystack-signature": sig }, body });
+    return new Response(fwd.ok ? "forwarded" : "forward failed", { status: fwd.ok ? 200 : 502 });
+  }
+  if (ev.event === "charge.success" && ours) {
     // Re-check with Paystack rather than trusting the event body alone.
     let tx = null; try { tx = await paystack(env, "/transaction/verify/" + encodeURIComponent(ev.data.reference)); } catch {}
     await applyPayment(env, ev.data.reference, tx);
