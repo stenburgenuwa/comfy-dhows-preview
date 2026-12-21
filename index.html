@@ -250,7 +250,7 @@ h1,h2,h3{text-wrap:balance}
 <p style="margin: 0 auto 36px; max-width: 520px; font-size: 17px; color: #F1EAE0">Send your dates and we’ll confirm on WhatsApp within [time]. No card needed.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
 <a href="book.html" class="bz" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 34px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.12em">BOOK YOUR STAY</a>
-<a href="#contact" class="olw" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 30px; border-radius: 2px; border: 1px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.12em">WHATSAPP US</a>
+<a href="{{ waHref }}" target="_blank" rel="noopener" class="olw" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 30px; border-radius: 2px; border: 1px solid #FFFFFF; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.12em">WHATSAPP US</a>
 </div>
 </div>
 </section>
@@ -264,11 +264,11 @@ h1,h2,h3{text-wrap:balance}
 <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 34px; letter-spacing: -0.02em; margin-top: 2px">Comfy Dhows</span>
 <span style="font-size: 10px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span></div>
 <p style="margin: 22px 0 6px; max-width: 300px; font-size: 14px; line-height: 1.7">A small garden hotel at Mnarani Junction, Kilifi, offering honest comfort, warm hospitality and easy coastal days.</p>
-<p style="margin: 0 0 22px; font-size: 14px; line-height: 1.7">WhatsApp [+254 number] · [email]</p>
+<p style="margin: 0 0 22px; font-size: 14px; line-height: 1.7">WhatsApp <a href="https://wa.me/254716114989" target="_blank" rel="noopener" style="color: inherit">+254 716 114 989</a> · [email]</p>
 <div style="display: flex; gap: 6px">
 <a href="#contact" aria-label="Facebook" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg></a>
 <a href="#contact" aria-label="Instagram" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"></circle></svg></a>
-<a href="#contact" aria-label="WhatsApp" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path></svg></a>
+<a href="https://wa.me/254716114989" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path></svg></a>
 </div>
 </div>
 <div style="flex: 1 1 150px"><p style="margin: 0 0 20px; font-size: 12px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 14px"><a href="index.html">Home</a><a href="rooms.html">Rooms &amp; Suites</a><a href="#experiences">Experiences</a><a href="book.html">Book a Stay</a><a href="#contact">Contact</a></p></div>
@@ -329,10 +329,10 @@ h1,h2,h3{text-wrap:balance}
 <sc-if value="{{ tableDone }}" hint-placeholder-val="{{ false }}">
 <div role="status" style="text-align: center; padding: 18px 0 6px">
 <span aria-hidden="true" style="display: inline-flex; width: 56px; height: 56px; border-radius: 999px; background: #8C6B3E; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg></span>
-<p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Table requested</p>
+<p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Almost done</p>
 <p style="margin: 0 0 6px; font-size: 16px; font-weight: 600">{{ tSummary }}</p>
-<p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">We’ll confirm on WhatsApp at {{ tPhone }} shortly.</p>
-<sc-if value="{{ hasWa }}" hint-placeholder-val="{{ false }}"><a href="{{ tWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 50px; margin-bottom: 10px; border-radius: 4px; background: #1F3A30; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600">Send on WhatsApp too</a></sc-if>
+<p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">Tap below to send it to us on WhatsApp. We’ll confirm there.</p>
+<sc-if value="{{ hasWa }}" hint-placeholder-val="{{ false }}"><a href="{{ tWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 50px; margin-bottom: 10px; border-radius: 4px; background: #1F3A30; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600">Send on WhatsApp</a></sc-if>
 <button type="button" onClick="{{ closeTable }}" style="width: 100%; min-height: 50px; border: 1px solid #1F1A17; border-radius: 4px; background: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Done</button>
 </div>
 </sc-if>
@@ -379,7 +379,7 @@ class Component extends DCLogic {
   quick() {
     const s = this.state;
     // Hotel WhatsApp number, international format without + (e.g. 2547XXXXXXXX). Empty = links go to the contact section.
-    const WHATSAPP = '';
+    const WHATSAPP = '254716114989';
     const wa = (t) => WHATSAPP ? 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t) : '#contact';
     const d0 = new Date(); const iso = (d) => d.toISOString().slice(0, 10);
     const tDate = s.tDate || iso(d0);
