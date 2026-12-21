@@ -1,0 +1,12 @@
+{
+  "name": "comfy-dhows-preview",
+  "private": true,
+  "scripts": {
+    "dev": "node build.mjs && wrangler dev",
+    "build": "node build.mjs",
+    "deploy": "node build.mjs && wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}

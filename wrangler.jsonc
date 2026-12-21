@@ -1,0 +1,9 @@
+{
+  "name": "comfy-dhows",
+  "main": "src/index.js",
+  "compatibility_date": "2026-12-01",
+  "assets": { "directory": "./dist", "binding": "ASSETS", "run_worker_first": ["/api/*", "/admin"] },
+  "d1_databases": [
+    { "binding": "DB", "database_name": "comfy-dhows", "database_id": "17fa4a02-b646-4b5f-bb34-045227bac790", "migrations_dir": "migrations" }
+  ]
+}

@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#1F3A30">
+<title>Comfy Dhows · Staff</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bronze:#8C6B3E;--bronze-d:#74572F;--forest:#1F3A30;--sand:#FBF6EE;--sand-2:#F3EADB;--line:#E6DCCB;--line-2:#CDBFA9;--ink:#1F1A17;--muted:#6B5F57;--green:#2E6B4A;--amber:#9A6A12;--red:#8F2A10;--blue:#2D5878}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--sand);color:var(--ink);font:15px/1.5 'Figtree',system-ui,sans-serif}
+button,input,select,textarea{font:inherit;color:inherit}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:400;margin:0}
+a{color:var(--bronze-d)}
+.hide{display:none!important}
+.btn{appearance:none;border:1px solid var(--bronze);background:var(--bronze);color:#fff;padding:11px 18px;font-size:12px;font-weight:600;letter-spacing:.08em;cursor:pointer;border-radius:2px;text-decoration:none;display:inline-flex;align-items:center;gap:8px;justify-content:center;min-height:44px}
+.btn:hover{background:var(--bronze-d)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line-2)}
+.btn.ghost:hover{background:var(--sand-2)}
+.btn.sm{min-height:36px;padding:7px 12px;font-size:11px}
+:focus-visible{outline:2px solid var(--bronze);outline-offset:2px}
+
+/* login */
+#login{min-height:100vh;display:grid;place-items:center;padding:24px;background:var(--forest)}
+#login form{background:var(--sand);width:100%;max-width:380px;padding:36px 30px}
+#login .brand{font-family:'Fraunces',serif;font-size:28px;line-height:1}
+#login .sub{font-size:11px;letter-spacing:.28em;color:var(--muted);margin:6px 0 26px}
+label.f{display:flex;flex-direction:column;gap:7px;font-size:11px;font-weight:600;letter-spacing:.12em;color:#4E4540;margin-bottom:16px}
+label.f input,label.f textarea,label.f select{padding:12px 13px;border:1px solid var(--line-2);background:#fff;font-size:15px;letter-spacing:0;font-weight:400;border-radius:2px;width:100%}
+.err{color:var(--red);font-size:14px;margin:0 0 14px}
+
+/* shell */
+header.top{background:var(--forest);color:#F6EFE3;position:sticky;top:0;z-index:5}
+.top .in{max-width:1240px;margin:0 auto;padding:14px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap}
+.top .brand{font-family:'Fraunces',serif;font-size:22px;line-height:1}
+.top .brand small{display:block;font-family:'Figtree';font-size:10px;letter-spacing:.28em;opacity:.75;margin-top:4px}
+.badge{display:inline-block;padding:3px 9px;font-size:11px;font-weight:600;letter-spacing:.06em;border-radius:99px;white-space:nowrap}
+.top .mode{background:#F6D98B;color:#4A3500}
+.top .sp{flex:1}
+.top .btn.ghost{color:#F6EFE3;border-color:rgba(246,239,227,.35)}
+.top .btn.ghost:hover{background:rgba(255,255,255,.08)}
+.top .upd{font-size:12px;opacity:.7}
+nav.tabs{background:#fff;border-bottom:1px solid var(--line);position:sticky;top:var(--hh,64px);z-index:4}
+nav.tabs .in{max-width:1240px;margin:0 auto;padding:0 12px;display:flex;overflow-x:auto;scrollbar-width:none}
+nav.tabs button{appearance:none;background:none;border:0;border-bottom:2px solid transparent;padding:14px 12px;font-size:12px;font-weight:600;letter-spacing:.1em;color:var(--muted);cursor:pointer;white-space:nowrap}
+nav.tabs button[aria-selected=true]{color:var(--ink);border-bottom-color:var(--bronze)}
+nav.tabs .n{display:inline-block;min-width:20px;padding:1px 6px;margin-left:6px;border-radius:99px;background:var(--bronze);color:#fff;font-size:11px;letter-spacing:0}
+main{max-width:1240px;margin:0 auto;padding:24px 20px 60px}
+
+/* tiles */
+.tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:28px}
+.tile{background:#fff;border:1px solid var(--line);padding:16px 18px;text-align:left;cursor:pointer;appearance:none}
+.tile:hover{border-color:var(--line-2)}
+.tile b{display:block;font-family:'Fraunces',serif;font-weight:400;font-size:32px;line-height:1.1}
+.tile span{font-size:12px;letter-spacing:.08em;color:var(--muted);font-weight:600}
+.tile em{display:block;font-style:normal;font-size:13px;color:var(--muted);margin-top:4px}
+
+.bar{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin:0 0 16px}
+.bar h2{font-size:26px;margin-right:auto}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 16px}
+.chip{appearance:none;border:1px solid var(--line-2);background:#fff;padding:7px 12px;border-radius:99px;font-size:13px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+input.search{padding:10px 12px;border:1px solid var(--line-2);background:#fff;min-width:220px;border-radius:2px;flex:1;max-width:340px}
+
+/* cards */
+.list{display:grid;gap:10px}
+.card{background:#fff;border:1px solid var(--line);padding:16px 18px;display:grid;grid-template-columns:1fr auto;gap:6px 18px}
+.card .who{font-weight:600;font-size:16px}
+.card .ref{font-size:12px;color:var(--muted);letter-spacing:.06em;margin-left:8px;font-weight:500}
+.card .meta{color:#4E4540;font-size:14px}
+.card .meta span+span::before{content:"·";margin:0 7px;color:var(--line-2)}
+.card .right{text-align:right;display:flex;flex-direction:column;align-items:flex-end;gap:6px}
+.card .amt{font-family:'Fraunces',serif;font-size:20px}
+.card .acts{grid-column:1/-1;display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:8px;padding-top:12px;border-top:1px solid var(--line)}
+.card .acts select{padding:8px 10px;border:1px solid var(--line-2);background:#fff;border-radius:2px;min-height:36px}
+.card .acts .note{flex:1;min-width:180px;padding:8px 10px;border:1px solid var(--line-2);border-radius:2px;min-height:36px}
+.card .msg{grid-column:1/-1;background:var(--sand);padding:10px 12px;font-size:14px;white-space:pre-wrap;word-break:break-word}
+.card .gnote{grid-column:1/-1;font-size:14px;color:#4E4540}
+.st-paid,.st-confirmed,.st-checked_in,.st-seated,.st-replied{background:#E3F0E8;color:var(--green)}
+.st-pay_on_arrival,.st-new{background:#FBEBC8;color:var(--amber)}
+.st-pending_payment{background:#E6EEF5;color:var(--blue)}
+.st-cancelled,.st-payment_failed,.st-no_show{background:#F6E1DA;color:var(--red)}
+.st-checked_out,.st-closed{background:#EEE9E2;color:var(--muted)}
+.empty{background:#fff;border:1px dashed var(--line-2);padding:28px;text-align:center;color:var(--muted)}
+.day{font-family:'Fraunces',serif;font-size:20px;margin:22px 0 10px}
+.day:first-child{margin-top:0}
+.two{display:grid;grid-template-columns:minmax(0,1fr) 340px;gap:24px;align-items:start}
+.panel{background:#fff;border:1px solid var(--line);padding:20px}
+.panel h3{font-size:20px;margin-bottom:14px}
+.help{font-size:13px;color:var(--muted);margin:-6px 0 16px}
+.toast{position:fixed;left:50%;bottom:20px;transform:translateX(-50%);background:var(--ink);color:#fff;padding:11px 16px;font-size:14px;z-index:20;border-radius:2px}
+table.subs{width:100%;border-collapse:collapse;background:#fff;border:1px solid var(--line)}
+table.subs td,table.subs th{padding:10px 14px;border-bottom:1px solid var(--line);text-align:left;font-size:14px}
+@media (max-width:760px){
+  main{padding:18px 14px 48px}
+  .top .in{padding:12px 14px}
+  .top .upd{display:none}
+  .top .brand{font-size:19px}.top .mode{order:3}.top .in{gap:10px}.top .btn.sm{min-height:34px;padding:6px 10px}
+  .two{grid-template-columns:1fr}
+  .card{grid-template-columns:1fr}
+  .card .right{text-align:left;align-items:flex-start;flex-direction:row;flex-wrap:wrap}
+  input.search{max-width:none}
+  .tiles{grid-template-columns:repeat(2,1fr)}
+}
+</style>
+</head>
+<body>
+
+<section id="login">
+  <form id="loginForm" autocomplete="off">
+    <div class="brand">Comfy Dhows</div>
+    <div class="sub">STAFF DASHBOARD</div>
+    <p id="loginErr" class="err hide" role="alert"></p>
+    <label class="f">PASSCODE<input id="pass" type="password" autocomplete="current-password" required></label>
+    <button class="btn" style="width:100%" type="submit">SIGN IN</button>
+    <p style="font-size:13px;color:var(--muted);margin:16px 0 0">For hotel staff only. Ask the manager for the passcode.</p>
+  </form>
+</section>
+
+<div id="app" class="hide">
+  <header class="top"><div class="in">
+    <div class="brand">Comfy Dhows<small>STAFF DASHBOARD</small></div>
+    <span id="mode" class="badge mode">TEST MODE</span>
+    <span class="sp"></span>
+    <span class="upd" id="upd"></span>
+    <button class="btn ghost sm" id="refresh" type="button">REFRESH</button>
+    <button class="btn ghost sm" id="logout" type="button">SIGN OUT</button>
+  </div></header>
+  <nav class="tabs" aria-label="Sections"><div class="in" role="tablist" id="tabs"></div></nav>
+  <main id="view"></main>
+</div>
+<div id="toast" class="toast hide" role="status"></div>
+
+<script>
+(() => {
+  const $ = (s) => document.querySelector(s);
+  const esc = (v) => String(v == null ? '' : v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const KES = (n) => 'KES ' + Number(n || 0).toLocaleString('en-KE');
+  const fmtD = (d, o) => d ? new Date(d + 'T12:00:00').toLocaleDateString('en-GB', o || { weekday: 'short', day: 'numeric', month: 'short' }) : '';
+  const fmtT = (iso) => iso ? new Date(iso).toLocaleString('en-GB', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '';
+  const addD = (d, n) => { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); };
+  const wa = (p, t) => { let d = String(p || '').replace(/\D/g, ''); if (d.startsWith('0')) d = '254' + d.slice(1); if (d.length === 9) d = '254' + d; return 'https://wa.me/' + d + (t ? '?text=' + encodeURIComponent(t) : ''); };
+  const LABEL = { pending_payment: 'Awaiting payment', paid: 'Paid', pay_on_arrival: 'Pay on arrival', confirmed: 'Confirmed', checked_in: 'Checked in', checked_out: 'Checked out', cancelled: 'Cancelled', payment_failed: 'Payment not completed', new: 'New', seated: 'Seated', no_show: 'No-show', replied: 'Replied', closed: 'Closed' };
+  const B_ST = ['pending_payment', 'paid', 'pay_on_arrival', 'confirmed', 'checked_in', 'checked_out', 'cancelled', 'payment_failed'];
+  const T_ST = ['new', 'confirmed', 'seated', 'cancelled', 'no_show'];
+  const E_ST = ['new', 'replied', 'closed'];
+  const LIVE = ['paid', 'pay_on_arrival', 'confirmed', 'checked_in'];
+  let token = sessionStorage.getItem('cdh_admin') || '';
+  let D = null, tab = 'today', bFilter = 'active', q = '', timer = null;
+
+  function toast(t) { const el = $('#toast'); el.textContent = t; el.classList.remove('hide'); clearTimeout(el._t); el._t = setTimeout(() => el.classList.add('hide'), 2600); }
+  async function api(path, body) {
+    const r = await fetch(path, { method: body ? 'POST' : 'GET', headers: { 'content-type': 'application/json', authorization: 'Bearer ' + token }, body: body ? JSON.stringify(body) : undefined });
+    const j = await r.json().catch(() => ({}));
+    if (r.status === 401 && path !== '/api/admin/login') { signOut(); throw new Error(j.error || 'Please sign in again.'); }
+    if (!r.ok) throw new Error(j.error || 'Something went wrong.');
+    return j;
+  }
+  function signOut() { token = ''; sessionStorage.removeItem('cdh_admin'); clearInterval(timer); $('#app').classList.add('hide'); $('#login').classList.remove('hide'); $('#pass').value = ''; $('#pass').focus(); }
+
+  $('#loginForm').addEventListener('submit', async (e) => {
+    e.preventDefault(); $('#loginErr').classList.add('hide');
+    try { const j = await api('/api/admin/login', { passcode: $('#pass').value }); token = j.token; sessionStorage.setItem('cdh_admin', token); start(); }
+    catch (err) { $('#loginErr').textContent = err.message; $('#loginErr').classList.remove('hide'); }
+  });
+  $('#logout').onclick = signOut;
+  $('#refresh').onclick = () => load(true);
+
+  async function load(say) {
+    try { D = await api('/api/admin/data'); $('#upd').textContent = 'Updated ' + new Date().toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' }); $('#mode').classList.toggle('hide', D.paystackMode === 'live'); render(); if (say) toast('Up to date'); }
+    catch (e) { if (token) toast(e.message); }
+  }
+  function start() {
+    $('#login').classList.add('hide'); $('#app').classList.remove('hide');
+    document.documentElement.style.setProperty('--hh', $('header.top').offsetHeight + 'px');
+    load(); clearInterval(timer); timer = setInterval(() => { if (!document.hidden && !document.activeElement.matches('input,textarea,select')) load(); }, 60000);
+  }
+
+  function counts() {
+    const t = D.today, tm = addD(t, 1);
+    const live = D.bookings.filter((b) => LIVE.includes(b.status));
+    return {
+      arrToday: live.filter((b) => b.arrive === t && b.status !== 'checked_in').length,
+      arrTomorrow: live.filter((b) => b.arrive === tm).length,
+      inHouse: D.bookings.filter((b) => b.status === 'checked_in').length,
+      leaving: D.bookings.filter((b) => b.status === 'checked_in' && b.leave === t).length,
+      paidSum: D.bookings.filter((b) => b.paid_at).reduce((s, b) => s + b.amount, 0),
+      paidN: D.bookings.filter((b) => b.paid_at).length,
+      newTables: D.tables.filter((x) => x.status === 'new').length,
+      newEnq: D.enquiries.filter((x) => x.status === 'new').length,
+      newBookings: D.bookings.filter((b) => ['paid', 'pay_on_arrival'].includes(b.status)).length,
+    };
+  }
+
+  function renderTabs(c) {
+    const tabs = [['today', 'TODAY', 0], ['bookings', 'BOOKINGS', c.newBookings], ['arrivals', 'ARRIVALS', 0], ['tables', 'TABLES', c.newTables], ['enquiries', 'ENQUIRIES', c.newEnq], ['subscribers', 'SUBSCRIBERS', 0]];
+    $('#tabs').innerHTML = tabs.map(([id, l, n]) => `<button role="tab" type="button" data-tab="${id}" aria-selected="${tab === id}">${l}${n ? `<span class="n">${n}</span>` : ''}</button>`).join('');
+    $('#tabs').querySelectorAll('button').forEach((b) => b.onclick = () => { tab = b.dataset.tab; render(); window.scrollTo(0, 0); });
+  }
+
+  const sel = (kind, id, cur, list) => `<select data-kind="${kind}" data-id="${esc(id)}" aria-label="Status">${list.map((s) => `<option value="${s}"${s === cur ? ' selected' : ''}>${LABEL[s]}</option>`).join('')}</select>`;
+  const note = (kind, id, v) => `<input class="note" data-kind="${kind}" data-id="${esc(id)}" value="${esc(v)}" placeholder="Staff note (saves when you leave the box)">`;
+  const badge = (s) => `<span class="badge st-${s}">${LABEL[s] || s}</span>`;
+
+  function bookingCard(b) {
+    const room = (D.rooms[b.room] || {}).name || b.room;
+    const g = b.adults + (b.adults === 1 ? ' adult' : ' adults') + (b.children ? ', ' + b.children + (b.children === 1 ? ' child' : ' children') : '');
+    const pay = b.paid_at ? `Paid ${b.paystack_channel ? 'by ' + esc(b.paystack_channel.replace('mobile_money', 'M-Pesa')) : ''} · ${fmtT(b.paid_at)}` : b.pay === 'arrival' ? 'To pay on arrival' : 'Not paid';
+    const msg = `Hello ${b.name.split(' ')[0]}, this is Comfy Dhows Hotel about your booking ${b.ref} (${room}, ${fmtD(b.arrive)} to ${fmtD(b.leave)}).`;
+    return `<article class="card">
+      <div><div class="who">${esc(b.name)}<span class="ref">${esc(b.ref)}</span></div>
+        <div class="meta"><span>${esc(room)}</span><span>${fmtD(b.arrive)} → ${fmtD(b.leave)} (${b.nights} night${b.nights > 1 ? 's' : ''})</span><span>${g}</span></div>
+        <div class="meta"><span><a href="tel:${esc(b.phone)}">${esc(b.phone)}</a></span><span><a href="${wa(b.phone, msg)}" target="_blank" rel="noopener">WhatsApp</a></span>${b.email_given ? `<span><a href="mailto:${esc(b.email)}">${esc(b.email)}</a></span>` : ''}</div></div>
+      <div class="right">${badge(b.status)}<div class="amt">${KES(b.amount)}</div><div class="meta">${pay}</div></div>
+      ${b.notes ? `<div class="gnote"><strong>Guest note:</strong> ${esc(b.notes)}</div>` : ''}
+      <div class="acts">${sel('booking', b.ref, b.status, B_ST)}${note('booking', b.ref, b.staff_note)}<span class="meta" style="font-size:12px">Booked ${fmtT(b.created_at)}</span></div>
+    </article>`;
+  }
+  function tableCard(t) {
+    return `<article class="card">
+      <div><div class="who">${esc(t.name)}<span class="ref">${esc(t.ref)}</span></div>
+        <div class="meta"><span>${fmtD(t.date)} at ${esc(t.time)}</span><span>${t.people} ${t.people === 1 ? 'person' : 'people'}</span></div>
+        <div class="meta"><span><a href="tel:${esc(t.phone)}">${esc(t.phone)}</a></span><span><a href="${wa(t.phone, 'Hello ' + t.name.split(' ')[0] + ', this is Comfy Dhows about your table on ' + fmtD(t.date) + ' at ' + t.time + '.')}" target="_blank" rel="noopener">WhatsApp</a></span></div></div>
+      <div class="right">${badge(t.status)}</div>
+      <div class="acts">${sel('table', t.ref, t.status, T_ST)}${note('table', t.ref, t.staff_note)}<span class="meta" style="font-size:12px">Sent ${fmtT(t.created_at)}</span></div>
+    </article>`;
+  }
+  function enqCard(e) {
+    const src = e.source === 'manual' ? 'Logged by staff' : 'WhatsApp button on ' + (e.page || 'site');
+    return `<article class="card">
+      <div><div class="who">${esc(e.name || (e.source === 'manual' ? 'Guest' : 'Website visitor'))}</div>
+        <div class="meta"><span>${esc(src)}</span><span>${fmtT(e.created_at)}</span>${e.phone ? `<span><a href="${wa(e.phone)}" target="_blank" rel="noopener">${esc(e.phone)}</a></span>` : ''}</div></div>
+      <div class="right">${badge(e.status)}</div>
+      <div class="msg">${esc(e.message)}</div>
+      <div class="acts">${sel('enquiry', e.id, e.status, E_ST)}${note('enquiry', e.id, e.staff_note)}</div>
+    </article>`;
+  }
+  const list = (items, fn, empty) => items.length ? `<div class="list">${items.map(fn).join('')}</div>` : `<div class="empty">${empty}</div>`;
+
+  function render() {
+    const c = counts(); renderTabs(c);
+    const t = D.today, tm = addD(t, 1);
+    let h = '';
+    if (tab === 'today') {
+      const arr = D.bookings.filter((b) => LIVE.includes(b.status) && b.arrive === t);
+      const dep = D.bookings.filter((b) => b.status === 'checked_in' && b.leave <= t);
+      const tbl = D.tables.filter((x) => x.date === t && ['new', 'confirmed'].includes(x.status)).sort((a, b) => a.time.localeCompare(b.time));
+      h = `<div class="tiles">
+        <button class="tile" data-go="arrivals"><span>ARRIVING TODAY</span><b>${c.arrToday}</b><em>${c.arrTomorrow} tomorrow</em></button>
+        <button class="tile" data-go="bookings" data-f="checked_in"><span>IN HOUSE</span><b>${c.inHouse}</b><em>${c.leaving} leaving today</em></button>
+        <button class="tile" data-go="bookings" data-f="paid"><span>PAID ONLINE</span><b>${c.paidN}</b><em>${KES(c.paidSum)}</em></button>
+        <button class="tile" data-go="tables"><span>NEW TABLE REQUESTS</span><b>${c.newTables}</b><em>to confirm</em></button>
+        <button class="tile" data-go="enquiries"><span>NEW ENQUIRIES</span><b>${c.newEnq}</b><em>to answer</em></button>
+      </div>
+      <div class="bar"><h2>Arriving today · ${fmtD(t, { weekday: 'long', day: 'numeric', month: 'long' })}</h2></div>
+      ${list(arr, bookingCard, 'No arrivals today.')}
+      ${dep.length ? `<div class="bar" style="margin-top:28px"><h2>Checking out</h2></div>${list(dep, bookingCard, '')}` : ''}
+      <div class="bar" style="margin-top:28px"><h2>Tables today</h2></div>
+      ${list(tbl, tableCard, 'No table requests for today.')}`;
+    } else if (tab === 'bookings') {
+      const F = { active: ['Active', (b) => LIVE.includes(b.status) || b.status === 'pending_payment'], paid: ['Paid online', (b) => !!b.paid_at], pay_on_arrival: ['Pay on arrival', (b) => b.status === 'pay_on_arrival'], checked_in: ['In house', (b) => b.status === 'checked_in'], done: ['Checked out', (b) => b.status === 'checked_out'], off: ['Cancelled / not paid', (b) => ['cancelled', 'payment_failed'].includes(b.status)], all: ['All', () => true] };
+      const qq = q.toLowerCase();
+      const rows = D.bookings.filter(F[bFilter][1]).filter((b) => !qq || [b.name, b.ref, b.phone, b.email].join(' ').toLowerCase().includes(qq));
+      h = `<div class="bar"><h2>Bookings</h2><input class="search" id="q" type="search" placeholder="Search name, phone or ref" value="${esc(q)}"><button class="btn ghost sm" id="csv" type="button">DOWNLOAD CSV</button></div>
+      <div class="chips">${Object.entries(F).map(([k, [l]]) => `<button class="chip" data-f="${k}" aria-pressed="${bFilter === k}">${l}</button>`).join('')}</div>
+      ${list(rows, bookingCard, 'No bookings here yet.')}`;
+    } else if (tab === 'arrivals') {
+      const up = D.bookings.filter((b) => LIVE.includes(b.status) && b.arrive >= t && b.status !== 'checked_in').sort((a, b) => a.arrive.localeCompare(b.arrive));
+      const days = [...new Set(up.map((b) => b.arrive))];
+      h = `<div class="bar"><h2>Upcoming arrivals</h2></div>` + (days.length ? days.map((d) => `<h3 class="day">${d === t ? 'Today' : d === tm ? 'Tomorrow' : ''}${d === t || d === tm ? ' · ' : ''}${fmtD(d, { weekday: 'long', day: 'numeric', month: 'long' })}</h3>${list(up.filter((b) => b.arrive === d), bookingCard, '')}`).join('') : `<div class="empty">No upcoming arrivals.</div>`);
+    } else if (tab === 'tables') {
+      const up = D.tables.filter((x) => x.date >= t).sort((a, b) => (a.date + a.time).localeCompare(b.date + b.time));
+      const past = D.tables.filter((x) => x.date < t);
+      h = `<div class="bar"><h2>Table requests</h2></div>${list(up, tableCard, 'No upcoming table requests.')}${past.length ? `<div class="bar" style="margin-top:28px"><h2>Past</h2></div>${list(past, tableCard, '')}` : ''}`;
+    } else if (tab === 'enquiries') {
+      h = `<div class="two"><div><div class="bar"><h2>Enquiries</h2></div>
+        <p class="help">A row appears each time a visitor taps a WhatsApp button on the website, with the message the button pre-filled. The chat itself stays in WhatsApp, so log the details on the right once you’ve spoken to them.</p>
+        ${list(D.enquiries, enqCard, 'No enquiries yet.')}</div>
+        <form class="panel" id="enqForm"><h3>Log a WhatsApp enquiry</h3>
+          <label class="f">GUEST NAME<input name="name" autocomplete="off"></label>
+          <label class="f">PHONE<input name="phone" inputmode="tel" autocomplete="off"></label>
+          <label class="f">WHAT THEY ASKED<textarea name="message" rows="4" required></textarea></label>
+          <button class="btn" type="submit" style="width:100%">SAVE ENQUIRY</button></form></div>`;
+    } else if (tab === 'subscribers') {
+      h = `<div class="bar"><h2>Newsletter sign-ups</h2></div>` + (D.subscribers.length ? `<table class="subs"><thead><tr><th>Email</th><th>Signed up</th></tr></thead><tbody>${D.subscribers.map((s) => `<tr><td><a href="mailto:${esc(s.email)}">${esc(s.email)}</a></td><td>${fmtT(s.created_at)}</td></tr>`).join('')}</tbody></table>` : `<div class="empty">No sign-ups yet.</div>`);
+    }
+    $('#view').innerHTML = h;
+    bind();
+  }
+
+  function bind() {
+    const v = $('#view');
+    v.querySelectorAll('[data-go]').forEach((b) => b.onclick = () => { tab = b.dataset.go; if (b.dataset.f) bFilter = b.dataset.f; render(); });
+    v.querySelectorAll('.chip').forEach((b) => b.onclick = () => { bFilter = b.dataset.f; render(); });
+    const qi = $('#q'); if (qi) qi.oninput = () => { q = qi.value; const pos = qi.selectionStart; render(); const n = $('#q'); n.focus(); try { n.setSelectionRange(pos, pos); } catch (e) {} };
+    const csv = $('#csv'); if (csv) csv.onclick = downloadCsv;
+    v.querySelectorAll('select[data-kind]').forEach((s) => s.onchange = async () => {
+      try { await api('/api/admin/update', { kind: s.dataset.kind, id: s.dataset.kind === 'enquiry' ? Number(s.dataset.id) : s.dataset.id, status: s.value }); toast('Saved: ' + LABEL[s.value]); load(); } catch (e) { toast(e.message); }
+    });
+    v.querySelectorAll('input.note').forEach((i) => { i.dataset.orig = i.value; i.onchange = async () => {
+      try { await api('/api/admin/update', { kind: i.dataset.kind, id: i.dataset.kind === 'enquiry' ? Number(i.dataset.id) : i.dataset.id, staff_note: i.value }); toast('Note saved'); load(); } catch (e) { toast(e.message); }
+    }; });
+    const f = $('#enqForm'); if (f) f.onsubmit = async (e) => {
+      e.preventDefault(); const d = Object.fromEntries(new FormData(f));
+      try { await api('/api/admin/enquiry', d); toast('Enquiry saved'); load(); } catch (er) { toast(er.message); }
+    };
+  }
+
+  function downloadCsv() {
+    const cols = ['ref', 'status', 'name', 'phone', 'email', 'room', 'arrive', 'leave', 'nights', 'adults', 'children', 'amount', 'pay', 'paid_at', 'paystack_channel', 'notes', 'staff_note', 'created_at'];
+    const cell = (x) => { let s = String(x == null ? '' : x); if (/^[=+\-@]/.test(s)) s = "'" + s; return '"' + s.replace(/"/g, '""') + '"'; };
+    const rows = [cols.join(',')].concat(D.bookings.map((b) => cols.map((k) => cell(k === 'email' && !b.email_given ? '' : b[k])).join(',')));
+    const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([rows.join('\n')], { type: 'text/csv' })); a.download = 'comfy-dhows-bookings-' + D.today + '.csv'; a.click();
+  }
+
+  if (token) start(); else $('#pass').focus();
+})();
+</script>
+</body>
+</html>

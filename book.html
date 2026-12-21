@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Comfy Dhows Hotel – Book your stay</title>
+<script>if(/github\.io$/.test(location.hostname))location.replace("https://comfy-dhows.comfy-dhows-preview.workers.dev/"+location.pathname.split("/").pop()+location.search);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="description" content="Comfy Dhows Hotel: a small garden hotel at Mnarani, Kilifi, on the Kenyan coast.">
@@ -25,6 +26,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,textarea:focus-visible{
 .fld{min-height:50px;padding:0 14px;border:1px solid #CDBFA9;border-radius:2px;font:inherit;font-size:16px;color:#1F1A17;background:#FFFFFF;box-sizing:border-box;width:100%}.fld:focus{border-color:#8C6B3E}
 .room{transition:border-color 200ms,box-shadow 200ms}.room input{accent-color:#8C6B3E}.room:has(input:checked){border-color:#8C6B3E !important;box-shadow:inset 0 0 0 1px #8C6B3E}.room:has(input:disabled){opacity:.5;cursor:not-allowed}
 .step-in{animation:rise 400ms cubic-bezier(.2,.7,.2,1) both}
+.spin{animation:spin 900ms linear infinite}@keyframes spin{to{transform:rotate(360deg)}}
 @keyframes rise{from{opacity:0;transform:translateY(12px)}}
 @media (prefers-reduced-motion:reduce){.step-in{animation:none}}
 @media (max-width:1100px){.nav{display:none !important}}
@@ -67,7 +69,7 @@ h1,h2,h3{text-wrap:balance}
 <div style="position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; padding: 40px clamp(20px, 3vw, 40px) 0 clamp(20px, 6.3vw, 91px)">
 <nav aria-label="Breadcrumb" style="margin: 0 0 16px; font-size: 12px; font-weight: 500; letter-spacing: 0.2em; color: #F1EAE0"><a href="index.html" style="color: #FFFFFF; text-decoration: none">HOME</a><span aria-hidden="true" style="margin: 0 12px; opacity: 0.7">/</span><span aria-current="page">BOOK YOUR STAY</span></nav>
 <h1 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(42px, 4.6vw, 64px); line-height: 1.04; letter-spacing: -0.02em; color: #FFFFFF">Book your stay</h1>
-<p style="margin: 14px 0 0; max-width: 460px; font-size: 16px; color: #F1EAE0">Three short steps. No payment now: you pay when you arrive.</p>
+<p style="margin: 14px 0 0; max-width: 460px; font-size: 16px; color: #F1EAE0">Three short steps. Pay securely online with M-Pesa or card, or pay when you arrive.</p>
 </div>
 </section>
 
@@ -128,7 +130,7 @@ h1,h2,h3{text-wrap:balance}
 <div style="display: flex; flex-wrap: wrap; gap: 20px">
 <label style="flex: 1 1 100%; display: flex; flex-direction: column; gap: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">FULL NAME<input class="fld" type="text" autocomplete="name" value="{{ name }}" onChange="{{ setName }}"></label>
 <label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">PHONE OR WHATSAPP<input class="fld" type="tel" inputmode="tel" autocomplete="tel" placeholder="+254" value="{{ phone }}" onChange="{{ setPhone }}"></label>
-<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">{{ emailLabel }}<input class="fld" type="email" inputmode="email" autocomplete="email" value="{{ email }}" onChange="{{ setEmail }}"></label>
+<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">{{ emailLabel }}<input class="fld" type="text" inputmode="email" autocapitalize="off" autocorrect="off" spellcheck="false" autocomplete="email" value="{{ email }}" onChange="{{ setEmail }}"></label>
 <label style="flex: 1 1 100%; display: flex; flex-direction: column; gap: 8px; font-size: 11px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">ANYTHING WE SHOULD KNOW? (OPTIONAL)<textarea class="fld" rows="3" value="{{ notes }}" onChange="{{ setNotes }}" placeholder="Arrival time, a cot, airport pick-up…" style="padding: 12px 14px; resize: vertical; letter-spacing: 0; font-weight: 400"></textarea></label>
 </div>
 <fieldset style="margin: 28px 0 0; padding: 0; border: 0">
@@ -137,8 +139,8 @@ h1,h2,h3{text-wrap:balance}
 <label class="room" style="display: flex; gap: 14px; align-items: flex-start; padding: 16px; border: 1px solid #E6DCCB; background: #FFFFFF; cursor: pointer">
 <input type="radio" name="pay" value="now" checked="{{ payNow }}" onChange="{{ pickPayNow }}" style="width: 20px; height: 20px; margin: 2px 0 0; flex: none">
 <span style="flex: 1; min-width: 0"><span style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 4px 12px"><span style="font-size: 16px; font-weight: 600">Pay now</span><span style="font-size: 15px; font-weight: 600; color: #8C6B3E">KES {{ totalText }}</span></span>
-<span style="display: block; margin-top: 2px; font-size: 14px; color: #4E4540">Card or M-Pesa, in a secure Paystack window.</span>
-<span style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px"><span style="padding: 4px 10px; border: 1px solid #CDBFA9; border-radius: 99px; font-size: 12px; font-weight: 600">M-Pesa</span><span style="padding: 4px 10px; border: 1px solid #CDBFA9; border-radius: 99px; font-size: 12px; font-weight: 600">Visa</span><span style="padding: 4px 10px; border: 1px solid #CDBFA9; border-radius: 99px; font-size: 12px; font-weight: 600">Mastercard</span></span></span>
+<span style="display: block; margin-top: 2px; font-size: 14px; color: #4E4540">We’ll take you to Paystack’s secure page to pay.</span>
+<span style="display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px"><span style="padding: 4px 10px; border: 1px solid #CDBFA9; border-radius: 99px; font-size: 12px; font-weight: 600">M-Pesa</span><span style="padding: 4px 10px; border: 1px solid #CDBFA9; border-radius: 99px; font-size: 12px; font-weight: 600">Visa</span><span style="padding: 4px 10px; border: 1px solid #CDBFA9; border-radius: 99px; font-size: 12px; font-weight: 600">Mastercard</span><span style="padding: 4px 10px; border: 1px solid #CDBFA9; border-radius: 99px; font-size: 12px; font-weight: 600">Airtel Money</span></span></span>
 </label>
 <label class="room" style="display: flex; gap: 14px; align-items: flex-start; padding: 16px; border: 1px solid #E6DCCB; background: #FFFFFF; cursor: pointer">
 <input type="radio" name="pay" value="later" checked="{{ payLater }}" onChange="{{ pickPayLater }}" style="width: 20px; height: 20px; margin: 2px 0 0; flex: none">
@@ -146,7 +148,7 @@ h1,h2,h3{text-wrap:balance}
 </label>
 </div>
 <sc-if value="{{ payNow }}" hint-placeholder-val="{{ true }}">
-<p style="margin: 14px 0 0; display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; color: #4E4540"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1F3A30" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><rect x="5" y="10.5" width="14" height="10" rx="1.5"></rect><path d="M8 10.5V7.5a4 4 0 018 0v3"></path></svg><span>Payment is handled by Paystack. Your card details and M-Pesa PIN never touch this site. <strong style="color: #8F2A10">Test mode: no real money is taken.</strong></span></p>
+<p style="margin: 14px 0 0; display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; color: #4E4540"><svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1F3A30" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="flex: none; margin-top: 1px"><rect x="5" y="10.5" width="14" height="10" rx="1.5"></rect><path d="M8 10.5V7.5a4 4 0 018 0v3"></path></svg><span>You’ll choose M-Pesa, card or Airtel Money on Paystack, then come straight back here. Your card details and M-Pesa PIN never touch this site. <strong style="color: #8F2A10">Test mode: no real money is taken.</strong></span></p>
 </sc-if>
 </fieldset>
 
@@ -165,6 +167,14 @@ h1,h2,h3{text-wrap:balance}
 </div>
 </sc-if>
 
+<sc-if value="{{ isVerifying }}" hint-placeholder-val="{{ false }}">
+<section role="status" style="text-align: center; padding: 40px 0">
+<span aria-hidden="true" class="spin" style="display: inline-block; width: 44px; height: 44px; border-radius: 999px; border: 3px solid #E6DCCB; border-top-color: #8C6B3E"></span>
+<p style="margin: 20px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 26px">Checking your payment…</p>
+<p style="margin: 0; color: #6B5F57">This takes a few seconds. Please don’t close the page.</p>
+</section>
+</sc-if>
+
 <sc-if value="{{ isDone }}" hint-placeholder-val="{{ false }}">
 <section class="step-in" aria-labelledby="h-done" style="text-align: center; padding: 24px 0">
 <span aria-hidden="true" style="display: inline-flex; width: 64px; height: 64px; border-radius: 999px; background: #8C6B3E; color: #FFFFFF; align-items: center; justify-content: center"><svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg></span>
@@ -172,8 +182,8 @@ h1,h2,h3{text-wrap:balance}
 <h2 id="h-done" style="margin: 0 0 14px; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 36px; line-height: 1.15">Your request is in, {{ firstName }}</h2>
 <p style="margin: 0 auto 16px; max-width: 460px; color: #4E4540">{{ doneText }}</p>
 <sc-if value="{{ paid }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 auto 28px; display: inline-block; padding: 10px 16px; background: #E4EEE8; color: #1F3A30; font-size: 14px; font-weight: 600">Paid KES {{ totalText }} · Ref {{ paidRef }} · test mode</p></sc-if>
-<sc-if value="{{ notPaid }}" hint-placeholder-val="{{ true }}"><span style="display: block; height: 12px"></span></sc-if>
-<sc-if value="{{ notPaid }}" hint-placeholder-val="{{ true }}"><a href="{{ doneWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; max-width: 340px; margin: 0 auto 12px; min-height: 52px; border-radius: 2px; background: #1F3A30; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.1em">SEND BOOKING ON WHATSAPP</a></sc-if>
+<sc-if value="{{ hasBookingRef }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 auto 24px; display: inline-block; padding: 10px 16px; background: #F3EADB; font-size: 14px; font-weight: 600">Booking ref {{ bookingRef }} · pay on arrival</p></sc-if>
+<sc-if value="{{ notPaid }}" hint-placeholder-val="{{ true }}"><a href="{{ doneWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; max-width: 340px; margin: 0 auto 12px; min-height: 52px; border-radius: 2px; background: #1F3A30; color: #FFFFFF; text-decoration: none; font-size: 13px; font-weight: 600; letter-spacing: 0.1em">ALSO MESSAGE US ON WHATSAPP</a></sc-if>
 <a href="index.html" class="bz" style="display: inline-flex; align-items: center; min-height: 50px; padding: 0 28px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 12px; font-weight: 600; letter-spacing: 0.14em">BACK TO HOME</a>
 </section>
 </sc-if>
@@ -255,14 +265,14 @@ h1,h2,h3{text-wrap:balance}
 <label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px"></label>
 </div>
 <sc-if value="{{ hasTErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 14px">{{ tErr }}</p></sc-if>
-<button type="button" class="bz" onClick="{{ sendTable }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">REQUEST TABLE</button>
+<button type="button" class="bz" onClick="{{ sendTable }}" disabled="{{ tSaving }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">{{ tBtn }}</button>
 </sc-if>
 <sc-if value="{{ tableDone }}" hint-placeholder-val="{{ false }}">
 <div role="status" style="text-align: center; padding: 18px 0 6px">
 <span aria-hidden="true" style="display: inline-flex; width: 56px; height: 56px; border-radius: 999px; background: #8C6B3E; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg></span>
-<p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Almost done</p>
+<sc-if value="{{ tSaved }}" hint-placeholder-val="{{ true }}"><p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Table requested</p></sc-if><sc-if value="{{ tNotSaved }}" hint-placeholder-val="{{ false }}"><p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Almost done</p></sc-if>
 <p style="margin: 0 0 6px; font-size: 16px; font-weight: 600">{{ tSummary }}</p>
-<p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">Tap below to send it to us on WhatsApp. We’ll confirm there.</p>
+<sc-if value="{{ tSaved }}" hint-placeholder-val="{{ true }}"><p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">We’ve got your request and will confirm on WhatsApp at {{ tPhone }}.</p></sc-if><sc-if value="{{ tNotSaved }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">We couldn’t save it online. Tap below to send it to us on WhatsApp instead.</p></sc-if>
 <sc-if value="{{ hasWa }}" hint-placeholder-val="{{ false }}"><a href="{{ tWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 50px; margin-bottom: 10px; border-radius: 4px; background: #1F3A30; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600">Send on WhatsApp</a></sc-if>
 <button type="button" onClick="{{ closeTable }}" style="width: 100%; min-height: 50px; border: 1px solid #1F1A17; border-radius: 4px; background: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Done</button>
 </div>
@@ -292,13 +302,11 @@ h1,h2,h3{text-wrap:balance}
 class Component extends DCLogic {
   constructor(props) {
     super(props);
-    this.state = { pay: 'now', paying: false, paidRef: '', step: 1, menuOpen: false, arrive: this.addDays(1), leave: this.addDays(3), adults: 2, children: 0, room: '', name: '', phone: '', email: '', notes: '', error: '' };
+    this.state = { pay: 'now', paying: false, paidRef: '', bookingRef: '', verifyRef: '', step: 1, menuOpen: false, arrive: this.addDays(1), leave: this.addDays(3), adults: 2, children: 0, room: '', name: '', phone: '', email: '', notes: '', error: '' };
     this.prefill();
-    Object.assign(this.state, { tableOpen: false, tDone: false, tDate: '', tTime: '', tPeople: 2, tName: '', tPhone: '', tErr: '' });
-  }
-  paystackKey() {
-    // Paystack PUBLIC test key (pk_test_...). Never put the secret key (sk_...) here.
-    return 'pk_test_478094a9c2c8d38a07ca6b7be10abfaf96f41ced';
+    Object.assign(this.state, { tableOpen: false, tDone: false, tDate: '', tTime: '', tPeople: 2, tName: '', tPhone: '', tErr: '', tSaving: false, tSaved: false });
+    this.watchWa();
+    if (this.state.verifyRef) setTimeout(() => this.verify(), 0);
   }
   demoRates() { return { garden: 6500, standard: 5000, family: 9500 }; }
   prefill() {
@@ -313,32 +321,37 @@ class Component extends DCLogic {
       const caps = { garden: 2, standard: 2, family: 4 }, r = q.get('room');
       if (caps[r] && st.adults + st.children <= caps[r]) st.room = r;
       if (okD(inn) && st.leave) st.step = 2;
+      const ref = q.get('reference') || q.get('trxref');
+      if (ref) { st.step = 5; st.verifyRef = ref; }
     } catch (e) {}
   }
-  loadPaystack() {
-    if (window.PaystackPop) return Promise.resolve();
-    return new Promise((res, rej) => { const sc = document.createElement('script'); sc.src = 'https://js.paystack.co/v2/inline.js'; sc.onload = res; sc.onerror = rej; document.head.appendChild(sc); });
+  payload() {
+    const s = this.state;
+    return { room: s.room, arrive: s.arrive, leave: s.leave, adults: s.adults, children: s.children, name: s.name.trim(), phone: s.phone.trim(), email: s.email.trim(), notes: s.notes.trim(), pay: s.pay };
   }
   total() { const r = this.demoRates()[this.state.room]; return r ? r * this.nights() : 0; }
   pay() {
-    const s = this.state, key = this.paystackKey();
-    if (!/^pk_test_[A-Za-z0-9]{20,}$/.test(key)) { this.setState({ error: 'The Paystack test key isn’t set yet, so online payment is off. Choose Pay on arrival to finish your booking.' }); return; }
     this.setState({ paying: true, error: '' });
-    this.loadPaystack().then(() => {
-      const popup = new window.PaystackPop();
-      popup.newTransaction({
-        key, email: s.email.trim(), amount: this.total() * 100, currency: 'KES', channels: ['card', 'mobile_money'],
-        reference: 'CDH-' + Date.now(),
-        metadata: { custom_fields: [
-          { display_name: 'Guest', variable_name: 'guest', value: s.name.trim() },
-          { display_name: 'Phone', variable_name: 'phone', value: s.phone.trim() },
-          { display_name: 'Stay', variable_name: 'stay', value: s.room + ' ' + s.arrive + ' to ' + s.leave }
-        ] },
-        onSuccess: (t) => { this.setState({ paying: false, paidRef: (t && (t.reference || t.trxref)) || 'test', step: 4 }); this.toTop(); },
-        onCancel: () => this.setState({ paying: false, error: 'Payment was cancelled. Try again, or choose Pay on arrival.' }),
-        onError: (e) => this.setState({ paying: false, error: 'Paystack couldn’t start: ' + ((e && e.message) || 'unknown error') + '. Choose Pay on arrival or try again.' })
-      });
-    }).catch(() => this.setState({ paying: false, error: 'We couldn’t reach Paystack. Check your connection, or choose Pay on arrival.' }));
+    this.post('/api/bookings', this.payload())
+      .then((j) => { if (!j.redirect) throw new Error('Paystack didn’t return a payment page.'); window.location.href = j.redirect; })
+      .catch((e) => this.setState({ paying: false, error: 'We couldn’t open Paystack: ' + e.message + ' Try again, or choose Pay on arrival.' }));
+  }
+  reserve() {
+    this.setState({ paying: true, error: '' });
+    this.post('/api/bookings', this.payload())
+      .then((j) => { this.setState({ paying: false, bookingRef: j.ref || '', step: 4 }); this.toTop(); })
+      .catch((e) => this.setState({ paying: false, error: 'We couldn’t save your booking: ' + e.message + ' Please try again or send it on WhatsApp.' }));
+  }
+  verify() {
+    const ref = this.state.verifyRef;
+    if (!ref || this.verifying) return; this.verifying = true;
+    fetch('/api/paystack/verify?reference=' + encodeURIComponent(ref)).then((r) => r.json()).then((j) => {
+      try { history.replaceState(null, '', location.pathname); } catch (e) {}
+      const b = j.booking || {};
+      const base = { room: b.room || '', arrive: b.arrive || this.state.arrive, leave: b.leave || this.state.leave, adults: b.adults || 2, children: b.children || 0, name: b.name || '', phone: b.phone || '', email: b.email || '', bookingRef: b.ref || ref };
+      if (j.paid) this.setState({ ...base, pay: 'now', paidRef: j.reference || ref, step: 4 });
+      else this.setState({ ...base, pay: 'now', step: 3, error: 'Your payment wasn’t completed' + (j.message ? ' (' + j.message + ')' : '') + '. Try again, or choose Pay on arrival.' });
+    }).catch(() => this.setState({ step: 3, error: 'We couldn’t check your payment. If you paid, we’ll still see it. Message us on WhatsApp to confirm.' }));
   }
   addDays(n) { const d = new Date(); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); }
   nights() {
@@ -359,10 +372,23 @@ class Component extends DCLogic {
     if (s.step === 3) {
       if (!s.name.trim()) return 'Add your full name so we know who is coming.';
       if (s.phone.replace(/\D/g, '').length < 9) return 'Add a phone or WhatsApp number so we can confirm your booking.';
-      if (s.pay === 'now' && !s.email.trim()) return 'Add your email so Paystack can send your payment receipt.';
       if (s.email.trim() && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.email.trim())) return 'Check your email address.';
     }
     return '';
+  }
+  post(url, body) {
+    return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+      .then((r) => r.json().catch(() => ({})).then((j) => { if (!r.ok) throw new Error(j.error || 'Request failed'); return j; }));
+  }
+  watchWa() {
+    if (window.__cdWa) return; window.__cdWa = true;
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest && e.target.closest('a[href*="wa.me/"]');
+      if (!a) return;
+      let msg = ''; try { msg = new URL(a.href).searchParams.get('text') || ''; } catch (x) {}
+      const body = JSON.stringify({ source: 'whatsapp', page: location.pathname.split('/').pop() || 'index.html', message: msg });
+      try { navigator.sendBeacon('/api/enquiries', new Blob([body], { type: 'application/json' })); } catch (x) {}
+    }, true);
   }
   bookUrl(room) {
     const s = this.state, p = new URLSearchParams();
@@ -394,13 +420,16 @@ class Component extends DCLogic {
       tLess: () => this.setState({ tPeople: Math.max(1, s.tPeople - 1) }), tMore: () => this.setState({ tPeople: Math.min(12, s.tPeople + 1) }),
       tName: s.tName, setTName: (e) => this.setState({ tName: e.target.value, tErr: '' }),
       tPhone: s.tPhone, setTPhone: (e) => this.setState({ tPhone: e.target.value, tErr: '' }),
-      tErr: s.tErr, hasTErr: !!s.tErr, tSummary: summary, hasWa: !!WHATSAPP,
+      tErr: s.tErr, hasTErr: !!s.tErr, tSaved: !!s.tSaved, tNotSaved: !s.tSaved, tBtn: s.tSaving ? 'SENDING…' : 'REQUEST TABLE', tSaving: !!s.tSaving, tSummary: summary, hasWa: !!WHATSAPP,
       tWaHref: wa('Hello Comfy Dhows, I would like to book a table: ' + summary + '. Name: ' + s.tName + '.'),
       sendTable: () => {
         if (!s.tTime) return this.setState({ tErr: 'Pick a time for your table.' });
         if (!s.tName.trim()) return this.setState({ tErr: 'Add your name so we know who is coming.' });
         if (s.tPhone.replace(/\D/g, '').length < 9) return this.setState({ tErr: 'Add a phone or WhatsApp number so we can confirm.' });
-        this.setState({ tDone: true, tErr: '' });
+        this.setState({ tSaving: true, tErr: '' });
+        this.post('/api/tables', { date: tDate, time: s.tTime, people: s.tPeople, name: s.tName.trim(), phone: s.tPhone.trim() })
+          .then(() => this.setState({ tSaving: false, tSaved: true, tDone: true }))
+          .catch(() => this.setState({ tSaving: false, tSaved: false, tDone: true }));
       }
     };
   }
@@ -438,15 +467,15 @@ class Component extends DCLogic {
       steps, rooms,
       guestsText: s.adults + (s.adults === 1 ? ' adult' : ' adults') + (s.children ? ', ' + s.children + (s.children === 1 ? ' child' : ' children') : ''),
       counters: [counter('adults', 'Adults', 'Age 13 and over', 1, 4), counter('children', 'Children', 'Age 2 to 12', 0, 3)],
-      isStep1: s.step === 1, isStep2: s.step === 2, isStep3: s.step === 3, isDone: s.step === 4,
+      isStep1: s.step === 1, isStep2: s.step === 2, isStep3: s.step === 3, isDone: s.step === 4, isStep3or5: false,
       notDone: s.step < 4, canBack: s.step > 1 && s.step < 4,
-      nextLabel: s.paying ? 'OPENING PAYSTACK…' : s.step === 3 ? (s.pay === 'now' ? 'PAY KES ' + this.total().toLocaleString('en-KE') : 'CONFIRM BOOKING') : 'CONTINUE',
+      nextLabel: s.paying ? (s.pay === 'now' ? 'TAKING YOU TO PAYSTACK…' : 'SAVING…') : s.step === 3 ? (s.pay === 'now' ? 'PAY KES ' + this.total().toLocaleString('en-KE') : 'CONFIRM BOOKING') : 'CONTINUE',
       paying: s.paying, payNow: s.pay === 'now', payLater: s.pay !== 'now',
       pickPayNow: () => this.setState({ pay: 'now', error: '' }), pickPayLater: () => this.setState({ pay: 'later', error: '' }),
-      emailLabel: s.pay === 'now' ? 'EMAIL (FOR YOUR RECEIPT)' : 'EMAIL (OPTIONAL)',
+      emailLabel: s.pay === 'now' ? 'EMAIL (OPTIONAL, FOR A PAYSTACK RECEIPT)' : 'EMAIL (OPTIONAL)', isVerifying: s.step === 5, bookingRef: s.bookingRef, hasBookingRef: !!s.bookingRef && !s.paidRef,
       totalText: this.total() ? this.total().toLocaleString('en-KE') : '–',
       paid: !!s.paidRef, notPaid: !s.paidRef, paidRef: s.paidRef,
-      doneText: s.paidRef ? 'Your ' + (roomDefs.find((r) => r.id === s.room) || {}).name + ' is paid and booked. We’ll send the details to ' + s.email.trim() + ' and on WhatsApp at ' + s.phone.trim() + '.' : 'We’ll confirm your ' + ((roomDefs.find((r) => r.id === s.room) || {}).name || 'room') + ' on WhatsApp at ' + s.phone.trim() + ' within [time]. You pay when you arrive. Tap below to send your booking to us on WhatsApp.',
+      doneText: s.paidRef ? 'Your ' + ((roomDefs.find((r) => r.id === s.room) || {}).name || 'room') + ' is paid and booked. We’ll be in touch on WhatsApp at ' + s.phone.trim() + '.' : 'We’ll confirm your ' + ((roomDefs.find((r) => r.id === s.room) || {}).name || 'room') + ' on WhatsApp at ' + s.phone.trim() + ' within [time]. You pay when you arrive.',
       doneWaHref: 'https://wa.me/254716114989?text=' + encodeURIComponent('Hello Comfy Dhows, I would like to book the ' + ((roomDefs.find((r) => r.id === s.room) || {}).name || 'room') + ' from ' + this.fmt(s.arrive) + ' to ' + this.fmt(s.leave) + ' for ' + s.adults + ' adult(s)' + (s.children ? ' and ' + s.children + ' child(ren)' : '') + '. I will pay on arrival. Name: ' + s.name.trim() + ', phone: ' + s.phone.trim() + (s.notes.trim() ? '. Note: ' + s.notes.trim() : '')),
       today: this.addDays(0), leaveMin: s.arrive ? nextDay(s.arrive) : this.addDays(1),
       arrive: s.arrive, leave: s.leave, name: s.name, phone: s.phone, email: s.email, notes: s.notes,
@@ -458,7 +487,7 @@ class Component extends DCLogic {
       firstName: s.name.trim().split(' ')[0] || 'friend',
       menuOpen: s.menuOpen, menuOpenStr: s.menuOpen ? 'true' : 'false',
       openMenu: () => this.setState({ menuOpen: true }), closeMenu: () => this.setState({ menuOpen: false }),
-      next: () => { const err = this.validate(); if (err) this.setState({ error: err }); else if (s.step === 3 && s.pay === 'now') { this.pay(); } else { this.setState({ step: s.step + 1, error: '' }); this.toTop(); } },
+      next: () => { const err = this.validate(); if (err) this.setState({ error: err }); else if (s.step === 3 && s.pay === 'now') { this.pay(); } else if (s.step === 3) { this.reserve(); } else { this.setState({ step: s.step + 1, error: '' }); this.toTop(); } },
       back: () => { this.setState({ step: s.step - 1, error: '' }); this.toTop(); }
     };
   }

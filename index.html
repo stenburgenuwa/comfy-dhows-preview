@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <title>Comfy Dhows Hotel – Home</title>
+<script>if(/github\.io$/.test(location.hostname))location.replace("https://comfy-dhows.comfy-dhows-preview.workers.dev/"+location.pathname.split("/").pop()+location.search);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <meta name="description" content="Comfy Dhows Hotel: a small garden hotel at Mnarani, Kilifi, on the Kenyan coast.">
@@ -277,7 +278,7 @@ h1,h2,h3{text-wrap:balance}
 <sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; padding: 14px 16px; border: 1px solid rgba(255,255,255,0.35); font-size: 14px; color: #FFFFFF">Asante! You’re on the list.</p></sc-if>
 <sc-if value="{{ notSubscribed }}" hint-placeholder-val="{{ true }}">
 <div style="display: flex">
-<label style="flex: 1; display: flex; min-width: 0"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email address</span><input type="email" placeholder="Enter your email" value="{{ email }}" onChange="{{ setEmail }}" style="flex: 1; min-width: 0; min-height: 48px; border: 1px solid rgba(255,255,255,0.45); border-right: 0; background: transparent; padding: 0 16px; font: inherit; font-size: 14px; color: #FFFFFF"></label>
+<label style="flex: 1; display: flex; min-width: 0"><span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Email address</span><input type="text" inputmode="email" autocomplete="email" autocapitalize="off" autocorrect="off" spellcheck="false" placeholder="Enter your email" value="{{ email }}" onChange="{{ setEmail }}" style="flex: 1; min-width: 0; min-height: 48px; border: 1px solid rgba(255,255,255,0.45); border-right: 0; background: transparent; padding: 0 16px; font: inherit; font-size: 14px; color: #FFFFFF"></label>
 <button type="button" class="bz" onClick="{{ subscribe }}" style="min-height: 50px; padding: 0 20px; border: 0; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 12px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">SUBSCRIBE</button>
 </div>
 <sc-if value="{{ hasEmailError }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 8px 0 0; font-size: 13px; color: #FFD9C7">{{ emailError }}</p></sc-if>
@@ -324,14 +325,14 @@ h1,h2,h3{text-wrap:balance}
 <label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 13px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 16px"></label>
 </div>
 <sc-if value="{{ hasTErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 14px">{{ tErr }}</p></sc-if>
-<button type="button" class="bz" onClick="{{ sendTable }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">REQUEST TABLE</button>
+<button type="button" class="bz" onClick="{{ sendTable }}" disabled="{{ tSaving }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">{{ tBtn }}</button>
 </sc-if>
 <sc-if value="{{ tableDone }}" hint-placeholder-val="{{ false }}">
 <div role="status" style="text-align: center; padding: 18px 0 6px">
 <span aria-hidden="true" style="display: inline-flex; width: 56px; height: 56px; border-radius: 999px; background: #8C6B3E; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg></span>
-<p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Almost done</p>
+<sc-if value="{{ tSaved }}" hint-placeholder-val="{{ true }}"><p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Table requested</p></sc-if><sc-if value="{{ tNotSaved }}" hint-placeholder-val="{{ false }}"><p style="margin: 16px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Almost done</p></sc-if>
 <p style="margin: 0 0 6px; font-size: 16px; font-weight: 600">{{ tSummary }}</p>
-<p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">Tap below to send it to us on WhatsApp. We’ll confirm there.</p>
+<sc-if value="{{ tSaved }}" hint-placeholder-val="{{ true }}"><p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">We’ve got your request and will confirm on WhatsApp at {{ tPhone }}.</p></sc-if><sc-if value="{{ tNotSaved }}" hint-placeholder-val="{{ false }}"><p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">We couldn’t save it online. Tap below to send it to us on WhatsApp instead.</p></sc-if>
 <sc-if value="{{ hasWa }}" hint-placeholder-val="{{ false }}"><a href="{{ tWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 50px; margin-bottom: 10px; border-radius: 4px; background: #1F3A30; color: #FFFFFF; text-decoration: none; font-size: 14px; font-weight: 600">Send on WhatsApp</a></sc-if>
 <button type="button" onClick="{{ closeTable }}" style="width: 100%; min-height: 50px; border: 1px solid #1F1A17; border-radius: 4px; background: #FFFFFF; font: inherit; font-size: 14px; font-weight: 600; cursor: pointer">Done</button>
 </div>
@@ -364,9 +365,24 @@ class Component extends DCLogic {
   constructor(props) {
     super(props);
     this.state = { slide: 0, menuOpen: false, guestsOpen: false, adults: 2, children: 0, arrive: this.addDays(1), leave: this.addDays(3), email: '', emailError: '', subscribed: false };
-    Object.assign(this.state, { tableOpen: false, tDone: false, tDate: '', tTime: '', tPeople: 2, tName: '', tPhone: '', tErr: '' });
+    Object.assign(this.state, { tableOpen: false, tDone: false, tDate: '', tTime: '', tPeople: 2, tName: '', tPhone: '', tErr: '', tSaving: false, tSaved: false });
+    this.watchWa();
   }
   addDays(n) { const d = new Date(); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); }
+  post(url, body) {
+    return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
+      .then((r) => r.json().catch(() => ({})).then((j) => { if (!r.ok) throw new Error(j.error || 'Request failed'); return j; }));
+  }
+  watchWa() {
+    if (window.__cdWa) return; window.__cdWa = true;
+    document.addEventListener('click', (e) => {
+      const a = e.target.closest && e.target.closest('a[href*="wa.me/"]');
+      if (!a) return;
+      let msg = ''; try { msg = new URL(a.href).searchParams.get('text') || ''; } catch (x) {}
+      const body = JSON.stringify({ source: 'whatsapp', page: location.pathname.split('/').pop() || 'index.html', message: msg });
+      try { navigator.sendBeacon('/api/enquiries', new Blob([body], { type: 'application/json' })); } catch (x) {}
+    }, true);
+  }
   bookUrl(room) {
     const s = this.state, p = new URLSearchParams();
     if (s.arrive) p.set('in', s.arrive);
@@ -397,13 +413,16 @@ class Component extends DCLogic {
       tLess: () => this.setState({ tPeople: Math.max(1, s.tPeople - 1) }), tMore: () => this.setState({ tPeople: Math.min(12, s.tPeople + 1) }),
       tName: s.tName, setTName: (e) => this.setState({ tName: e.target.value, tErr: '' }),
       tPhone: s.tPhone, setTPhone: (e) => this.setState({ tPhone: e.target.value, tErr: '' }),
-      tErr: s.tErr, hasTErr: !!s.tErr, tSummary: summary, hasWa: !!WHATSAPP,
+      tErr: s.tErr, hasTErr: !!s.tErr, tSaved: !!s.tSaved, tNotSaved: !s.tSaved, tBtn: s.tSaving ? 'SENDING…' : 'REQUEST TABLE', tSaving: !!s.tSaving, tSummary: summary, hasWa: !!WHATSAPP,
       tWaHref: wa('Hello Comfy Dhows, I would like to book a table: ' + summary + '. Name: ' + s.tName + '.'),
       sendTable: () => {
         if (!s.tTime) return this.setState({ tErr: 'Pick a time for your table.' });
         if (!s.tName.trim()) return this.setState({ tErr: 'Add your name so we know who is coming.' });
         if (s.tPhone.replace(/\D/g, '').length < 9) return this.setState({ tErr: 'Add a phone or WhatsApp number so we can confirm.' });
-        this.setState({ tDone: true, tErr: '' });
+        this.setState({ tSaving: true, tErr: '' });
+        this.post('/api/tables', { date: tDate, time: s.tTime, people: s.tPeople, name: s.tName.trim(), phone: s.tPhone.trim() })
+          .then(() => this.setState({ tSaving: false, tSaved: true, tDone: true }))
+          .catch(() => this.setState({ tSaving: false, tSaved: false, tDone: true }));
       }
     };
   }
@@ -456,7 +475,7 @@ class Component extends DCLogic {
       email: s.email, setEmail: (e) => this.setState({ email: e.target.value, emailError: '' }),
       subscribed: s.subscribed, notSubscribed: !s.subscribed,
       emailError: s.emailError, hasEmailError: !!s.emailError,
-      subscribe: () => { if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.email.trim())) this.setState({ emailError: 'Enter a valid email address, like name@example.com.' }); else this.setState({ subscribed: true }); }
+      subscribe: () => { if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(s.email.trim())) this.setState({ emailError: 'Enter a valid email address, like name@example.com.' }); else { this.post('/api/subscribe', { email: s.email.trim() }).catch(() => {}); this.setState({ subscribed: true }); } }
     };
   }
 }
