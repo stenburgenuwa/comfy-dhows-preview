@@ -150,7 +150,9 @@
   document.addEventListener('click', (e) => {
     const b = e.target.closest && e.target.closest('.rctl [data-dir]'); if (!b) return;
     const r = b.parentNode.nextElementSibling, step = r.children[1].offsetLeft - r.children[0].offsetLeft;
-    r.classList.remove('nudge'); r.scrollBy({ left: step * +b.dataset.dir, behavior: still() ? 'auto' : 'smooth' });
+    const from = Date.now() - (r.__at || 0) < 900 ? r.__to : Math.round(r.scrollLeft / step);
+    r.__to = Math.max(0, Math.min(r.children.length - 1, from + +b.dataset.dir)); r.__at = Date.now();
+    r.classList.remove('nudge'); r.scrollTo({ left: step * r.__to, behavior: still() ? 'auto' : 'smooth' });
   });
   document.addEventListener('DOMContentLoaded', () => {
     const host = document.querySelector('x-dc');
