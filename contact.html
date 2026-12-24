@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <title>Contact us | Comfy Dhows Hotel, Kilifi</title>
 <script>if(/github\.io$/.test(location.hostname))location.replace("https://comfy-dhows.comfy-dhows-preview.workers.dev/"+location.pathname.split("/").pop()+location.search);</script>
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -32,7 +32,7 @@
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Hotel","name":"Comfy Dhows Hotel","url":"https://comfy-dhows.comfy-dhows-preview.workers.dev/","description":"Boutique garden hotel at Mnarani Junction, Kilifi, on the Kenyan coast. Pool, breakfast included, free Wi-Fi and parking.","telephone":"+254716114989","image":"https://comfy-dhows.comfy-dhows-preview.workers.dev/img/hero.jpg","address":{"@type":"PostalAddress","streetAddress":"Mnarani Junction, off the Mombasa–Malindi road","addressLocality":"Kilifi","addressRegion":"Kilifi County","addressCountry":"KE"},"priceRange":"KES 5,000–9,500 per night","currenciesAccepted":"KES","paymentAccepted":"M-Pesa, card, cash, Airtel Money","checkinTime":"14:00","checkoutTime":"10:00","amenityFeature":[{"@type":"LocationFeatureSpecification","name":"Free Wi-Fi","value":true},{"@type":"LocationFeatureSpecification","name":"Free parking","value":true},{"@type":"LocationFeatureSpecification","name":"Outdoor pool","value":true},{"@type":"LocationFeatureSpecification","name":"Breakfast included","value":true},{"@type":"LocationFeatureSpecification","name":"Air conditioning","value":true},{"@type":"LocationFeatureSpecification","name":"Garden","value":true}],"hasMap":"https://www.google.com/maps/search/?api=1&query=Mnarani+Junction+Kilifi","containsPlace":{"@type":"Restaurant","name":"Comfy Dhows garden restaurant","servesCuisine":["Swahili","Kenyan","Seafood"],"hasMenu":"https://comfy-dhows.comfy-dhows-preview.workers.dev/menu","acceptsReservations":true}}</script>
 <script src="/i18n.js"></script>
 <script src="/support.js"></script>
-</head>
+<style>iframe:not([src]){pointer-events:none}</style></head>
 <body>
 <noscript><h1>Contact us | Comfy Dhows Hotel, Kilifi</h1><p>Questions about rooms, tables, trips or airport transfers? Send Comfy Dhows Hotel in Kilifi a message or WhatsApp +254 716 114 989. We reply within a few hours.</p><p>WhatsApp +254 716 114 989 · Mnarani Junction, Kilifi, Kenya</p></noscript>
 <x-dc></x-dc>
@@ -125,9 +125,36 @@ html.modal{overflow:hidden}
 @media (max-width:600px){
 .hp .hw{padding-top:28px !important}
 footer>div:first-of-type{gap:32px 20px !important;padding-top:44px !important}
-footer>div:first-of-type>div:nth-child(2),footer>div:first-of-type>div:nth-child(3){flex:1 1 130px !important}
+
 }
 @media (max-width:820px){.cue{display:none}}
+/* ---- app layout for phones ---- */
+@media (min-width:821px){.ponly{display:none !important}}
+@media (max-width:820px){
+.donly{display:none !important}
+a,button,summary,label{-webkit-tap-highlight-color:transparent}
+a:active,button:active,summary:active{opacity:.7}
+.mbar{grid-template-columns:1fr 1fr 1.3fr 1fr 1fr}
+.mbar a{position:relative;min-width:0;font-size:12px !important;letter-spacing:0 !important;color:#6B5F57 !important;padding:0 2px}
+.mbar a.mp{color:#FFFFFF !important}
+.mbar a[aria-current]:not(.mp){color:#74572F !important}
+.mbar a[aria-current]:not(.mp)::before{content:"";position:absolute;top:-6px;left:50%;width:28px;height:3px;margin-left:-14px;border-radius:0 0 3px 3px;background:#8C6B3E}
+.quicklinks{display:none}
+}
+@media (max-width:600px){
+.hp:not(.hero){padding-top:88px !important;padding-bottom:22px !important}
+.hp:not(.hero) h1{font-size:34px !important}
+.hp:not(.hero) .hw{padding-top:10px !important}
+.h2,main h2{font-size:30px !important}
+}
+.qa{display:flex;align-items:center;justify-content:center;gap:10px;min-height:56px;padding:0 10px;border:1px solid #1F3A30;border-radius:4px;background:#FFFFFF;color:#1F3A30;font-size:16px;font-weight:600;text-align:center;line-height:1.2;text-decoration:none}.qa1{background:#1F3A30;color:#FFFFFF}
+.qa2{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:18px}
+@media (max-width:820px){main>section{padding:18px 16px 40px !important}.ccard{padding:20px 16px !important}.ccard h2{font-size:24px !important}.ccard h2+p{margin-bottom:14px !important}
+.topics{display:grid !important;grid-template-columns:1fr 1fr}.topic{padding:0 8px;font-size:14.5px;line-height:1.2}.topic:last-child:nth-child(odd){grid-column:1/-1}
+.ccard textarea{height:96px}.cgrid{gap:28px !important}}
+.phero>.hw{width:100%;max-width:1451px !important;box-sizing:border-box}
+html.foot .totop,html.foot .tfab{opacity:0 !important;pointer-events:none !important}
+@media (max-width:600px){footer>div:first-of-type{gap:24px !important;padding-top:32px !important;padding-bottom:24px !important}footer>div:first-of-type>div:first-child>p{margin:14px 0 0 !important}.ginfo{flex:1 1 100% !important}.ginfo>p:first-child{margin-bottom:6px !important}.ginfo .fl{display:grid !important;grid-template-columns:1fr 1fr;column-gap:16px}}
 .lang{position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#FFFFFF;font-size:12px;font-weight:600;letter-spacing:.08em;cursor:pointer;flex:none;margin-left:auto}
 .lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
 .lang:focus-within{outline:2px solid #0E5A69;outline-offset:3px}
@@ -163,14 +190,15 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </div>
 </header>
 <div class="hw" style="position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; padding: 48px clamp(20px, 3vw, 40px) 0 clamp(20px, 6.3vw, 91px)">
-<nav aria-label="Breadcrumb" class="rise" style="margin: 0 0 14px; font-size: 13.5px; font-weight: 500; letter-spacing: 0.2em; color: #F1EAE0"><a href="./" class="bc" style="color: #FFFFFF; text-decoration: none">HOME</a><span aria-hidden="true" style="margin: 0 12px; opacity: 0.7">/</span><span aria-current="page">CONTACT</span></nav>
+<nav aria-label="Breadcrumb" class="donly rise" style="margin: 0 0 14px; font-size: 13.5px; font-weight: 500; letter-spacing: 0.2em; color: #F1EAE0"><a href="./" class="bc" style="color: #FFFFFF; text-decoration: none">HOME</a><span aria-hidden="true" style="margin: 0 12px; opacity: 0.7">/</span><span aria-current="page">CONTACT</span></nav>
 <h1 class="rise2" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(42px, 5vw, 68px); line-height: 1.04; letter-spacing: -0.02em; color: #FFFFFF">Get in touch</h1>
-<p class="rise2" style="margin: 16px 0 0; max-width: 520px; font-size: 18px; line-height: 1.6; color: #F1EAE0">Questions about rooms, tables, trips or transfers? Send a message and we’ll reply within a few hours.</p>
+<p class="rise2 donly" style="margin: 16px 0 0; max-width: 520px; font-size: 18px; line-height: 1.6; color: #F1EAE0">Questions about rooms, tables, trips or transfers? Send a message and we’ll reply within a few hours.</p>
 </div>
 </section>
 
 <main id="start">
 <section aria-labelledby="h-form" style="padding: 64px 40px 110px">
+<div class="ponly qa2"><a href="{{ waHref }}" target="{{ waTarget }}" rel="noopener" class="qa qa1"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20l1.3-4A8 8 0 1 1 8.5 19z"/></svg>WhatsApp us</a><a href="tel:+254716114989" class="qa"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v3a3 3 0 0 1-3 3A15 15 0 0 1 3 6a3 3 0 0 1 3-3z"/></svg>Call us</a></div>
 <div class="cgrid" style="max-width: 1120px; margin: 0 auto; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 48px; align-items: start">
 <div class="ccard" style="background: #FFFFFF; border: 1px solid #E6DCCB; padding: 36px">
 <sc-if value="{{ cForm }}" hint-placeholder-val="{{ true }}">
@@ -183,8 +211,8 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <div style="display: flex; flex-wrap: wrap; gap: 14px; margin-top: 20px">
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" value="{{ cName }}" onChange="{{ setCName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
 <label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ cPhone }}" onChange="{{ setCPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Email (optional)<input type="text" inputmode="email" autocomplete="email" value="{{ cEmail }}" onChange="{{ setCEmail }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
-<label style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Dates (optional)<input type="text" placeholder="e.g. 28–30 Dec" value="{{ cDates }}" onChange="{{ setCDates }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
+<label class="donly" style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Email (optional)<input type="text" inputmode="email" autocomplete="email" value="{{ cEmail }}" onChange="{{ setCEmail }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
+<label class="donly" style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Dates (optional)<input type="text" placeholder="e.g. 28–30 Dec" value="{{ cDates }}" onChange="{{ setCDates }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
 </div>
 <label style="margin-top: 14px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Your message<textarea rows="5" onChange="{{ setCMsg }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF; padding: 12px 14px; resize: vertical">{{ cMsg }}</textarea></label>
 <sc-if value="{{ hasCErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 15.5px">{{ cErr }}</p></sc-if>
@@ -206,12 +234,12 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <aside aria-labelledby="h-details" class="caside">
 <h2 id="h-details" style="margin: 0 0 18px; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 28px">Contact details</h2>
 <ul class="cinfo">
-<li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"></path></svg><div><strong>WhatsApp</strong><a href="https://wa.me/254716114989" target="_blank" rel="noopener">+254 716 114 989</a></div></li>
-<li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"></path></svg><div><strong>Call us</strong><a href="tel:+254716114989">+254 716 114 989</a></div></li>
+<li class="donly"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"></path></svg><div><strong>WhatsApp</strong><a href="https://wa.me/254716114989" target="_blank" rel="noopener">+254 716 114 989</a></div></li>
+<li class="donly"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 005 5L15 13l5 2v4a2 2 0 01-2 2A16 16 0 013 6a2 2 0 012-2z"></path></svg><div><strong>Call us</strong><a href="tel:+254716114989">+254 716 114 989</a></div></li>
 <li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg><div><strong>Address</strong><span>Mnarani Junction, off the Mombasa–Malindi road, Kilifi, Kenya</span></div></li>
-<li><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><div><strong>Replies</strong><span>Every day, usually within a few hours</span></div></li>
+<li class="donly"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"></circle><path d="M12 7v5l3 2"></path></svg><div><strong>Replies</strong><span>Every day, usually within a few hours</span></div></li>
 </ul>
-<iframe data-keep title="Map: Comfy Dhows Hotel at Mnarani, Kilifi" src="https://maps.google.com/maps?q=-3.6424376,39.8500443&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="cmap" style="display: block; width: 100%; height: 240px; margin-top: 22px; border: 0; background: #EFE6D6"></iframe>
+<iframe data-keep title="Map: Comfy Dhows Hotel at Mnarani, Kilifi" data-src="https://maps.google.com/maps?q=-3.6424376,39.8500443&amp;z=15&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" class="cmap donly" style="display: block; width: 100%; height: 240px; margin-top: 22px; border: 0; background: #EFE6D6"></iframe>
 <a href="directions" class="cdir" style="display: inline-flex; align-items: center; min-height: 44px; margin-top: 8px; color: #8C6B3E; font-weight: 600; font-size: 15.5px; letter-spacing: 0.06em; text-decoration: none">GET DIRECTIONS →</a>
 </aside>
 </div>
@@ -225,11 +253,11 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <svg width="56" height="16" viewBox="0 0 56 16" aria-hidden="true" fill="none" stroke="#FFFFFF" stroke-width="1.3" stroke-linecap="round"><path d="M4 11 C 16 3, 34 2, 52 7"></path><path d="M12 14 C 24 9, 36 8, 46 10"></path></svg>
 <span style="font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 34px; letter-spacing: -0.02em; margin-top: 2px">Comfy Dhows</span>
 <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span></div>
-<p style="margin: 22px 0 6px; max-width: 300px; font-size: 15.5px; line-height: 1.7">A boutique garden hotel at Mnarani, Kilifi: calm rooms, a palm-shaded pool and warm Swahili-coast hospitality.</p>
+<p class="donly" style="margin: 22px 0 6px; max-width: 300px; font-size: 15.5px; line-height: 1.7">A boutique garden hotel at Mnarani, Kilifi: calm rooms, a palm-shaded pool and warm Swahili-coast hospitality.</p>
 <p style="margin: 0 0 22px; font-size: 15.5px; line-height: 1.7">WhatsApp <a href="https://wa.me/254716114989" target="_blank" rel="noopener" style="color: inherit">+254 716 114 989</a><br><a href="contact" style="color: #FFFFFF">Send us a message</a></p>
 </div>
-<div style="flex: 1 1 150px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="./">Home</a><a href="rooms">Rooms &amp; Suites</a><a href="menu">Menu</a><a href="./#experiences">Experiences</a><a href="book">Book a Stay</a><a href="contact">Contact</a></p></div>
-<div style="flex: 1 1 170px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">GUEST INFORMATION</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="directions">How to Get Here</a><a href="#faq">FAQ</a><a href="#faq">House Rules</a><a href="#faq">Cancellation Policy</a></p></div>
+<div class="quicklinks" style="flex: 1 1 150px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="./">Home</a><a href="rooms">Rooms &amp; Suites</a><a href="menu">Menu</a><a href="./#experiences">Experiences</a><a href="book">Book a Stay</a><a href="contact">Contact</a></p></div>
+<div class="ginfo" style="flex: 1 1 170px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">GUEST INFORMATION</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="directions">How to Get Here</a><a href="#faq">FAQ</a><a href="#faq">House Rules</a><a href="#faq">Cancellation Policy</a></p></div>
 <div style="flex: 1.5 1 280px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">STAY IN THE LOOP</p><p style="margin: 0 0 18px; font-size: 15.5px; line-height: 1.6">Subscribe to receive special offers and Kilifi news.</p>
 <sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; padding: 14px 16px; border: 1px solid rgba(255,255,255,0.35); font-size: 15.5px; color: #FFFFFF">Asante! You’re on the list.</p></sc-if>
 <sc-if value="{{ notSubscribed }}" hint-placeholder-val="{{ true }}">
@@ -247,11 +275,12 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </footer>
 
 <a href="#" class="totop" aria-label="Back to top" onClick="{{ toTopClick }}"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"></path></svg></a>
-<nav class="mbar" aria-label="Quick actions" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; grid-template-columns: 1.35fr 1fr 1fr 1fr; gap: 4px; padding: 8px 8px calc(8px + env(safe-area-inset-bottom)); background: #FFFFFF; border-top: 1px solid #E6DCCB; box-shadow: 0 -8px 24px rgba(31,26,23,0.08)">
-<a href="{{ bookHref }}" class="mp"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a2 2 0 012-2h14a2 2 0 012 2v6M3 18h18M3 21v-3M21 21v-3M6 10V7a2 2 0 012-2h8a2 2 0 012 2v3"></path></svg>Book a room</a>
+<nav class="mbar" aria-label="Quick actions" style="position: fixed; left: 0; right: 0; bottom: 0; z-index: 40; gap: 2px; padding: 6px 6px calc(6px + env(safe-area-inset-bottom)); background: #FFFFFF; border-top: 1px solid #E6DCCB; box-shadow: 0 -8px 24px rgba(31,26,23,0.08)">
+<a href="./"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 11l8-7 8 7v9h-5v-6H9v6H4z"/></svg>Home</a>
 <a href="menu"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 3v8M5 3v4a2 2 0 004 0V3M7 11v10M17 21V3c-2 0-3.5 2.5-3.5 6s1.5 4 3.5 4"></path></svg>Menu</a>
-<a href="{{ waHref }}" target="{{ waTarget }}" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"></path></svg>WhatsApp</a>
+<a href="{{ bookHref }}" class="mp"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 18v-6a2 2 0 012-2h14a2 2 0 012 2v6M3 18h18M3 21v-3M21 21v-3M6 10V7a2 2 0 012-2h8a2 2 0 012 2v3"></path></svg>Book a room</a>
 <a href="directions"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0119 9.5C19 14.8 12 21 12 21z"></path><circle cx="12" cy="9.5" r="2.5"></circle></svg>Directions</a>
+<a href="{{ waHref }}" target="{{ waTarget }}" rel="noopener"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path><path d="M9 9.5c0 3 2.5 5.5 5.5 5.5l1-1.5-2-1-1 1c-1-.5-2-1.5-2.5-2.5l1-1-1-2z"></path></svg>WhatsApp</a>
 </nav>
 
 <sc-if value="{{ tableOpen }}" hint-placeholder-val="{{ false }}">

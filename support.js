@@ -66,12 +66,12 @@
   }
   function apply(el, p) { for (const k in p) if (el[k] !== p[k]) { try { el[k] = p[k]; } catch (e) {} } }
   // Same kind of element, and the same thing if it carries a name.
-  const key = (n) => (n.nodeType === 1 ? n.id || n.getAttribute('aria-labelledby') || n.getAttribute('data-key') || (n.tagName === 'IFRAME' ? n.getAttribute('src') : '') : '');
+  const key = (n) => (n.nodeType === 1 ? n.id || n.getAttribute('aria-labelledby') || n.getAttribute('data-key') || (n.tagName === 'IFRAME' ? n.getAttribute('data-src') : '') : '');
   const same = (a, b) => a.nodeType === b.nodeType && (a.nodeType !== 1 || (a.tagName === b.tagName && key(a) === key(b)));
   function morph(o, n) {
     if (o.nodeType === 3) { if (o.nodeValue !== n.nodeValue) o.nodeValue = n.nodeValue; return; }
-    for (const a of [...o.attributes]) if (!n.hasAttribute(a.name) && !(a.name === 'open' && o.tagName === 'DETAILS') && a.name !== 'tabindex') o.removeAttribute(a.name);
-    for (const a of [...n.attributes]) if (o.getAttribute(a.name) !== a.value) o.setAttribute(a.name, a.value);
+    for (const a of [...o.attributes]) if (!n.hasAttribute(a.name) && !(a.name === 'open' && o.tagName === 'DETAILS') && a.name !== 'tabindex' && !(a.name === 'src' && o.tagName === 'IFRAME')) o.removeAttribute(a.name);
+    for (const a of [...n.attributes]) if (o.getAttribute(a.name) !== a.value && !(a.name === 'open' && o.tagName === 'DETAILS')) o.setAttribute(a.name, a.value);
     listen(o, n.__h || {});
     kids(o, n);
     if (o.tagName === 'SELECT') { if (o.value !== n.value) o.value = n.value; }
@@ -117,6 +117,41 @@
     if (!d.contains(a) || (e.shiftKey && (a === first || a === d))) { e.preventDefault(); (e.shiftKey ? end : first).focus(); }
     else if (!e.shiftKey && a === end) { e.preventDefault(); first.focus(); }
   });
+  // Maps come from Google and can be slow: fetch them only after the page itself has finished loading.
+  function maps() { if (document.readyState === 'complete') document.querySelectorAll('iframe[data-src]:not([src])').forEach((f) => { f.src = f.dataset.src; }); }
+  addEventListener('load', maps);
+  // Sideways sliders: position dots, arrows, and one small nudge the first time they come into view.
+  const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function rails() {
+    document.querySelectorAll('.rctl').forEach((c) => {
+      const r = c.nextElementSibling, n = r.children.length, dots = c.querySelector('.rdots'); if (!n || !c.offsetParent) return;
+      const step = n > 1 ? r.children[1].offsetLeft - r.children[0].offsetLeft : 1, end = r.scrollLeft + r.clientWidth >= r.scrollWidth - 4;
+      const at = end ? n - 1 : Math.min(n - 1, Math.round(r.scrollLeft / step));
+      if (dots.children.length !== n) dots.innerHTML = '<i></i>'.repeat(n);
+      [...dots.children].forEach((d, i) => d.classList.toggle('on', i === at));
+      const b = c.querySelectorAll('button'); b[0].disabled = r.scrollLeft < 4; b[1].disabled = end;
+      const y = r.getBoundingClientRect();
+      if (!r.__seen && y.top < innerHeight * 0.7 && y.bottom > 0) { r.__seen = true; if (r.scrollLeft < 4) r.classList.add('nudge'); }
+    });
+    const ft = document.querySelector('footer'); root.classList.toggle('foot', !!ft && ft.getBoundingClientRect().top < innerHeight - 60);
+    const cats = document.querySelector('.cats');
+    if (cats) {
+      const box = cats.firstElementChild, line = cats.getBoundingClientRect().bottom + 40; let on = null;
+      cats.querySelectorAll('a').forEach((a) => { const s = document.getElementById(a.getAttribute('href').slice(1)); if (s && s.getBoundingClientRect().top <= line) on = a; });
+      cats.querySelectorAll('a').forEach((a) => { if (a === on) a.setAttribute('aria-current', 'true'); else a.removeAttribute('aria-current'); });
+      if (on && cats.__on !== on) { cats.__on = on; box.scrollTo({ left: on.offsetLeft - 60, behavior: still() ? 'auto' : 'smooth' }); }
+      cats.classList.toggle('more', box.scrollLeft + box.clientWidth < box.scrollWidth - 6);
+      root.classList.toggle('past', !!on && scrollY > 180);
+    }
+  }
+  let tick = 0;
+  const soon = () => { if (!tick) tick = requestAnimationFrame(() => { tick = 0; rails(); }); };
+  document.addEventListener('scroll', soon, true); addEventListener('resize', soon); addEventListener('load', soon);
+  document.addEventListener('click', (e) => {
+    const b = e.target.closest && e.target.closest('.rctl [data-dir]'); if (!b) return;
+    const r = b.parentNode.nextElementSibling, step = r.children[1].offsetLeft - r.children[0].offsetLeft;
+    r.classList.remove('nudge'); r.scrollBy({ left: step * +b.dataset.dir, behavior: still() ? 'auto' : 'smooth' });
+  });
   document.addEventListener('DOMContentLoaded', () => {
     const host = document.querySelector('x-dc');
     const tpl = document.getElementById('dc-tpl').content;
@@ -132,6 +167,7 @@
       if (window.CDH_TRANSLATE) window.CDH_TRANSLATE(frag);
       if (host.firstChild) kids(host, frag); else host.appendChild(frag);
       dialogs();
+      rails(); maps();
     };
     c.__render();
     if (c.componentDidMount) c.componentDidMount();
