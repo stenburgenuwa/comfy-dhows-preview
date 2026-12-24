@@ -1,0 +1,4 @@
+/img/*.webp
+  Cache-Control: public, max-age=31536000, immutable
+/img/hero.jpg
+  Cache-Control: public, max-age=86400

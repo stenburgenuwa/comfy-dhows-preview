@@ -6,6 +6,10 @@
 <script>if(/github\.io$/.test(location.hostname))location.replace("https://comfy-dhows.comfy-dhows-preview.workers.dev/"+location.pathname.split("/").pop()+location.search);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&amp;family=Figtree:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" fetchpriority="high" imagesrcset="/img/ab8960e259542de9f3dae45fafbb704b-480.webp 480w, /img/ab8960e259542de9f3dae45fafbb704b-800.webp 800w, /img/ab8960e259542de9f3dae45fafbb704b-1200.webp 1200w, /img/ab8960e259542de9f3dae45fafbb704b-1800.webp 1800w" imagesizes="(max-width:820px) 160vw, 100vw">
 <meta name="description" content="Buchen Sie ein Zimmer im Comfy Dhows, Kilifi in drei kurzen Schritten. Sicher zahlen per M-Pesa, Karte oder Airtel Money über Paystack – oder bei Ankunft.">
 <link rel="canonical" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/de/book">
 <link rel="alternate" hreflang="en" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/book">
@@ -34,8 +38,6 @@
 <x-dc></x-dc>
 <template id="dc-tpl">
 <helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&amp;family=Figtree:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#FBF6EE;color:#1F1A17;font-family:'Figtree',system-ui,sans-serif}
 a{color:#8C6B3E}a:hover{color:#74572F}
@@ -61,7 +63,7 @@ h1,h2,h3{text-wrap:balance}
 .sheet{position:fixed;left:0;right:0;bottom:0;max-height:92vh;overflow:auto;background:#FFFFFF;border-radius:18px 18px 0 0;padding:10px 22px calc(24px + env(safe-area-inset-bottom));box-shadow:0 -20px 50px rgba(31,26,23,0.25)}
 @media (min-width:821px){.sheet{left:50%;right:auto;bottom:auto;top:50%;width:460px;transform:translate(-50%,-50%);border-radius:4px;padding:28px 32px 32px}.grab{display:none}}
 @media (max-width:820px){.mbar{display:grid !important}.bn{display:none !important}footer{padding-bottom:84px}}
-@media (max-width:600px){main{padding:28px 14px 60px !important}#booking-card{padding:22px 18px !important}ol[aria-label="Booking steps"]{gap:8px 16px !important;margin-bottom:22px !important;padding-bottom:16px !important}ol[aria-label="Booking steps"] li{font-size:12px !important;letter-spacing:0.06em !important;gap:8px !important}ol[aria-label="Booking steps"] li span{width:26px !important;height:26px !important}#h-s1,#h-s2,#h-s3{font-size:26px !important}ol[aria-label="Booking steps"] li:not([aria-current="step"]) .slab{display:none}.room{flex-wrap:wrap;gap:10px 14px !important}.room>.rprice{flex-basis:100% !important;text-align:left !important;padding-left:38px}.room>.rprice br{display:none}}
+@media (max-width:600px){main{padding:28px 14px 60px !important}#booking-card{padding:22px 18px !important}ol.steps{gap:8px 16px !important;margin-bottom:22px !important;padding-bottom:16px !important}ol.steps li{font-size:12px !important;letter-spacing:0.06em !important;gap:8px !important}ol.steps li span{width:26px !important;height:26px !important}#h-s1,#h-s2,#h-s3{font-size:26px !important}ol.steps li:not([aria-current="step"]) .slab{display:none}.room{flex-wrap:wrap;gap:10px 14px !important}.room>.rprice{flex-basis:100% !important;text-align:left !important;padding-left:38px}.room>.rprice br{display:none}}
 
 /* sticky header */
 header.site{position:fixed !important;top:0;left:0;right:0;margin:0 auto !important;z-index:45 !important;transition:padding 300ms cubic-bezier(.2,.7,.2,1)}
@@ -101,7 +103,7 @@ html.far .totop{opacity:1;transform:none;pointer-events:auto}
 footer .fl{gap:0 !important}.fl a{display:block;padding:8px 0}
 footer>div:last-child a{display:inline-block;padding:10px 0}
 .usd{display:block;font-size:13.5px;font-weight:500;color:#6B5F57;letter-spacing:0}
-@media (max-width:600px){ol[aria-label="Booking steps"]{flex-wrap:nowrap !important}ol[aria-label="Booking steps"] li{white-space:nowrap;flex:none}ol[aria-label="Booking steps"] li .slab{width:auto !important;height:auto !important;border:0 !important;background:none !important}ol[aria-label="Booking steps"] li:not([aria-current="step"]){font-size:0 !important;gap:0 !important}.rprice strong{margin:0 6px}.rprice .usd{display:inline !important}}
+@media (max-width:600px){ol.steps{flex-wrap:nowrap !important}ol.steps li{white-space:nowrap;flex:none}ol.steps li .slab{width:auto !important;height:auto !important;border:0 !important;background:none !important}ol.steps li:not([aria-current="step"]){font-size:0 !important;gap:0 !important}.rprice strong{margin:0 6px}.rprice .usd{display:inline !important}}
 @media (max-width:820px){
 .stepnav{position:fixed;left:0;right:0;bottom:0;z-index:45;margin:0 !important;padding:10px 14px calc(10px + env(safe-area-inset-bottom)) !important;background:#FFFFFF;border-top:1px solid #E6DCCB !important;box-shadow:0 -8px 24px rgba(31,26,23,.12);flex-wrap:nowrap !important;gap:10px !important}
 .stepnav>span:empty{display:none}
@@ -111,11 +113,27 @@ body:has(.stepnav) .mbar{display:none !important}
 body:has(.stepnav) footer{padding-bottom:96px}
 body:has(.stepnav) .totop{bottom:92px}
 }
+/* phone pass: shorter page, bigger targets */
+[role=dialog]:focus{outline:none}
+html.modal{overflow:hidden}
+.fl a{padding:11px 0}
+@media (max-width:600px){
+.hp .hw{padding-top:28px !important}
+footer>div:first-of-type{gap:32px 20px !important;padding-top:44px !important}
+footer>div:first-of-type>div:nth-child(2),footer>div:first-of-type>div:nth-child(3){flex:1 1 130px !important}
+}
+.stp{border:0;background:none;padding:6px 0;min-height:44px;font-family:inherit;cursor:pointer}.stp:disabled{cursor:default}.stp:not(:disabled):hover .slab{text-decoration:underline}
+.ferr{padding:8px 12px;background:#F7E3DC;color:#8F2A10;font-size:15px;font-weight:500;letter-spacing:0;line-height:1.45}
+.fld[aria-invalid="true"]{border-color:#8F2A10}
+.recap{display:none}
+@media (max-width:860px){.recap{display:flex;gap:14px;align-items:center;margin:0 0 22px;padding:10px;background:#FBF6EE;border:1px solid #E6DCCB}.recap img{width:76px;height:76px;object-fit:cover;flex:none}.recap p{margin:0;font-size:15px;line-height:1.45;color:#4E4540}.recap strong{display:block;font-size:17px;color:#1F1A17}.recap span{display:block}}
+@media (max-width:820px){.cue{display:none}}
+@media (max-width:600px){.steps li:not([aria-current="step"]) .stp{font-size:0 !important;gap:0 !important}.hp{height:auto !important;padding-bottom:26px}}
 .lang{position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#FFFFFF;font-size:12px;font-weight:600;letter-spacing:.08em;cursor:pointer;flex:none;margin-left:auto}
 .lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
 .lang:focus-within{outline:2px solid #0E5A69;outline-offset:3px}
 html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
-@media (max-width:600px){.lang{height:40px;padding:0 10px;gap:4px}}
+@media (max-width:600px){.lang{padding:0 10px;gap:4px}}
 </style>
 <!-- type-scale-2 --></helmet>
 <div style="background: #FBF6EE; color: #1F1A17; font-family: 'Figtree', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
@@ -142,21 +160,21 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <label class="lang" data-noi18n><span class="lang-g" aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></svg></span><span class="lang-code" aria-hidden="true">EN</span><select aria-label="Language / Lingua / Sprache / Langue / Idioma / 语言"><option value="en" lang="en">English</option><option value="it" lang="it">Italiano</option><option value="de" lang="de">Deutsch</option><option value="fr" lang="fr">Français</option><option value="es" lang="es">Español</option><option value="pt" lang="pt">Português</option><option value="zh" lang="zh-Hans">中文</option></select></label>
 <button type="button" class="hbm" aria-label="Open menu" aria-expanded="{{ menuOpenStr }}" onClick="{{ openMenu }}" style="width: 46px; height: 46px; border: 0; background: none; color: #FFFFFF; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 6.5h18M3 12h18M3 17.5h18"></path></svg></button>
 </header>
-<div style="position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; padding: 40px clamp(20px, 3vw, 40px) 0 clamp(20px, 6.3vw, 91px)">
+<div class="hw" style="position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; padding: 40px clamp(20px, 3vw, 40px) 0 clamp(20px, 6.3vw, 91px)">
 <nav aria-label="Breadcrumb" style="margin: 0 0 16px; font-size: 13.5px; font-weight: 500; letter-spacing: 0.2em; color: #F1EAE0"><a href="./" class="bc" style="color: #FFFFFF; text-decoration: none">HOME</a><span aria-hidden="true" style="margin: 0 12px; opacity: 0.7">/</span><span aria-current="page">BOOK YOUR STAY</span></nav>
 <h1 style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(42px, 4.6vw, 64px); line-height: 1.04; letter-spacing: -0.02em; color: #FFFFFF">Book your stay</h1>
-<p style="margin: 14px 0 0; max-width: 460px; font-size: 17px; color: #F1EAE0">Three short steps. Pay securely online with M-Pesa or card, or pay when you arrive.</p>
+<p style="margin: 14px 0 0; max-width: 460px; font-size: 17px; color: #F1EAE0">Three short steps. Pay online now, or reserve today and pay when you arrive.</p>
 </div>
 </section>
 
 <main id="start" style="padding: 56px 40px 100px">
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 32px; align-items: flex-start">
-<div id="booking-card" style="flex: 1.7 1 520px; min-width: 0; scroll-margin-top: 24px; background: #FFFFFF; border: 1px solid #E6DCCB; padding: clamp(24px, 4vw, 44px)">
+<div id="booking-card" style="flex: 1.7 1 520px; min-width: 0; scroll-margin-top: 84px; background: #FFFFFF; border: 1px solid #E6DCCB; padding: clamp(24px, 4vw, 44px)">
 
 <sc-if value="{{ notDone }}" hint-placeholder-val="{{ true }}">
-<ol aria-label="Booking steps" style="margin: 0 0 32px; padding: 0 0 24px; list-style: none; display: flex; flex-wrap: wrap; gap: 12px 36px; border-bottom: 1px solid #E6DCCB">
+<ol class="steps" aria-label="Booking steps" style="margin: 0 0 32px; padding: 0 0 24px; list-style: none; display: flex; flex-wrap: wrap; gap: 12px 36px; border-bottom: 1px solid #E6DCCB">
 <sc-for list="{{ steps }}" as="s" hint-placeholder-count="3">
-<li aria-current="{{ s.current }}" style="display: flex; align-items: center; gap: 12px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em; color: {{ s.fg }}"><span style="width: 32px; height: 32px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; font-size: 14.5px; letter-spacing: 0; background: {{ s.bg }}; color: {{ s.numFg }}; border: 1px solid {{ s.border }}">{{ s.mark }}</span><span class="slab">{{ s.label }}</span></li>
+<li aria-current="{{ s.current }}"><button type="button" class="stp" disabled="{{ s.off }}" onClick="{{ s.go }}" style="display: flex; align-items: center; gap: 12px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em; color: {{ s.fg }}"><span style="width: 32px; height: 32px; border-radius: 999px; display: inline-flex; align-items: center; justify-content: center; font-size: 14.5px; letter-spacing: 0; background: {{ s.bg }}; color: {{ s.numFg }}; border: 1px solid {{ s.border }}">{{ s.mark }}</span><span class="slab">{{ s.label }}</span></button></li>
 </sc-for>
 </ol>
 </sc-if>
@@ -203,10 +221,11 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <sc-if value="{{ isStep3 }}" hint-placeholder-val="{{ false }}">
 <section class="step-in" aria-labelledby="h-s3">
 <h2 id="h-s3" style="margin: 0 0 24px; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: 32px; line-height: 1.15">Your details</h2>
+<sc-if value="{{ hasRecap }}" hint-placeholder-val="{{ true }}"><div class="recap"><img src="{{ summaryImg }}" alt=""><p><strong>{{ roomName }}</strong><span>{{ arriveText }} – {{ leaveText }}</span><span>{{ guestsText }}</span></p></div></sc-if>
 <div style="display: flex; flex-wrap: wrap; gap: 20px">
-<label style="flex: 1 1 100%; display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">FULL NAME<input class="fld" type="text" autocomplete="name" value="{{ name }}" onChange="{{ setName }}"></label>
-<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">PHONE OR WHATSAPP<input class="fld" type="tel" inputmode="tel" autocomplete="tel" placeholder="+254" value="{{ phone }}" onChange="{{ setPhone }}"></label>
-<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">{{ emailLabel }}<input class="fld" type="text" inputmode="email" autocapitalize="off" autocorrect="off" spellcheck="false" autocomplete="email" value="{{ email }}" onChange="{{ setEmail }}"></label>
+<label style="flex: 1 1 100%; display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">FULL NAME<input class="fld" type="text" autocomplete="name" id="f-name" aria-invalid="{{ eNameS }}" value="{{ name }}" onChange="{{ setName }}"><sc-if value="{{ eName }}" hint-placeholder-val="{{ false }}"><span class="ferr" role="alert">{{ error }}</span></sc-if></label>
+<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">PHONE OR WHATSAPP<input class="fld" type="tel" inputmode="tel" autocomplete="tel" placeholder="+254" id="f-phone" aria-invalid="{{ ePhoneS }}" value="{{ phone }}" onChange="{{ setPhone }}"><sc-if value="{{ ePhone }}" hint-placeholder-val="{{ false }}"><span class="ferr" role="alert">{{ error }}</span></sc-if></label>
+<label style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">{{ emailLabel }}<input class="fld" type="text" inputmode="email" autocapitalize="off" autocorrect="off" spellcheck="false" autocomplete="email" id="f-email" aria-invalid="{{ eEmailS }}" value="{{ email }}" onChange="{{ setEmail }}"><sc-if value="{{ eEmail }}" hint-placeholder-val="{{ false }}"><span class="ferr" role="alert">{{ error }}</span></sc-if></label>
 <sc-if value="{{ tripText }}" hint-placeholder-val="{{ false }}"><p style="flex: 1 1 100%; margin: 0; padding: 12px 14px; background: #FBF6EE; border: 1px solid #E6DCCB; font-size: 16px"><strong>Experiences in your trip:</strong> {{ tripText }}. We’ll arrange them with you.</p></sc-if>
 <label style="flex: 1 1 100%; display: flex; flex-direction: column; gap: 8px; font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">ANYTHING WE SHOULD KNOW? (OPTIONAL)<textarea class="fld" rows="3" value="{{ notes }}" onChange="{{ setNotes }}" placeholder="Arrival time, a cot, airport pick-up…" style="padding: 12px 14px; resize: vertical; letter-spacing: 0; font-weight: 400"></textarea></label>
 </div>
@@ -221,7 +240,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </label>
 <label class="room" style="display: flex; gap: 14px; align-items: flex-start; padding: 16px; border: 1px solid #E6DCCB; background: #FFFFFF; cursor: pointer">
 <input type="radio" name="pay" value="later" checked="{{ payLater }}" onChange="{{ pickPayLater }}" style="width: 20px; height: 20px; margin: 2px 0 0; flex: none">
-<span><span style="display: block; font-size: 17px; font-weight: 600">Pay on arrival</span><span style="display: block; margin-top: 2px; font-size: 15.5px; color: #4E4540">Reserve now, pay at the hotel by M-Pesa, card or cash.</span></span>
+<span><span style="display: block; font-size: 17px; font-weight: 600">Pay on arrival</span><span style="display: block; margin-top: 2px; font-size: 15.5px; color: #4E4540">Nothing to pay today. Settle at the hotel by M-Pesa, card or cash.</span></span>
 </label>
 </div>
 <sc-if value="{{ payNow }}" hint-placeholder-val="{{ true }}">
@@ -282,7 +301,6 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <p style="margin: 0 0 18px; font-size: 14.5px; color: #6B5F57">Breakfast and parking included. Pay online now, or at the hotel by M-Pesa, card or cash.</p>
 <ul style="margin: 0; padding: 16px 0 0; list-style: none; border-top: 1px solid #E6DCCB; display: flex; flex-direction: column; gap: 8px; font-size: 14.5px; color: #4E4540">
 <li style="display: flex; gap: 10px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg>Book direct with the hotel</li>
-<li style="display: flex; gap: 10px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg>Questions? We reply on WhatsApp</li>
 <li style="display: flex; gap: 10px; align-items: center"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#8C6B3E" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5l5 5L20 6.5"></path></svg>Questions? WhatsApp <a href="https://wa.me/254716114989" target="_blank" rel="noopener" style="color: #8C6B3E">+254 716 114 989</a></li>
 </ul>
 </div>
@@ -303,7 +321,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <div style="flex: 1 1 170px"><p style="margin: 0 0 18px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">GUEST INFORMATION</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="rooms#faq">FAQ</a><a href="rooms#faq">House Rules</a><a href="rooms#faq">Cancellation Policy</a></p></div>
 </div>
 <div style="max-width: 1120px; margin: 0 auto; padding: 22px 40px 30px; border-top: 1px solid rgba(255,255,255,0.14); display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 32px; font-size: 14.5px; color: #B9C7BD">
-<span>© 2026 Comfy Dhows Hotel. All Rights Reserved.</span><a href="#contact" style="color: #B9C7BD">Privacy Policy</a><a href="#contact" style="color: #B9C7BD">Terms &amp; Conditions</a>
+<span>© 2026 Comfy Dhows Hotel. All Rights Reserved.</span>
 </div>
 </footer>
 
@@ -327,8 +345,9 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <sc-if value="{{ tableForm }}" hint-placeholder-val="{{ true }}">
 <p style="margin: 4px 0 18px; font-size: 16px; color: #6B5F57">Lunch or dinner in the garden. Hotel guests and visitors welcome. <a href="menu" style="color: #8C6B3E; font-weight: 600">See the menu and choose dishes →</a></p>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Date<input type="date" min="{{ tToday }}" value="{{ tDate }}" onChange="{{ setTDate }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
+<sc-if value="{{ tTomorrow }}" hint-placeholder-val="{{ false }}"><p style="margin: 8px 0 0; font-size: 15px; color: #6B5F57">Today’s tables have finished, so this starts from tomorrow.</p></sc-if>
 <p style="margin: 18px 0 8px; font-size: 14.5px; font-weight: 600; color: #4E4540">Time</p>
-<div role="group" aria-label="Time" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
+<div role="group" aria-label="Time" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(56px, 1fr)); gap: 6px">
 <sc-for list="{{ times }}" as="t" hint-placeholder-count="5"><button type="button" class="chip" aria-pressed="{{ t.pressed }}" onClick="{{ t.pick }}" style="background: {{ t.bg }}; color: {{ t.fg }}; border-color: {{ t.bd }}">{{ t.t }}</button></sc-for>
 </div>
 <div style="display: flex; align-items: center; justify-content: space-between; margin: 18px 0 4px">
@@ -339,8 +358,8 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <button type="button" aria-label="More people" disabled="{{ tAtMax }}" onClick="{{ tMore }}" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #6B5F57; background: #FFFFFF; font-size: 20px; cursor: pointer">+</button>
 </span></div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px">
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" value="{{ tName }}" onChange="{{ setTName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" id="t-name" value="{{ tName }}" onChange="{{ setTName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" id="t-phone" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
 </div>
 <sc-if value="{{ hasTErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 15.5px">{{ tErr }}</p></sc-if>
 <button type="button" class="bz" onClick="{{ sendTable }}" disabled="{{ tSaving }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 15.5px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">{{ tBtn }}</button>
@@ -382,6 +401,7 @@ class Component extends DCLogic {
   constructor(props) {
     super(props);
     this.state = { pay: 'now', paying: false, paidRef: '', bookingRef: '', verifyRef: '', step: 1, menuOpen: false, arrive: this.addDays(1), leave: this.addDays(3), adults: 2, children: 0, room: '', name: '', phone: '', email: '', notes: '', error: '' };
+    this.loadStay();
     this.prefill();
     Object.assign(this.state, { tableOpen: false, tDone: false, tDate: '', tTime: '', tPeople: 2, tName: '', tPhone: '', tErr: '', tSaving: false, tSaved: false });
     this.watchWa();
@@ -394,13 +414,13 @@ class Component extends DCLogic {
       const q = new URLSearchParams(window.location.search);
       const today = this.addDays(0), okD = (d) => /^\d{4}-\d{2}-\d{2}$/.test(d || '') && d >= today;
       const st = this.state, inn = q.get('in'), out = q.get('out');
-      if (okD(inn)) { st.arrive = inn; st.leave = okD(out) && out > inn ? out : ''; }
+      if (okD(inn)) { st.arrive = inn; st.leave = okD(out) && out > inn ? out : ''; st.touched = true; }
       const a = parseInt(q.get('adults'), 10), c = parseInt(q.get('children'), 10);
       if (a >= 1 && a <= 4) st.adults = a;
       if (c >= 0 && c <= 3) st.children = c;
       const caps = { garden: 2, standard: 2, family: 4 }, r = q.get('room');
       if (caps[r] && st.adults + st.children <= caps[r]) st.room = r;
-      if (okD(inn) && st.leave) st.step = 2;
+      if (st.touched && st.leave) st.step = st.room ? 3 : 2;
       const ref = q.get('reference') || q.get('trxref');
       if (ref) { st.step = 5; st.verifyRef = ref; }
     } catch (e) {}
@@ -438,7 +458,20 @@ class Component extends DCLogic {
       else this.setState({ ...base, pay: 'now', step: 3, error: 'Your payment wasn’t completed' + (j.message ? ' (' + j.message + ')' : '') + '. Try again, or choose Pay on arrival.' });
     }).catch(() => this.setState({ step: 3, error: 'We couldn’t check your payment. If you paid, we’ll still see it. Message us on WhatsApp to confirm.' }));
   }
-  addDays(n) { const d = new Date(); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); }
+  addDays(n) { return new Date(Date.now() + n * 86400000).toLocaleDateString('en-CA', { timeZone: 'Africa/Nairobi' }); }
+  focusOn(id) { setTimeout(() => { const el = document.getElementById(id); if (el) { el.focus({ preventScroll: true }); el.scrollIntoView({ block: 'center' }); } }, 30); }
+  shift(d, n) { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
+  tableTimes(day) {
+    // Hotel time: hide slots that have passed or are under 30 minutes away.
+    const all = ['12:30', '13:30', '19:00', '20:00', '21:00'];
+    if (day !== this.addDays(0)) return all;
+    const at = new Date(Date.now() + 30 * 60000), cut = at.toLocaleDateString('en-CA', { timeZone: 'Africa/Nairobi' }) !== day ? '99' : at.toLocaleTimeString('en-GB', { timeZone: 'Africa/Nairobi', hour: '2-digit', minute: '2-digit' });
+    return all.filter((t) => t >= cut);
+  }
+  loadStay() {
+    // Dates the guest picked earlier in this visit.
+    try { const t = JSON.parse(sessionStorage.getItem('cdh_stay') || 'null'); if (t && t.in >= this.addDays(0) && t.out > t.in) Object.assign(this.state, { arrive: t.in, leave: t.out, adults: t.adults || 2, children: t.children || 0, touched: true }); } catch (e) {}
+  }
   nights() {
     const { arrive, leave } = this.state;
     if (!arrive || !leave) return 0;
@@ -446,7 +479,7 @@ class Component extends DCLogic {
     return n > 0 ? n : 0;
   }
   fmt(d) { return d ? new Date(d + 'T12:00:00').toLocaleDateString(window.CDH_LOCALE||'en-GB', { weekday: 'short', day: 'numeric', month: 'short', year: 'numeric' }) : 'Not chosen'; }
-  toTop() { setTimeout(() => { const el = document.getElementById('booking-card'); if (!el) return; const r = el.getBoundingClientRect(); if (r.top < 0) el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }, 0); }
+  toTop() { setTimeout(() => { const el = document.getElementById('booking-card'); if (!el) return; const r = el.getBoundingClientRect(); if (r.top < 0 || window.innerWidth < 821) el.scrollIntoView({ behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'start' }); }, 0); }
   validate() {
     const s = this.state;
     if (s.step === 1) {
@@ -488,10 +521,12 @@ class Component extends DCLogic {
       try { navigator.sendBeacon('/api/enquiries', new Blob([body], { type: 'application/json' })); } catch (x) {}
     }, true);
   }
-  bookUrl(room) {
+  bookUrl(room, sure) {
     const s = this.state, p = new URLSearchParams();
-    if (s.arrive) p.set('in', s.arrive);
-    if (s.leave) p.set('out', s.leave);
+    if ((s.touched || sure) && s.arrive && s.leave) {
+      p.set('in', s.arrive); p.set('out', s.leave);
+      if (s.touched) try { sessionStorage.setItem('cdh_stay', JSON.stringify({ in: s.arrive, out: s.leave, adults: s.adults, children: s.children })); } catch (e) {}
+    }
     if (s.adults) p.set('adults', String(s.adults));
     if (s.children != null) p.set('children', String(s.children));
     if (room) p.set('room', room);
@@ -502,10 +537,10 @@ class Component extends DCLogic {
     // Hotel WhatsApp number, international format without + (e.g. 2547XXXXXXXX). Empty = links go to the contact section.
     const WHATSAPP = '254716114989';
     const wa = (t) => WHATSAPP ? 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t) : '#contact';
-    const d0 = new Date(); const iso = (d) => d.toISOString().slice(0, 10);
-    const tDate = s.tDate || iso(d0);
+    const firstDay = this.tableTimes(this.addDays(0)).length ? this.addDays(0) : this.addDays(1);
+    const tDate = s.tDate && s.tDate >= firstDay ? s.tDate : firstDay, slots = this.tableTimes(tDate), tTime = slots.includes(s.tTime) ? s.tTime : '';
     const nice = new Date(tDate + 'T12:00:00').toLocaleDateString(window.CDH_LOCALE||'en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
-    const summary = nice + ' · ' + (s.tTime || '') + ' · ' + s.tPeople + (s.tPeople === 1 ? ' person' : ' people');
+    const summary = nice + ' · ' + (tTime || '') + ' · ' + s.tPeople + (s.tPeople === 1 ? ' person' : ' people');
     return {
       toTopClick: (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); },
       bookHref: this.bookUrl(''), waHref: wa('Hello Comfy Dhows, I have a question about a stay.'), waTarget: WHATSAPP ? '_blank' : '_self',
@@ -513,8 +548,8 @@ class Component extends DCLogic {
       tableOpen: !!s.tableOpen, tableForm: !!s.tableOpen && !s.tDone, tableDone: !!s.tableOpen && !!s.tDone,
       openTable: () => this.setState({ tableOpen: true, menuOpen: false, tDone: false, tErr: '' }),
       closeTable: () => this.setState({ tableOpen: false }),
-      tToday: iso(d0), tDate, setTDate: (e) => this.setState({ tDate: e.target.value, tErr: '' }),
-      times: ['12:30', '13:30', '19:00', '20:00', '21:00'].map((t) => ({ t, pressed: s.tTime === t ? 'true' : 'false', bg: s.tTime === t ? '#8C6B3E' : '#FFFFFF', fg: s.tTime === t ? '#FFFFFF' : '#1F1A17', bd: s.tTime === t ? '#8C6B3E' : '#CDBFA9', pick: () => this.setState({ tTime: t, tErr: '' }) })),
+      tToday: firstDay, tTomorrow: firstDay !== this.addDays(0), tDate, setTDate: (e) => this.setState({ tDate: e.target.value, tErr: '' }),
+      times: slots.map((t) => ({ t, pressed: tTime === t ? 'true' : 'false', bg: tTime === t ? '#8C6B3E' : '#FFFFFF', fg: tTime === t ? '#FFFFFF' : '#1F1A17', bd: tTime === t ? '#8C6B3E' : '#CDBFA9', pick: () => this.setState({ tTime: t, tErr: '' }) })),
       tPeople: s.tPeople, tAtMin: s.tPeople <= 1, tAtMax: s.tPeople >= 12,
       tLess: () => this.setState({ tPeople: Math.max(1, s.tPeople - 1) }), tMore: () => this.setState({ tPeople: Math.min(12, s.tPeople + 1) }),
       tName: s.tName, setTName: (e) => this.setState({ tName: e.target.value, tErr: '' }),
@@ -522,11 +557,11 @@ class Component extends DCLogic {
       tErr: s.tErr, hasTErr: !!s.tErr, tSaved: !!s.tSaved, tNotSaved: !s.tSaved, tBtn: s.tSaving ? 'SENDING…' : 'REQUEST TABLE', tSaving: !!s.tSaving, tSummary: summary, hasWa: !!WHATSAPP,
       tWaHref: wa('Hello Comfy Dhows, I would like to book a table: ' + summary + '. Name: ' + s.tName + '.'),
       sendTable: () => {
-        if (!s.tTime) return this.setState({ tErr: 'Pick a time for your table.' });
-        if (!s.tName.trim()) return this.setState({ tErr: 'Add your name so we know who is coming.' });
-        if (s.tPhone.replace(/\D/g, '').length < 9) return this.setState({ tErr: 'Add a phone or WhatsApp number so we can confirm.' });
+        if (!tTime) return this.setState({ tErr: 'Pick a time for your table.' });
+        if (!s.tName.trim()) return this.setState({ tErr: 'Add your name so we know who is coming.' }, this.focusOn('t-name'));
+        if (s.tPhone.replace(/\D/g, '').length < 9) return this.setState({ tErr: 'Add a phone or WhatsApp number so we can confirm.' }, this.focusOn('t-phone'));
         this.setState({ tSaving: true, tErr: '' });
-        this.post('/api/tables', { date: tDate, time: s.tTime, people: s.tPeople, name: s.tName.trim(), phone: s.tPhone.trim() })
+        this.post('/api/tables', { date: tDate, time: tTime, people: s.tPeople, name: s.tName.trim(), phone: s.tPhone.trim() })
           .then(() => this.setState({ tSaving: false, tSaved: true, tDone: true }))
           .catch(() => this.setState({ tSaving: false, tSaved: false, tDone: true }));
       }
@@ -535,7 +570,7 @@ class Component extends DCLogic {
   renderVals() {
     const s = this.state;
     const tripText = this.tripText();
-    const set = (k) => (e) => this.setState({ [k]: e.target.value, error: '' });
+    const set = (k) => (e) => this.setState({ [k]: e.target.value, error: '', errAt: '' });
     const total = s.adults + s.children;
     const nextDay = (d) => { const x = new Date(d + 'T12:00:00'); x.setDate(x.getDate() + 1); return x.toISOString().slice(0, 10); };
     const roomDefs = [
@@ -548,17 +583,18 @@ class Component extends DCLogic {
       note: total > r.cap ? 'Sleeps up to ' + r.cap + ': too small for your group' : 'Sleeps up to ' + r.cap,
       pick: () => this.setState({ room: r.id, error: '' })
     }));
+    const go = (n) => () => { this.setState({ step: n, error: '', errAt: '' }); this.toTop(); };
     const steps = ['DATES & GUESTS', 'ROOM', 'YOUR DETAILS'].map((label, i) => {
       const n = i + 1, done = s.step > n, cur = s.step === n;
-      return { label, mark: done ? '✓' : String(n), current: cur ? 'step' : 'false',
+      return { label, off: !done, go: go(n), mark: done ? '✓' : String(n), current: cur ? 'step' : 'false',
         fg: cur || done ? '#1F1A17' : '#6B5F57', bg: cur ? '#8C6B3E' : done ? '#F3EADB' : '#FFFFFF',
         numFg: cur ? '#FFFFFF' : '#1F1A17', border: cur ? '#8C6B3E' : '#CDBFA9' };
     });
     const counter = (key, label, hint, min, max) => ({
       label, hint, value: s[key], atMin: s[key] <= min, atMax: s[key] >= max,
       lessLabel: 'Fewer ' + label.toLowerCase(), moreLabel: 'More ' + label.toLowerCase(),
-      less: () => this.setState({ [key]: Math.max(min, s[key] - 1), room: '', error: '' }),
-      more: () => this.setState({ [key]: Math.min(max, s[key] + 1), room: '', error: '' })
+      less: () => this.setState({ [key]: Math.max(min, s[key] - 1), error: '' }),
+      more: () => this.setState({ [key]: Math.min(max, s[key] + 1), room: s.room && total + 1 > ({ garden: 2, standard: 2, family: 4 })[s.room] ? '' : s.room, error: '' })
     });
     const n = this.nights();
     const picked = roomDefs.find((r) => r.id === s.room);
@@ -569,7 +605,7 @@ class Component extends DCLogic {
       counters: [counter('adults', 'Adults', 'Age 13 and over', 1, 4), counter('children', 'Children', 'Age 2 to 12', 0, 3)],
       isStep1: s.step === 1, isStep2: s.step === 2, isStep3: s.step === 3, isDone: s.step === 4, isStep3or5: false,
       notDone: s.step < 4, canBack: s.step > 1 && s.step < 4,
-      nextLabel: s.paying ? (s.pay === 'now' ? 'TAKING YOU TO PAYSTACK…' : 'SAVING…') : s.step === 3 ? (s.pay === 'now' ? 'PAY KES ' + this.total().toLocaleString('en-KE') : 'CONFIRM BOOKING') : 'CONTINUE',
+      nextLabel: s.paying ? (s.pay === 'now' ? 'TAKING YOU TO PAYSTACK…' : 'SAVING…') : s.step === 3 ? (s.pay === 'now' ? 'PAY KES ' + this.total().toLocaleString('en-KE') : 'CONFIRM BOOKING') : 'CONTINUE' + (s.step === 2 && this.total() ? ' · KES ' + this.total().toLocaleString('en-KE') : ''),
       paying: s.paying, payNow: s.pay === 'now', payLater: s.pay !== 'now',
       pickPayNow: () => this.setState({ pay: 'now', error: '' }), pickPayLater: () => this.setState({ pay: 'later', error: '' }),
       emailLabel: s.pay === 'now' ? 'EMAIL (OPTIONAL, FOR A PAYSTACK RECEIPT)' : 'EMAIL (OPTIONAL)', isVerifying: s.step === 5, bookingRef: s.bookingRef, hasBookingRef: !!s.bookingRef && !s.paidRef,
@@ -579,16 +615,16 @@ class Component extends DCLogic {
       doneWaHref: 'https://wa.me/254716114989?text=' + encodeURIComponent('Hello Comfy Dhows, I would like to book the ' + ((roomDefs.find((r) => r.id === s.room) || {}).name || 'room') + ' from ' + this.fmt(s.arrive) + ' to ' + this.fmt(s.leave) + ' for ' + s.adults + ' adult(s)' + (s.children ? ' and ' + s.children + ' child(ren)' : '') + '. I will pay on arrival. Name: ' + s.name.trim() + ', phone: ' + s.phone.trim() + (s.notes.trim() ? '. Note: ' + s.notes.trim() : '')),
       today: this.addDays(0), leaveMin: s.arrive ? nextDay(s.arrive) : this.addDays(1),
       arrive: s.arrive, leave: s.leave, name: s.name, phone: s.phone, email: s.email, notes: s.notes,
-      setArrive: (e) => { const v = e.target.value; this.setState({ arrive: v, leave: s.leave && s.leave <= v ? '' : s.leave, error: '' }); },
-      setLeave: set('leave'), setName: set('name'), setPhone: set('phone'), setEmail: set('email'), setNotes: set('notes'),
-      error: s.error, hasError: !!s.error,
+      setArrive: (e) => { const v = e.target.value; if (v) this.setState({ arrive: v, leave: s.leave && s.leave > v ? s.leave : this.shift(v, 2), touched: true, error: '' }); },
+      setLeave: (e) => { if (e.target.value) this.setState({ leave: e.target.value, touched: true, error: '' }); }, setName: set('name'), setPhone: set('phone'), setEmail: set('email'), setNotes: set('notes'),
+      error: s.error, hasError: !!s.error && !s.errAt, eName: !!s.error && s.errAt === 'f-name', ePhone: !!s.error && s.errAt === 'f-phone', eEmail: !!s.error && s.errAt === 'f-email', eNameS: s.errAt === 'f-name' && s.error ? 'true' : 'false', ePhoneS: s.errAt === 'f-phone' && s.error ? 'true' : 'false', eEmailS: s.errAt === 'f-email' && s.error ? 'true' : 'false', hasRecap: !!picked && s.step === 3,
       arriveText: this.fmt(s.arrive), leaveText: this.fmt(s.leave), nightsText: n ? String(n) : '–',
       roomName: picked ? picked.name : 'Choose a room', summaryImg: picked ? picked.img : '/img/69f3d0668abd38b51999cb36dc49fad2.jpg',
       firstName: s.name.trim().split(' ')[0] || 'friend',
       doneTitle: (s.paidRef ? 'You’re booked, ' : 'Your request is in, ') + (s.name.trim().split(' ')[0] || 'friend'),
       menuOpen: s.menuOpen, menuOpenStr: s.menuOpen ? 'true' : 'false',
       openMenu: () => this.setState({ menuOpen: true }), closeMenu: () => this.setState({ menuOpen: false }),
-      next: () => { const err = this.validate(); if (err) this.setState({ error: err }); else if (s.step === 3 && s.pay === 'now') { this.pay(); } else if (s.step === 3) { this.reserve(); } else { this.setState({ step: s.step + 1, error: '' }); this.toTop(); } },
+      next: () => { const err = this.validate(); if (err) { const at = s.step !== 3 ? '' : !s.name.trim() ? 'f-name' : s.phone.replace(/\D/g, '').length < 9 ? 'f-phone' : 'f-email'; this.setState({ error: err, errAt: at }); if (at) this.focusOn(at); } else if (s.step === 3 && s.pay === 'now') { this.pay(); } else if (s.step === 3) { this.reserve(); } else { this.setState({ step: s.step === 1 && s.room && s.adults + s.children <= ({ garden: 2, standard: 2, family: 4 })[s.room] ? 3 : s.step + 1, touched: true, error: '', errAt: '' }); this.toTop(); } },
       back: () => { this.setState({ step: s.step - 1, error: '' }); this.toTop(); }
     };
   }

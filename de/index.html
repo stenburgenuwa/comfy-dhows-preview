@@ -6,6 +6,10 @@
 <script>if(/github\.io$/.test(location.hostname))location.replace("https://comfy-dhows.comfy-dhows-preview.workers.dev/"+location.pathname.split("/").pop()+location.search);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&amp;family=Figtree:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" fetchpriority="high" imagesrcset="/img/6a6cbb38f1bfd461aacada8cb987f3ed-480.webp 480w, /img/6a6cbb38f1bfd461aacada8cb987f3ed-800.webp 800w, /img/6a6cbb38f1bfd461aacada8cb987f3ed-1200.webp 1200w, /img/6a6cbb38f1bfd461aacada8cb987f3ed-1800.webp 1800w" imagesizes="(max-width:820px) 160vw, 100vw">
 <meta name="description" content="Boutique-Gartenhotel an der Mnarani Junction, Kilifi, Kenia. Pool, Frühstück inklusive, kostenloses WLAN und Parken. Zimmer ab KES 5.000 pro Nacht. Direkt buchen, per M-Pesa, Karte oder bei Ankunft zahlen.">
 <link rel="canonical" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/de/">
 <link rel="alternate" hreflang="en" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/">
@@ -34,8 +38,6 @@
 <x-dc></x-dc>
 <template id="dc-tpl">
 <helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&amp;family=Figtree:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#FBF6EE;color:#1F1A17;font-family:'Figtree',system-ui,sans-serif}
 a{color:#8C6B3E}a:hover{color:#74572F}
@@ -53,7 +55,7 @@ h1,h2,h3{text-wrap:balance}
 .olw{transition:background 200ms,color 200ms}.olw:hover{background:#FFFFFF;color:#1F1A17 !important}
 .dt::-webkit-calendar-picker-indicator{opacity:0;position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
 .rise{animation:rise 1000ms cubic-bezier(.2,.7,.2,1) both}.rise2{animation:rise 1000ms 150ms cubic-bezier(.2,.7,.2,1) both}.rise3{animation:rise 1000ms 300ms cubic-bezier(.2,.7,.2,1) both}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@keyframes rise{from{transform:translateY(14px)}}
 @media (prefers-reduced-motion:reduce){.rise,.rise2,.rise3{animation:none}.ph img,.card,.lk .ar{transition:none}}
 @media (max-width:1100px){.nav{display:none !important}}
 @media (max-width:600px){.logo span:first-of-type{font-size:26px !important}.bn{padding:0 16px !important}.bar label{border-right:0 !important;border-bottom:1px solid #E6DCCB}main section,footer>div{padding-left:20px !important;padding-right:20px !important}}
@@ -111,21 +113,21 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 .xcard img{transition:transform 600ms cubic-bezier(.2,.7,.2,1)}.xcard:hover img{transform:scale(1.04)}
 .xcard .xbtn{position:absolute;inset:0;z-index:2;width:100%;height:100%;border:0;background:none;cursor:pointer}
 .xcard .xbtn:focus-visible{outline:3px solid #F2D9A8;outline-offset:-3px}
-.xchip{display:inline-flex;align-items:center;margin-top:14px;min-height:32px;padding:0 14px;border:1px solid rgba(255,255,255,.55);border-radius:999px;font-size:13px;font-weight:700;letter-spacing:.12em;white-space:nowrap}
+.xchip{display:inline-flex;align-items:center;margin-top:14px;min-height:32px;padding:0 14px;border:1px solid rgba(255,255,255,.55);border-radius:999px;font-size:13px;font-weight:600;letter-spacing:.12em;white-space:nowrap}
 .xsheet{padding-top:0}
 .xsheet .ximg{height:210px;margin:0 -22px 18px;overflow:hidden}
 .ximg img{display:block;width:100%;height:100%;object-fit:cover}
 @media (min-width:821px){.xsheet{width:560px;padding:0 0 28px;max-height:90vh}.xsheet .ximg{height:240px;margin:0 0 22px}.xsheet .xin{padding:0 32px}}
 .xfacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin:18px 0}
 .xfacts div{padding:10px 12px;background:#FBF6EE;border:1px solid #E6DCCB}
-.xfacts dt{font-size:12px;font-weight:700;letter-spacing:.12em;color:#6B5F57}
+.xfacts dt{font-size:12px;font-weight:600;letter-spacing:.12em;color:#6B5F57}
 .xfacts dd{margin:4px 0 0;font-size:15.5px;font-weight:600;line-height:1.35}
 @media (max-width:520px){.xfacts{grid-template-columns:1fr}}
 .xinc{margin:8px 0 0;padding:0;list-style:none}
 .xinc li{position:relative;padding:4px 0 4px 26px;font-size:16.5px}
 .xinc li::before{content:"";position:absolute;left:3px;top:11px;width:11px;height:6px;border-left:2px solid #8C6B3E;border-bottom:2px solid #8C6B3E;transform:rotate(-45deg)}
 .xact{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
-.xact>*{flex:1 1 200px;display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 18px;border-radius:4px;font:inherit;font-size:14.5px;font-weight:700;letter-spacing:.1em;text-decoration:none;cursor:pointer;white-space:nowrap}
+.xact>*{flex:1 1 200px;display:flex;align-items:center;justify-content:center;min-height:52px;padding:0 18px;border-radius:4px;font:inherit;font-size:14.5px;font-weight:600;letter-spacing:.1em;text-decoration:none;cursor:pointer;white-space:nowrap}
 .xprim{border:0;background:#8C6B3E;color:#FFFFFF}.xprim:hover{background:#74572F;color:#FFFFFF}
 .xprim.xin-trip{background:#1F3A30}
 .xsec{border:1px solid #1F3A30;background:#FFFFFF;color:#1F3A30}.xsec:hover{background:#1F3A30;color:#FFFFFF}
@@ -133,7 +135,7 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 .tripbar>div{max-width:1120px;margin:0 auto;padding:12px 40px;display:flex;align-items:center;gap:16px}
 .tripbar .tsum{flex:1;min-width:0;margin:0;font-size:16.5px;line-height:1.35;font-weight:600}
 .tripbar .tsum span{display:block;font-size:14px;font-weight:400;color:#D5DED7;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.tripbar button{min-height:50px;padding:0 22px;border:0;border-radius:4px;background:#8C6B3E;color:#FFFFFF;font:inherit;font-size:14.5px;font-weight:700;letter-spacing:.08em;cursor:pointer;white-space:nowrap}
+.tripbar button{min-height:50px;padding:0 22px;border:0;border-radius:4px;background:#8C6B3E;color:#FFFFFF;font:inherit;font-size:14.5px;font-weight:600;letter-spacing:.08em;cursor:pointer;white-space:nowrap}
 .has-trip footer{padding-bottom:80px}.has-trip .totop{bottom:96px}
 @media (max-width:820px){.tripbar{bottom:calc(72px + env(safe-area-inset-bottom))}.tripbar>div{padding:10px 14px;gap:10px}.tripbar button{padding:0 14px}.has-trip footer{padding-bottom:160px}.has-trip .totop{display:none}}
 @media (max-width:820px){.tripbar>div{padding:7px 12px !important}.tripbar .tsum{font-size:15px}.tripbar .tsum span{display:none}.tripbar button{min-height:42px;font-size:13.5px}.has-trip footer{padding-bottom:140px}}
@@ -142,16 +144,65 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 .tlist img{width:56px;height:56px;object-fit:cover;border-radius:4px;flex:none}
 .tlist div{flex:1;min-width:0}.tlist strong{display:block;font-size:17px}.tlist span{font-size:15px;color:#6B5F57}
 .tlist button{flex:none;width:44px;height:44px;border:0;border-radius:999px;background:#F3EADB;cursor:pointer;font-size:19px}
-.vbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid #8C6B3E;border-radius:2px;background:#FBF6EE;color:#74572F;font-size:13.5px;font-weight:700;letter-spacing:.12em;white-space:nowrap;transition:background .2s,color .2s}
+.vbtn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 18px;border:1.5px solid #8C6B3E;border-radius:2px;background:#FBF6EE;color:#74572F;font-size:13.5px;font-weight:600;letter-spacing:.12em;white-space:nowrap;transition:background .2s,color .2s}
 .vbtn span{transition:transform .2s}
 .card:hover .vbtn,.card:focus-visible .vbtn{background:#8C6B3E;color:#FFFFFF}.card:hover .vbtn span{transform:translateX(3px)}
 @media (min-width:1024px){.glance li>span>span,.glance strong{white-space:nowrap}.glance{grid-template-columns:repeat(2,auto) !important;justify-content:space-around;max-width:900px !important}}
 @media (min-width:1280px){.glance{grid-template-columns:repeat(4,auto) !important;justify-content:space-between;column-gap:18px !important;max-width:1220px !important}.glance li{gap:12px !important}.glance svg{width:30px;height:30px}.glance strong{font-size:16.5px !important}.glance li>span>span{font-size:15px !important}}
+/* phone pass: shorter page, bigger targets */
+[role=dialog]:focus{outline:none}
+html.modal{overflow:hidden}
+.fl a{padding:11px 0}
+@media (max-width:600px){
+.hp .hw{padding-top:28px !important}
+footer>div:first-of-type{gap:32px 20px !important;padding-top:44px !important}
+footer>div:first-of-type>div:nth-child(2),footer>div:first-of-type>div:nth-child(3){flex:1 1 130px !important}
+}
+@media (max-width:820px){
+.bar{margin-top:22px !important}
+.bar form{padding:6px !important}
+.bar label{box-sizing:border-box;flex:1 1 50% !important;max-width:50%;padding:10px 12px !important}
+.bar label>svg{display:none}
+.bar label{border-right:0 !important}.bar label:first-of-type{border-right:1px solid #E6DCCB !important}
+.bar form>div{flex:1 1 100% !important}.bar form>div>button{padding:10px 12px !important}
+.bar form>a{flex:1 1 100% !important;margin:4px 0 0 !important}
+#guests-pop{width:auto !important;right:0;top:auto !important;bottom:calc(100% + 8px)}
+}
+main .lk{display:inline-flex;align-items:center;min-height:44px;padding-bottom:0}figcaption a{display:inline-flex;align-items:center;min-height:44px}
+.hprice{margin:16px 0 0;font-size:18px;font-weight:600;color:#F2D9A8}
+#rooms .eb{color:#74572F}
+.rlink{color:inherit;text-decoration:none}.rlink::after{content:"";position:absolute;inset:0}
+.rlink:hover{color:inherit}
+.ract{position:relative;z-index:1;display:flex;gap:10px;margin-top:16px}
+.ract>a{flex:1 1 0;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-height:46px;padding:0 10px;font-size:13.5px;font-weight:600;letter-spacing:.08em;text-align:center;line-height:1.2;text-decoration:none;box-sizing:border-box}
+.rbook{border-radius:2px;background:#8C6B3E;color:#FFFFFF}
+.sun{display:inline-flex;align-items:center;gap:8px;margin:18px 0 0;padding:9px 16px 9px 12px;border-radius:999px;background:#F3EADB;font-size:16px;color:#4E4540}
+.sun svg{color:#8C6B3E;flex:none}.sun strong{font-weight:600;color:#1F1A17;font-variant-numeric:tabular-nums}
+@media (max-width:820px){
+.rail{display:flex !important;overflow-x:auto;scroll-snap-type:x mandatory;gap:14px !important;margin:0 -20px;padding:4px 20px 18px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.rail::-webkit-scrollbar{display:none}
+.rail>*{flex:0 0 min(84%,340px);scroll-snap-align:start}
+.rail .ph:not(.xcard){height:210px !important}
+.xcard{height:390px !important}
+.gmap{height:260px !important}
+}
+@media (max-width:600px){
+.heb{font-size:12.5px !important;letter-spacing:.16em !important;margin-bottom:14px !important}
+.hero .rise3{margin-top:16px !important}.hero .hprice{margin-top:10px !important;font-size:17px}.hero .hcta{margin-top:20px !important}
+main section{padding-top:64px !important;padding-bottom:64px !important}
+#location{padding-top:0 !important}
+main section.first{padding-top:40px !important;padding-bottom:0 !important}
+.glance{grid-template-columns:1fr 1fr !important;gap:24px 16px !important;padding-bottom:40px !important}
+.glance li{flex-direction:column;gap:8px !important}
+.wgrid{flex-basis:100% !important;grid-template-rows:150px 130px !important;gap:8px !important}
+.rail>*>span:last-child{padding:20px 20px 20px !important}
+}
+@media (max-width:820px){.cue{display:none}}
 .lang{position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#FFFFFF;font-size:12px;font-weight:600;letter-spacing:.08em;cursor:pointer;flex:none;margin-left:auto}
 .lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
 .lang:focus-within{outline:2px solid #0E5A69;outline-offset:3px}
 html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
-@media (max-width:600px){.lang{height:40px;padding:0 10px;gap:4px}}
+@media (max-width:600px){.lang{padding:0 10px;gap:4px}}
 </style>
 <!-- type-scale-2 --></helmet>
 <div class="{{ wrapClass }}" style="background: #FBF6EE; color: #1F1A17; font-family: 'Figtree', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
@@ -183,11 +234,12 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </div>
 </header>
 
-<div style="position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; padding: 120px clamp(20px, 3vw, 40px) 0 clamp(20px, 6.3vw, 91px); display: flex; justify-content: space-between; align-items: flex-end; gap: 40px">
+<div class="hw" style="position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; padding: 120px clamp(20px, 3vw, 40px) 0 clamp(20px, 6.3vw, 91px); display: flex; justify-content: space-between; align-items: flex-end; gap: 40px">
 <div style="max-width: 640px">
-<p class="rise" style="margin: 0 0 20px; font-size: 14.5px; font-weight: 500; letter-spacing: 0.24em; color: #FFFFFF">BOUTIQUE GARDEN HOTEL · KILIFI, KENYA</p>
+<p class="rise heb" style="margin: 0 0 20px; font-size: 14.5px; font-weight: 500; letter-spacing: 0.24em; color: #FFFFFF">GARDEN HOTEL · KILIFI, KENYA</p>
 <h1 class="rise2" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(42px, 6vw, 88px); line-height: 1.0; letter-spacing: -0.025em; color: #FFFFFF; text-shadow: 0 2px 30px rgba(0,0,0,0.25)">Where the creek<br>sets the pace</h1>
-<p class="rise3" style="margin: 24px 0 0; max-width: 480px; font-size: 18px; line-height: 1.65; color: #F1EAE0">Tropical gardens, a palm-shaded pool and calm, air-conditioned rooms, minutes from Kilifi Creek and the Indian Ocean. Breakfast is always included.</p>
+<p class="rise3" style="margin: 24px 0 0; max-width: 480px; font-size: 18px; line-height: 1.65; color: #F1EAE0">Air-conditioned garden rooms and a palm-shaded pool, minutes from Kilifi Creek.</p>
+<p class="rise3 hprice">Rooms from KES 5,000 a night, breakfast included</p>
 <div class="hcta rise3">
 <a href="rooms" class="bz" style="display: inline-flex; align-items: center; justify-content: center; gap: 12px; min-height: 52px; padding: 0 26px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 14.5px; font-weight: 600; letter-spacing: 0.14em">ROOMS &amp; RATES</a>
 <button type="button" class="olw" onClick="{{ openTable }}" style="display: inline-flex; align-items: center; justify-content: center; min-height: 52px; padding: 0 26px; border: 1px solid #FFFFFF; border-radius: 2px; background: rgba(20,16,13,0.18); color: #FFFFFF; font: inherit; font-size: 14.5px; font-weight: 600; letter-spacing: 0.14em; cursor: pointer">BOOK A TABLE</button>
@@ -202,7 +254,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 
 <a href="#start" class="cue" aria-label="Scroll down to see more"><span>SCROLL</span><i aria-hidden="true"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M6 13l6 6 6-6"></path></svg></i></a>
 <div class="bar" style="position: absolute; z-index: 3; left: 0; right: 0; bottom: -44px; padding: 0 20px">
-<form aria-label="Check availability" style="max-width: 1000px; margin: 0 auto; background: #FFFFFF; border-radius: 4px; box-shadow: 0 20px 50px rgba(31,26,23,0.16); display: flex; flex-wrap: wrap; align-items: center; padding: 14px 14px 14px 8px; position: relative">
+<form aria-label="Choose dates and guests" style="max-width: 1000px; margin: 0 auto; background: #FFFFFF; border-radius: 4px; box-shadow: 0 20px 50px rgba(31,26,23,0.16); display: flex; flex-wrap: wrap; align-items: center; padding: 14px 14px 14px 8px; position: relative">
 <label style="flex: 1 1 190px; position: relative; display: flex; align-items: center; gap: 16px; padding: 10px 22px; border-right: 1px solid #E6DCCB; cursor: pointer">
 <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="#1F1A17" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15.5" rx="1.5"></rect><path d="M3.5 10h17M8 3v4M16 3v4"></path></svg>
 <span style="display: flex; flex-direction: column; flex: 1; min-width: 0"><span style="font-size: 12px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">CHECK IN</span><input class="dt" type="date" min="{{ today }}" value="{{ arrive }}" onChange="{{ setArrive }}" style="position: relative; border: 0; padding: 2px 0 0; font: inherit; font-size: 16.5px; font-weight: 500; color: #1F1A17; background: transparent; min-height: 28px; width: 100%"></span></label>
@@ -229,7 +281,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </div>
 </sc-if>
 </div>
-<a href="{{ bookHref }}" class="bz" style="flex: 0 1 210px; display: flex; align-items: center; justify-content: center; min-height: 54px; margin-left: 8px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em">CHECK AVAILABILITY</a>
+<a href="{{ findHref }}" class="bz" style="flex: 0 1 210px; display: flex; align-items: center; justify-content: center; min-height: 54px; margin-left: 8px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em">FIND A ROOM</a>
 </form>
 </div>
 </section>
@@ -248,12 +300,11 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <div style="max-width: 1120px; margin: 0 auto; display: flex; flex-wrap: wrap; gap: 56px 72px; align-items: center">
 <div style="flex: 1 1 360px; max-width: 440px">
 <p class="eb" style="margin: 0 0 20px">WELCOME TO COMFY DHOWS</p>
-<h2 id="h-welcome" class="h2" style="margin: 0 0 28px">Your private garden on the Kilifi coast</h2>
-<p style="margin: 0 0 18px; font-size: 18px; line-height: 1.75; color: #4E4540">Comfy Dhows is a boutique garden hotel at Mnarani, moments from Kilifi Creek. Shaded paths, a sparkling pool and quiet rooms set the tone for unhurried days by the sea.</p>
-<p style="margin: 0 0 40px; font-size: 18px; line-height: 1.75; color: #4E4540">Mornings begin with a freshly cooked breakfast under the trees. Spend the day at Bofa Beach, on the reef or on safari, then come back to a cool room and a warm welcome. Our team knows Kilifi inside out and will plan it all with you.</p>
+<h2 id="h-welcome" class="h2" style="margin: 0 0 28px">A quiet garden, close to everything</h2>
+<p style="margin: 0 0 18px; font-size: 18px; line-height: 1.75; color: #4E4540">Wake up to a cooked breakfast under the trees and cool off in the pool. Then head out to Bofa Beach, the reef or the creek. Tell us what you’d like to do and we’ll help you plan it.</p>
 <a href="rooms" class="lk" style="font-size: 14.5px; font-weight: 600; letter-spacing: 0.14em">SEE OUR ROOMS<span class="ar" aria-hidden="true">→</span></a>
 </div>
-<div style="flex: 1.5 1 520px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); grid-template-rows: 250px 210px; gap: 12px">
+<div class="wgrid" style="flex: 1.5 1 520px; display: grid; grid-template-columns: repeat(7, minmax(0, 1fr)); grid-template-rows: 250px 210px; gap: 12px">
 <figure class="ph" style="grid-column: span 4; grid-row: span 2; margin: 0"><img src="/img/69f3d0668abd38b51999cb36dc49fad2.jpg" alt="A wooden veranda with chairs looking out over green trees" style="width: 100%; height: 100%; object-fit: cover"></figure>
 <figure class="ph" style="grid-column: span 3; margin: 0"><img src="/img/5f4c647afe0a1e5d788bd92c80c7555a.jpg" alt="Loungers on a pool deck shaded by palms" style="width: 100%; height: 100%; object-fit: cover"></figure>
 <figure class="ph" style="grid-column: span 3; margin: 0"><img src="/img/4802df163bcf7e48a6ed22bf4b99735f.jpg" alt="Plates of fresh, colourful food on a table" style="width: 100%; height: 100%; object-fit: cover"></figure>
@@ -267,20 +318,21 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <div style="flex: 1 1 560px; min-width: 0">
 <p class="eb" style="margin: 0 0 16px">ROOMS &amp; SUITES</p>
 <h2 id="h-rooms" class="h2" style="margin: 0 0 14px">Rest well, wake to birdsong</h2>
-<p style="margin: 0; font-size: 18px; color: #4E4540">Air conditioning, fast Wi-Fi and breakfast in every room. Rates are per room, per night.</p>
+<p style="margin: 0; font-size: 18px; color: #4E4540">Every room has air conditioning, fast Wi-Fi and breakfast. You pay per room, not per person.</p>
 </div>
 <a href="rooms" class="lk" style="font-size: 14.5px; font-weight: 600; letter-spacing: 0.14em; margin-bottom: 6px">COMPARE ALL ROOMS<span class="ar" aria-hidden="true">→</span></a>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px">
+<div class="rail" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(290px, 1fr)); gap: 24px">
 <sc-for list="{{ roomCards }}" as="r" hint-placeholder-count="3">
-<a href="{{ r.href }}" class="card" style="display: flex; flex-direction: column; background: #FFFFFF; color: #1F1A17; text-decoration: none">
+<article class="card rcard" style="position: relative; display: flex; flex-direction: column; background: #FFFFFF; color: #1F1A17; text-decoration: none">
 <span class="ph" style="display: block; position: relative; height: 270px"><img src="{{ r.img }}" alt="{{ r.alt }}"><span style="position: absolute; top: 16px; left: 16px; padding: 7px 12px; background: rgba(255,255,255,0.94); font-size: 12.5px; font-weight: 600; letter-spacing: 0.14em; color: #1F1A17">{{ r.tag }}</span></span>
 <span style="display: flex; flex-direction: column; flex: 1; padding: 26px 26px 24px">
-<span style="display: block; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.2">{{ r.name }}</span>
+<span style="display: block; font-family: 'Fraunces', Georgia, serif; font-weight: 400; font-size: 26px; line-height: 1.2"><a href="{{ r.href }}" class="rlink">{{ r.name }}</a></span>
 <span style="display: block; margin: 6px 0 14px; font-size: 15.5px; color: #6B5F57">{{ r.specs }}</span>
 <span style="display: block; margin: 0 0 22px; font-size: 17px; line-height: 1.65; color: #4E4540">{{ r.desc }}</span>
-<span style="margin-top: auto; padding-top: 18px; border-top: 1px solid #E6DCCB; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px 12px"><span style="font-size: 15.5px; color: #6B5F57; white-space: nowrap">From <strong style="font-size: 19px; font-weight: 600; color: #1F1A17">KES {{ r.price }}</strong> / night<span class="usd">≈ US${{ r.usd }} a night</span></span><span class="vbtn">VIEW ROOM <span aria-hidden="true">→</span></span></span>
-</span></a>
+<span style="margin-top: auto; padding-top: 18px; border-top: 1px solid #E6DCCB; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 14px 12px"><span style="font-size: 15.5px; color: #6B5F57; white-space: nowrap">From <strong style="font-size: 19px; font-weight: 600; color: #1F1A17">KES {{ r.price }}</strong> / night<span class="usd">≈ US${{ r.usd }} a night</span></span></span>
+<span class="ract"><a href="{{ r.href }}" class="vbtn">VIEW ROOM <span aria-hidden="true">→</span></a><a href="{{ r.bookHref }}" class="bz rbook">BOOK NOW</a></span>
+</span></article>
 </sc-for>
 </div>
 </div>
@@ -293,9 +345,10 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <p class="eb" style="margin: 0 0 16px">EXPERIENCES</p>
 <h2 id="h-exp" class="h2" style="margin: 0 0 14px">Plan your Kilifi days</h2>
 <p style="margin: 0; font-size: 18px; color: #4E4540">Tap an experience to see what’s included, then add it to your trip. We arrange the rest, and there’s nothing to pay now.</p>
+<p class="sun"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" aria-hidden="true"><path d="M3 18h18M7 18a5 5 0 0 1 10 0M12 5v4M4.8 10.8l1.5 1.2M19.2 10.8 17.7 12M8 21.5h8"/></svg><span>Sunset in Kilifi today</span> <strong data-noi18n>{{ sunset }}</strong></p>
 </div>
 </div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
+<div class="rail" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px">
 <sc-for list="{{ experiences }}" as="x" hint-placeholder-count="4">
 <article class="card ph xcard" style="position: relative; height: 440px; color: #FFFFFF">
 <img src="{{ x.img }}" alt="{{ x.alt }}">
@@ -342,7 +395,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <div aria-hidden="true" style="position: absolute; inset: 0; background: rgba(20,16,13,0.5)"></div>
 <div style="position: relative; max-width: 860px; margin: 0 auto">
 <p style="margin: 0 0 18px; font-size: 14.5px; font-weight: 600; letter-spacing: 0.22em; color: #F2D9A8">BOOK DIRECT WITH THE HOTEL</p>
-<h2 id="h-cta" style="margin: 0 0 20px; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -0.02em">Your slow coast days start here</h2>
+<h2 id="h-cta" style="margin: 0 0 20px; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(38px, 4.4vw, 60px); line-height: 1.08; letter-spacing: -0.02em">Pick your dates, we’ll do the rest</h2>
 <p style="margin: 0 auto 36px; max-width: 520px; font-size: 18px; color: #F1EAE0">Book online in two minutes and pay by M-Pesa or card. Or send your dates on WhatsApp and pay when you arrive.</p>
 <div style="display: flex; flex-wrap: wrap; justify-content: center; gap: 14px">
 <a href="book" class="bz" style="display: inline-flex; align-items: center; min-height: 54px; padding: 0 34px; border-radius: 2px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 14.5px; font-weight: 600; letter-spacing: 0.12em">BOOK YOUR STAY</a>
@@ -361,13 +414,8 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span></div>
 <p style="margin: 22px 0 6px; max-width: 300px; font-size: 15.5px; line-height: 1.7">A boutique garden hotel at Mnarani, Kilifi: calm rooms, a palm-shaded pool and warm Swahili-coast hospitality.</p>
 <p style="margin: 0 0 22px; font-size: 15.5px; line-height: 1.7">WhatsApp <a href="https://wa.me/254716114989" target="_blank" rel="noopener" style="color: inherit">+254 716 114 989</a><br><a href="contact" style="color: #FFFFFF">Send us a message</a></p>
-<div style="display: flex; gap: 6px">
-<a href="#contact" aria-label="Facebook" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg></a>
-<a href="#contact" aria-label="Instagram" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"></circle></svg></a>
-<a href="https://wa.me/254716114989" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path></svg></a>
 </div>
-</div>
-<div style="flex: 1 1 150px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="./">Home</a><a href="rooms">Rooms &amp; Suites</a><a href="menu">Menu</a><a href="#experiences">Experiences</a><a href="book">Book a Stay</a><a href="#contact">Contact</a></p></div>
+<div style="flex: 1 1 150px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="./">Home</a><a href="rooms">Rooms &amp; Suites</a><a href="menu">Menu</a><a href="#experiences">Experiences</a><a href="book">Book a Stay</a><a href="contact">Contact</a></p></div>
 <div style="flex: 1 1 170px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">GUEST INFORMATION</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="directions">How to Get Here</a><a href="rooms#faq">FAQ</a><a href="rooms#faq">House Rules</a><a href="rooms#faq">Cancellation Policy</a></p></div>
 <div style="flex: 1.5 1 280px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">STAY IN THE LOOP</p><p style="margin: 0 0 18px; font-size: 15.5px; line-height: 1.6">Subscribe to receive special offers and Kilifi news.</p>
 <sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; padding: 14px 16px; border: 1px solid rgba(255,255,255,0.35); font-size: 15.5px; color: #FFFFFF">Asante! You’re on the list.</p></sc-if>
@@ -381,7 +429,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </div>
 </div>
 <div style="max-width: 1120px; margin: 0 auto; padding: 22px 40px 30px; border-top: 1px solid rgba(255,255,255,0.14); display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 32px; font-size: 14.5px; color: #B9C7BD">
-<span>© 2026 Comfy Dhows Hotel. All Rights Reserved.</span><a href="#contact" style="color: #B9C7BD">Privacy Policy</a><a href="#contact" style="color: #B9C7BD">Terms &amp; Conditions</a>
+<span>© 2026 Comfy Dhows Hotel. All Rights Reserved.</span>
 </div>
 </footer>
 
@@ -412,7 +460,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </div>
 <p style="margin: 14px 0 0; font-size: 17px; line-height: 1.65; color: #4E4540">{{ xp.about }}</p>
 <dl class="xfacts"><div><dt>DURATION</dt><dd>{{ xp.dur }}</dd></div><div><dt>PRICE</dt><dd>{{ xp.price }}</dd></div><div><dt>BEST TIME</dt><dd>{{ xp.best }}</dd></div></dl>
-<p style="margin: 0; font-size: 12.5px; font-weight: 700; letter-spacing: 0.16em; color: #6B5F57">WHAT’S INCLUDED</p>
+<p style="margin: 0; font-size: 12.5px; font-weight: 600; letter-spacing: 0.16em; color: #6B5F57">WHAT’S INCLUDED</p>
 <ul class="xinc"><sc-for list="{{ xp.incl }}" as="i" hint-placeholder-count="3"><li>{{ i }}</li></sc-for></ul>
 <p style="margin: 10px 0 0; font-size: 15px; color: #6B5F57">{{ xp.note }}</p>
 <div class="xact">
@@ -445,14 +493,14 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </div>
 <sc-if value="{{ hasTripErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 15.5px">{{ tripErr }}</p></sc-if>
 <button type="button" class="bz" onClick="{{ sendTrip }}" disabled="{{ tripBusy }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 15.5px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">{{ tripBtn }}</button>
-<a href="{{ bookHref }}" style="display: flex; align-items: center; justify-content: center; margin-top: 10px; min-height: 50px; border: 1px solid #1F3A30; border-radius: 4px; color: #1F3A30; text-decoration: none; font-size: 14.5px; font-weight: 700; letter-spacing: 0.08em">BOOK A ROOM WITH THIS TRIP</a>
+<a href="{{ bookHref }}" style="display: flex; align-items: center; justify-content: center; margin-top: 10px; min-height: 50px; border: 1px solid #1F3A30; border-radius: 4px; color: #1F3A30; text-decoration: none; font-size: 14.5px; font-weight: 600; letter-spacing: 0.08em">BOOK A ROOM WITH THIS TRIP</a>
 </sc-if>
 <sc-if value="{{ tripDoneShow }}" hint-placeholder-val="{{ false }}">
 <div role="status" style="text-align: center; padding: 18px 0 6px">
 <p style="margin: 8px 0 6px; font-family: 'Fraunces', Georgia, serif; font-size: 24px">Your trip plan is with us</p>
 <p style="margin: 0 0 18px; font-size: 16px; color: #6B5F57">We’ll message you on WhatsApp at {{ tripPhone }} to confirm times and prices.</p>
-<a href="{{ bookHref }}" class="bz" style="display: flex; align-items: center; justify-content: center; min-height: 52px; margin-bottom: 10px; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 14.5px; font-weight: 700; letter-spacing: 0.08em">BOOK YOUR STAY</a>
-<a href="{{ tripWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 4px; border: 1px solid #1F3A30; color: #1F3A30; text-decoration: none; font-size: 14.5px; font-weight: 700; letter-spacing: 0.08em">ALSO MESSAGE US ON WHATSAPP</a>
+<a href="{{ bookHref }}" class="bz" style="display: flex; align-items: center; justify-content: center; min-height: 52px; margin-bottom: 10px; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; text-decoration: none; font-size: 14.5px; font-weight: 600; letter-spacing: 0.08em">BOOK YOUR STAY</a>
+<a href="{{ tripWaHref }}" target="_blank" rel="noopener" style="display: flex; align-items: center; justify-content: center; min-height: 50px; border-radius: 4px; border: 1px solid #1F3A30; color: #1F3A30; text-decoration: none; font-size: 14.5px; font-weight: 600; letter-spacing: 0.08em">ALSO MESSAGE US ON WHATSAPP</a>
 </div>
 </sc-if>
 </div>
@@ -470,8 +518,9 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <sc-if value="{{ tableForm }}" hint-placeholder-val="{{ true }}">
 <p style="margin: 4px 0 18px; font-size: 16px; color: #6B5F57">Lunch or dinner in the garden. Hotel guests and visitors welcome. <a href="menu" style="color: #8C6B3E; font-weight: 600">See the menu and choose dishes →</a></p>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Date<input type="date" min="{{ tToday }}" value="{{ tDate }}" onChange="{{ setTDate }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
+<sc-if value="{{ tTomorrow }}" hint-placeholder-val="{{ false }}"><p style="margin: 8px 0 0; font-size: 15px; color: #6B5F57">Today’s tables have finished, so this starts from tomorrow.</p></sc-if>
 <p style="margin: 18px 0 8px; font-size: 14.5px; font-weight: 600; color: #4E4540">Time</p>
-<div role="group" aria-label="Time" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
+<div role="group" aria-label="Time" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(56px, 1fr)); gap: 6px">
 <sc-for list="{{ times }}" as="t" hint-placeholder-count="5"><button type="button" class="chip" aria-pressed="{{ t.pressed }}" onClick="{{ t.pick }}" style="background: {{ t.bg }}; color: {{ t.fg }}; border-color: {{ t.bd }}">{{ t.t }}</button></sc-for>
 </div>
 <div style="display: flex; align-items: center; justify-content: space-between; margin: 18px 0 4px">
@@ -482,8 +531,8 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <button type="button" aria-label="More people" disabled="{{ tAtMax }}" onClick="{{ tMore }}" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #6B5F57; background: #FFFFFF; font-size: 20px; cursor: pointer">+</button>
 </span></div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px">
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" value="{{ tName }}" onChange="{{ setTName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" id="t-name" value="{{ tName }}" onChange="{{ setTName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" id="t-phone" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
 </div>
 <sc-if value="{{ hasTErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 15.5px">{{ tErr }}</p></sc-if>
 <button type="button" class="bz" onClick="{{ sendTable }}" disabled="{{ tSaving }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 15.5px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">{{ tBtn }}</button>
@@ -529,10 +578,34 @@ class Component extends DCLogic {
     this.state = { slide: 0, menuOpen: false, guestsOpen: false, adults: 2, children: 0, arrive: this.addDays(1), leave: this.addDays(3), email: '', emailError: '', subscribed: false };
     Object.assign(this.state, { exp: '', trip: this.loadTrip(), tripOpen: false, tripNote: '', tripName: '', tripPhone: '', tripErr: '', tripBusy: false, tripDone: false });
     Object.assign(this.state, { tableOpen: false, tDone: false, tDate: '', tTime: '', tPeople: 2, tName: '', tPhone: '', tErr: '', tSaving: false, tSaved: false });
+    this.loadStay();
     this.watchWa();
     this.watchScroll();
   }
-  addDays(n) { const d = new Date(); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); }
+  addDays(n) { return new Date(Date.now() + n * 86400000).toLocaleDateString('en-CA', { timeZone: 'Africa/Nairobi' }); }
+  focusOn(id) { setTimeout(() => { const el = document.getElementById(id); if (el) { el.focus({ preventScroll: true }); el.scrollIntoView({ block: 'center' }); } }, 30); }
+  sunset() {
+    // Worked out from the hotel's position and today's date (NOAA formula), shown in Kenya time.
+    const rad = Math.PI / 180, now = new Date(Date.now() + 3 * 3600000), day = Math.floor((now - Date.UTC(now.getUTCFullYear(), 0, 0)) / 86400000);
+    const g = 2 * Math.PI / 365 * (day - 1 + 0.25), lat = -3.6424 * rad, lon = 39.85;
+    const eq = 229.18 * (0.000075 + 0.001868 * Math.cos(g) - 0.032077 * Math.sin(g) - 0.014615 * Math.cos(2 * g) - 0.040849 * Math.sin(2 * g));
+    const dec = 0.006918 - 0.399912 * Math.cos(g) + 0.070257 * Math.sin(g) - 0.006758 * Math.cos(2 * g) + 0.000907 * Math.sin(2 * g) - 0.002697 * Math.cos(3 * g) + 0.00148 * Math.sin(3 * g);
+    const ha = Math.acos(Math.cos(90.833 * rad) / (Math.cos(lat) * Math.cos(dec)) - Math.tan(lat) * Math.tan(dec)) / rad;
+    const m = Math.round(720 - 4 * (lon - ha) - eq + 180);
+    return new Date(Date.UTC(2020, 0, 1, 0, m)).toLocaleTimeString(window.CDH_LOCALE === 'en-GB' || !window.CDH_LOCALE ? 'en-US' : window.CDH_LOCALE, { timeZone: 'UTC', hour: 'numeric', minute: '2-digit' });
+  }
+  shift(d, n) { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
+  tableTimes(day) {
+    // Hotel time: hide slots that have passed or are under 30 minutes away.
+    const all = ['12:30', '13:30', '19:00', '20:00', '21:00'];
+    if (day !== this.addDays(0)) return all;
+    const at = new Date(Date.now() + 30 * 60000), cut = at.toLocaleDateString('en-CA', { timeZone: 'Africa/Nairobi' }) !== day ? '99' : at.toLocaleTimeString('en-GB', { timeZone: 'Africa/Nairobi', hour: '2-digit', minute: '2-digit' });
+    return all.filter((t) => t >= cut);
+  }
+  loadStay() {
+    // Dates the guest picked earlier in this visit.
+    try { const t = JSON.parse(sessionStorage.getItem('cdh_stay') || 'null'); if (t && t.in >= this.addDays(0) && t.out > t.in) Object.assign(this.state, { arrive: t.in, leave: t.out, adults: t.adults || 2, children: t.children || 0, touched: true }); } catch (e) {}
+  }
   post(url, body) {
     return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
       .then((r) => r.json().catch(() => ({})).then((j) => { if (!r.ok) throw new Error(j.error || 'Request failed'); return j; }));
@@ -560,10 +633,12 @@ class Component extends DCLogic {
       try { navigator.sendBeacon('/api/enquiries', new Blob([body], { type: 'application/json' })); } catch (x) {}
     }, true);
   }
-  bookUrl(room) {
+  bookUrl(room, sure) {
     const s = this.state, p = new URLSearchParams();
-    if (s.arrive) p.set('in', s.arrive);
-    if (s.leave) p.set('out', s.leave);
+    if ((s.touched || sure) && s.arrive && s.leave) {
+      p.set('in', s.arrive); p.set('out', s.leave);
+      if (s.touched) try { sessionStorage.setItem('cdh_stay', JSON.stringify({ in: s.arrive, out: s.leave, adults: s.adults, children: s.children })); } catch (e) {}
+    }
     if (s.adults) p.set('adults', String(s.adults));
     if (s.children != null) p.set('children', String(s.children));
     if (room) p.set('room', room);
@@ -574,19 +649,19 @@ class Component extends DCLogic {
     // Hotel WhatsApp number, international format without + (e.g. 2547XXXXXXXX). Empty = links go to the contact section.
     const WHATSAPP = '254716114989';
     const wa = (t) => WHATSAPP ? 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t) : '#contact';
-    const d0 = new Date(); const iso = (d) => d.toISOString().slice(0, 10);
-    const tDate = s.tDate || iso(d0);
+    const firstDay = this.tableTimes(this.addDays(0)).length ? this.addDays(0) : this.addDays(1);
+    const tDate = s.tDate && s.tDate >= firstDay ? s.tDate : firstDay, slots = this.tableTimes(tDate), tTime = slots.includes(s.tTime) ? s.tTime : '';
     const nice = new Date(tDate + 'T12:00:00').toLocaleDateString(window.CDH_LOCALE||'en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
-    const summary = nice + ' · ' + (s.tTime || '') + ' · ' + s.tPeople + (s.tPeople === 1 ? ' person' : ' people');
+    const summary = nice + ' · ' + (tTime || '') + ' · ' + s.tPeople + (s.tPeople === 1 ? ' person' : ' people');
     return {
       toTopClick: (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); },
-      bookHref: this.bookUrl(''), waHref: wa('Hello Comfy Dhows, I have a question about a stay.'), waTarget: WHATSAPP ? '_blank' : '_self',
+      bookHref: this.bookUrl(''), findHref: this.bookUrl('', true), waHref: wa('Hello Comfy Dhows, I have a question about a stay.'), waTarget: WHATSAPP ? '_blank' : '_self',
       mapHref: 'https://www.google.com/maps/search/?api=1&query=Mnarani%2C%20Kilifi%2C%20Kenya',
       tableOpen: !!s.tableOpen, tableForm: !!s.tableOpen && !s.tDone, tableDone: !!s.tableOpen && !!s.tDone,
       openTable: () => this.setState({ tableOpen: true, menuOpen: false, tDone: false, tErr: '' }),
       closeTable: () => this.setState({ tableOpen: false }),
-      tToday: iso(d0), tDate, setTDate: (e) => this.setState({ tDate: e.target.value, tErr: '' }),
-      times: ['12:30', '13:30', '19:00', '20:00', '21:00'].map((t) => ({ t, pressed: s.tTime === t ? 'true' : 'false', bg: s.tTime === t ? '#8C6B3E' : '#FFFFFF', fg: s.tTime === t ? '#FFFFFF' : '#1F1A17', bd: s.tTime === t ? '#8C6B3E' : '#CDBFA9', pick: () => this.setState({ tTime: t, tErr: '' }) })),
+      tToday: firstDay, tTomorrow: firstDay !== this.addDays(0), tDate, setTDate: (e) => this.setState({ tDate: e.target.value, tErr: '' }),
+      times: slots.map((t) => ({ t, pressed: tTime === t ? 'true' : 'false', bg: tTime === t ? '#8C6B3E' : '#FFFFFF', fg: tTime === t ? '#FFFFFF' : '#1F1A17', bd: tTime === t ? '#8C6B3E' : '#CDBFA9', pick: () => this.setState({ tTime: t, tErr: '' }) })),
       tPeople: s.tPeople, tAtMin: s.tPeople <= 1, tAtMax: s.tPeople >= 12,
       tLess: () => this.setState({ tPeople: Math.max(1, s.tPeople - 1) }), tMore: () => this.setState({ tPeople: Math.min(12, s.tPeople + 1) }),
       tName: s.tName, setTName: (e) => this.setState({ tName: e.target.value, tErr: '' }),
@@ -594,11 +669,11 @@ class Component extends DCLogic {
       tErr: s.tErr, hasTErr: !!s.tErr, tSaved: !!s.tSaved, tNotSaved: !s.tSaved, tBtn: s.tSaving ? 'SENDING…' : 'REQUEST TABLE', tSaving: !!s.tSaving, tSummary: summary, hasWa: !!WHATSAPP,
       tWaHref: wa('Hello Comfy Dhows, I would like to book a table: ' + summary + '. Name: ' + s.tName + '.'),
       sendTable: () => {
-        if (!s.tTime) return this.setState({ tErr: 'Pick a time for your table.' });
-        if (!s.tName.trim()) return this.setState({ tErr: 'Add your name so we know who is coming.' });
-        if (s.tPhone.replace(/\D/g, '').length < 9) return this.setState({ tErr: 'Add a phone or WhatsApp number so we can confirm.' });
+        if (!tTime) return this.setState({ tErr: 'Pick a time for your table.' });
+        if (!s.tName.trim()) return this.setState({ tErr: 'Add your name so we know who is coming.' }, this.focusOn('t-name'));
+        if (s.tPhone.replace(/\D/g, '').length < 9) return this.setState({ tErr: 'Add a phone or WhatsApp number so we can confirm.' }, this.focusOn('t-phone'));
         this.setState({ tSaving: true, tErr: '' });
-        this.post('/api/tables', { date: tDate, time: s.tTime, people: s.tPeople, name: s.tName.trim(), phone: s.tPhone.trim() })
+        this.post('/api/tables', { date: tDate, time: tTime, people: s.tPeople, name: s.tName.trim(), phone: s.tPhone.trim() })
           .then(() => this.setState({ tSaving: false, tSaved: true, tDone: true }))
           .catch(() => this.setState({ tSaving: false, tSaved: false, tDone: true }));
       }
@@ -667,7 +742,7 @@ class Component extends DCLogic {
   renderVals() {
     const s = this.state;
     const iso = (d) => d.toISOString().slice(0, 10);
-    const today = iso(new Date());
+    const today = this.addDays(0);
     const nextDay = (d) => { const x = new Date(d + 'T12:00:00'); x.setDate(x.getDate() + 1); return iso(x); };
     const heroes = [
       { src: '/img/6a6cbb38f1bfd461aacada8cb987f3ed.jpg', alt: 'A thatched garden cottage beside a pool, framed by palms' },
@@ -698,7 +773,7 @@ class Component extends DCLogic {
     });
     return {
       ...this.quick(),
-      roomCards: roomCards.map((r) => this.priced(r)), experiences, ...this.tripVals(),
+      roomCards: roomCards.map((r) => ({ ...this.priced(r), bookHref: this.bookUrl(r.href.split('#')[1]) })), sunset: this.sunset(), experiences, ...this.tripVals(),
       heroImg: heroes[s.slide].src, heroAlt: heroes[s.slide].alt, slides,
       menuOpen: s.menuOpen, menuOpenStr: s.menuOpen ? 'true' : 'false',
       openMenu: () => this.setState({ menuOpen: true }), closeMenu: () => this.setState({ menuOpen: false }),
@@ -707,8 +782,8 @@ class Component extends DCLogic {
       counters: [counter('adults', 'Adults', 'Age 13 and over', 1, 4), counter('children', 'Children', 'Age 2 to 12', 0, 3)],
       guestsText: s.adults + (s.adults === 1 ? ' Adult, ' : ' Adults, ') + s.children + (s.children === 1 ? ' Child' : ' Children'),
       today, leaveMin, arrive: s.arrive, leave: s.leave,
-      setArrive: (e) => { const v = e.target.value; this.setState({ arrive: v, leave: s.leave && s.leave <= v ? '' : s.leave }); },
-      setLeave: (e) => this.setState({ leave: e.target.value }),
+      setArrive: (e) => { const v = e.target.value; if (v) this.setState({ arrive: v, leave: s.leave && s.leave > v ? s.leave : this.shift(v, 2), touched: true }); },
+      setLeave: (e) => { if (e.target.value) this.setState({ leave: e.target.value, touched: true }); },
       email: s.email, setEmail: (e) => this.setState({ email: e.target.value, emailError: '' }),
       subscribed: s.subscribed, notSubscribed: !s.subscribed,
       emailError: s.emailError, hasEmailError: !!s.emailError,

@@ -6,6 +6,10 @@
 <script>if(/github\.io$/.test(location.hostname))location.replace("https://comfy-dhows.comfy-dhows-preview.workers.dev/"+location.pathname.split("/").pop()+location.search);</script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&amp;family=Figtree:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link rel="preload" as="image" fetchpriority="high" imagesrcset="/img/4802df163bcf7e48a6ed22bf4b99735f-480.webp 480w, /img/4802df163bcf7e48a6ed22bf4b99735f-800.webp 800w, /img/4802df163bcf7e48a6ed22bf4b99735f-1200.webp 1200w, /img/4802df163bcf7e48a6ed22bf4b99735f-1800.webp 1800w" imagesizes="(max-width:820px) 160vw, 100vw">
 <meta name="description" content="Cocina de la costa swahili en el jardín de Comfy Dhows, Kilifi: biryani, pescado al curry de coco, gambas, nyama choma. Elige tus platos y reserva mesa. Visitantes bienvenidos.">
 <link rel="canonical" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/es/menu">
 <link rel="alternate" hreflang="en" href="https://comfy-dhows.comfy-dhows-preview.workers.dev/menu">
@@ -34,8 +38,6 @@
 <x-dc></x-dc>
 <template id="dc-tpl">
 <helmet>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&amp;family=Figtree:wght@400;500;600&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#FBF6EE;color:#1F1A17;font-family:'Figtree',system-ui,sans-serif}
 a{color:#8C6B3E}a:hover{color:#74572F}
@@ -48,7 +50,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible{o
 .dt::-webkit-calendar-picker-indicator{opacity:0;position:absolute;inset:0;width:100%;height:100%;cursor:pointer}
 summary{list-style:none;cursor:pointer}summary::-webkit-details-marker{display:none}details[open] .pm{transform:rotate(45deg)}.pm{transition:transform 400ms cubic-bezier(.2,.7,.2,1)}
 .rise{animation:rise 1000ms cubic-bezier(.2,.7,.2,1) both}.rise2{animation:rise 1000ms 150ms cubic-bezier(.2,.7,.2,1) both}
-@keyframes rise{from{opacity:0;transform:translateY(24px)}}
+@keyframes rise{from{transform:translateY(14px)}}
 @media (prefers-reduced-motion:reduce){.rise,.rise2{animation:none}.ph img,.pm{transition:none}}
 @media (max-width:1100px){.nav{display:none !important}}
 @media (max-width:600px){.logo span:first-of-type{font-size:26px !important}.bn{padding:0 16px !important}.bar label{border-right:0 !important;border-bottom:1px solid #E6DCCB}main section,footer>div{padding-left:20px !important;padding-right:20px !important}}
@@ -108,7 +110,7 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 .meal.morn{background:#FBF0DA}.meal.noon{background:#E7F0EA}.meal.eve{background:#18221E;color:#F4EEE6}.meal.day{background:#FBF6EE}
 .mban{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:44px;align-items:center;margin-bottom:20px}
 .mban img{display:block;width:100%;height:360px;object-fit:cover}
-.mtop{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:14.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.mtop{display:flex;align-items:center;flex-wrap:wrap;gap:10px;font-size:14.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
 .mico{flex:none;width:30px;height:30px;background:center/contain no-repeat}
 .morn .mico{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27%23A2701C%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M4%2022h24M9%2022a7%207%200%200114%200%27%2F%3E%3Cpath%20d%3D%27M16%208v4M7.5%2012.5l2.5%202.5M24.5%2012.5L22%2015M3%2017h3M26%2017h3%27%2F%3E%3C%2Fsvg%3E")}.noon .mico{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27%232F6B5A%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%3E%3Ccircle%20cx%3D%2716%27%20cy%3D%2716%27%20r%3D%275.5%27%2F%3E%3Cpath%20d%3D%27M16%203v4M16%2025v4M3%2016h4M25%2016h4M6.8%206.8l2.8%202.8M22.4%2022.4l2.8%202.8M6.8%2025.2l2.8-2.8M22.4%209.6l2.8-2.8%27%2F%3E%3C%2Fsvg%3E")}
 .eve .mico{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27%23D9B377%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M21%205.5A11%2011%200%201026.5%2021%209%209%200%200121%205.5z%27%2F%3E%3Cpath%20d%3D%27M25%207v4M23%209h4%27%2F%3E%3C%2Fsvg%3E")}.day .mico{background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%2032%2032%27%20fill%3D%27none%27%20stroke%3D%27%238C6B3E%27%20stroke-width%3D%271.6%27%20stroke-linecap%3D%27round%27%3E%3Cpath%20d%3D%27M7%2012h16v6a7%207%200%2001-7%207h-2a7%207%200%2001-7-7z%27%2F%3E%3Cpath%20d%3D%27M23%2014h2a3%203%200%20010%206h-2.5M11%204c-1%202%201%203%200%205M16%204c-1%202%201%203%200%205%27%2F%3E%3C%2Fsvg%3E")}
@@ -119,7 +121,7 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 .msw{margin:6px 0 0;font-family:'Fraunces',Georgia,serif;font-style:italic;font-weight:300;font-size:21px;opacity:.8}
 .mmood{margin:16px 0 0;max-width:470px;font-size:18px;line-height:1.65;color:#4E4540}
 .eve .mmood{color:#D4CBC0}
-.gname{margin:30px 0 2px;font-size:14.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase}
+.gname{margin:30px 0 2px;font-size:14.5px;font-weight:600;letter-spacing:.16em;text-transform:uppercase}
 .dishes{list-style:none;margin:0;padding:0}
 @media (min-width:900px){.dishes{display:grid;grid-template-columns:1fr 1fr;column-gap:56px}}
 .morn .dish{border-color:#EAD7AE}.noon .dish{border-color:#C9DBCF}
@@ -145,16 +147,16 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
 .dprice{text-align:right;white-space:nowrap}
 .dprice strong{display:block;font-size:18px;color:#1F1A17}
 .dact{grid-column:1 / -1;justify-self:end;margin-top:-6px}
-.add{min-height:44px;min-width:92px;padding:0 18px;border:1px solid #8C6B3E;border-radius:999px;background:#FFFFFF;color:#8C6B3E;font:inherit;font-size:14.5px;font-weight:700;letter-spacing:.08em;cursor:pointer}
+.add{min-height:44px;min-width:92px;padding:0 18px;border:1px solid #8C6B3E;border-radius:999px;background:#FFFFFF;color:#8C6B3E;font:inherit;font-size:14.5px;font-weight:600;letter-spacing:.08em;cursor:pointer}
 .add:hover{background:#8C6B3E;color:#FFFFFF}
 .step{display:inline-flex;align-items:center;gap:4px;border:1px solid #8C6B3E;border-radius:999px;background:#8C6B3E;color:#FFFFFF}
 .step button{width:44px;height:44px;border:0;border-radius:999px;background:none;color:#FFFFFF;font-size:20px;cursor:pointer}
-.step span{min-width:18px;text-align:center;font-weight:700}
+.step span{min-width:18px;text-align:center;font-weight:600}
 .tray{position:fixed;left:0;right:0;bottom:0;z-index:41;background:#1F1A17;color:#FFFFFF;box-shadow:0 -10px 30px rgba(31,26,23,.25)}
 .tray>div{max-width:1120px;margin:0 auto;padding:12px 40px;display:flex;align-items:center;gap:16px}
 .tray .tsum{flex:1;min-width:0;font-size:16.5px;line-height:1.35}
 .tray .tsum span{display:block;font-size:14px;color:#D9CFC2}
-.tray button.go{min-height:50px;padding:0 22px;border:0;border-radius:4px;background:#8C6B3E;color:#FFFFFF;font:inherit;font-size:14.5px;font-weight:700;letter-spacing:.08em;cursor:pointer;white-space:nowrap}
+.tray button.go{min-height:50px;padding:0 22px;border:0;border-radius:4px;background:#8C6B3E;color:#FFFFFF;font:inherit;font-size:14.5px;font-weight:600;letter-spacing:.08em;cursor:pointer;white-space:nowrap}
 .tray button.clr{min-height:44px;padding:0 8px;border:0;background:none;color:#D9CFC2;font:inherit;font-size:14.5px;text-decoration:underline;cursor:pointer}
 .has-tray footer{padding-bottom:80px}
 .picks{margin:0 0 16px;padding:14px 16px;background:#FBF6EE;border:1px solid #E6DCCB}
@@ -173,11 +175,22 @@ footer>div:last-child a{display:inline-block;padding:10px 0}
   .totop{display:none}
   .mhero{height:auto !important;padding-bottom:36px}
 }
+/* phone pass: shorter page, bigger targets */
+[role=dialog]:focus{outline:none}
+html.modal{overflow:hidden}
+.fl a{padding:11px 0}
+@media (max-width:600px){
+.hp .hw{padding-top:28px !important}
+footer>div:first-of-type{gap:32px 20px !important;padding-top:44px !important}
+footer>div:first-of-type>div:nth-child(2),footer>div:first-of-type>div:nth-child(3){flex:1 1 130px !important}
+}
+@media (max-width:820px){.cue{display:none}}
+@media (min-width:821px){.mhero{height:auto !important;min-height:460px;padding-bottom:34px}}
 .lang{position:relative;display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 12px;border:1px solid rgba(255,255,255,.55);border-radius:999px;color:#FFFFFF;font-size:12px;font-weight:600;letter-spacing:.08em;cursor:pointer;flex:none;margin-left:auto}
 .lang select{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer;font-size:16px}
 .lang:focus-within{outline:2px solid #0E5A69;outline-offset:3px}
 html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
-@media (max-width:600px){.lang{height:40px;padding:0 10px;gap:4px}}
+@media (max-width:600px){.lang{padding:0 10px;gap:4px}}
 </style>
 <!-- type-scale-2 --></helmet>
 <div class="{{ wrapClass }}" style="background: #FBF6EE; color: #1F1A17; font-family: 'Figtree', system-ui, sans-serif; font-size: 17px; line-height: 1.6">
@@ -207,7 +220,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <button type="button" class="hbm" aria-label="Open menu" aria-expanded="{{ menuOpenStr }}" onClick="{{ openMenu }}" style="width: 46px; height: 46px; border: 0; background: none; color: #FFFFFF; cursor: pointer; display: inline-flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M3 6.5h18M3 12h18M3 17.5h18"></path></svg></button>
 </div>
 </header>
-<div style="position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; padding: 48px clamp(20px, 3vw, 40px) 0 clamp(20px, 6.3vw, 91px)">
+<div class="hw" style="position: relative; z-index: 2; max-width: 1320px; margin: 0 auto; padding: 48px clamp(20px, 3vw, 40px) 0 clamp(20px, 6.3vw, 91px)">
 <nav aria-label="Breadcrumb" class="rise" style="margin: 0 0 14px; font-size: 13.5px; font-weight: 500; letter-spacing: 0.2em; color: #F1EAE0"><a href="./" class="bc" style="color: #FFFFFF; text-decoration: none">HOME</a><span aria-hidden="true" style="margin: 0 12px; opacity: 0.7">/</span><span aria-current="page">MENU</span></nav>
 <h1 class="rise2" style="margin: 0; font-family: 'Fraunces', Georgia, serif; font-weight: 300; font-size: clamp(44px, 5vw, 72px); line-height: 1.02; letter-spacing: -0.02em; color: #FFFFFF">Our menu</h1>
 <p class="rise2" style="margin: 16px 0 0; max-width: 470px; font-size: 18px; line-height: 1.6; color: #F1EAE0">Swahili coast cooking, served in the garden. Pick your dishes now and we’ll have them ready, or just book a table.</p>
@@ -296,13 +309,8 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <span style="font-size: 12px; font-weight: 500; letter-spacing: 0.5em; margin-top: 7px; padding-left: 0.5em">KILIFI</span></div>
 <p style="margin: 22px 0 6px; max-width: 300px; font-size: 15.5px; line-height: 1.7">A boutique garden hotel at Mnarani, Kilifi: calm rooms, a palm-shaded pool and warm Swahili-coast hospitality.</p>
 <p style="margin: 0 0 22px; font-size: 15.5px; line-height: 1.7">WhatsApp <a href="https://wa.me/254716114989" target="_blank" rel="noopener" style="color: inherit">+254 716 114 989</a><br><a href="contact" style="color: #FFFFFF">Send us a message</a></p>
-<div style="display: flex; gap: 6px">
-<a href="#contact" aria-label="Facebook" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M14 8h3V4h-3a4 4 0 00-4 4v3H7v4h3v6h4v-6h3l1-4h-4V8z"></path></svg></a>
-<a href="#contact" aria-label="Instagram" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3.5" y="3.5" width="17" height="17" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle cx="17.3" cy="6.7" r="0.6" fill="currentColor"></circle></svg></a>
-<a href="https://wa.me/254716114989" target="_blank" rel="noopener" aria-label="WhatsApp" style="width: 44px; height: 44px; display: inline-flex; align-items: center; justify-content: center; color: #FFFFFF"><svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20l1.3-4A8 8 0 1112 20a8 8 0 01-3.9-1z"></path></svg></a>
 </div>
-</div>
-<div style="flex: 1 1 150px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="./">Home</a><a href="rooms">Rooms &amp; Suites</a><a href="menu">Menu</a><a href="./#experiences">Experiences</a><a href="book">Book a Stay</a><a href="#contact">Contact</a></p></div>
+<div style="flex: 1 1 150px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">QUICK LINKS</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="./">Home</a><a href="rooms">Rooms &amp; Suites</a><a href="menu">Menu</a><a href="./#experiences">Experiences</a><a href="book">Book a Stay</a><a href="contact">Contact</a></p></div>
 <div style="flex: 1 1 170px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">GUEST INFORMATION</p><p class="fl" style="margin: 0; display: flex; flex-direction: column; gap: 10px; font-size: 15.5px"><a href="directions">How to Get Here</a><a href="#faq">FAQ</a><a href="#faq">House Rules</a><a href="#faq">Cancellation Policy</a></p></div>
 <div style="flex: 1.5 1 280px"><p style="margin: 0 0 20px; font-size: 13.5px; font-weight: 600; letter-spacing: 0.2em; color: #FFFFFF">STAY IN THE LOOP</p><p style="margin: 0 0 18px; font-size: 15.5px; line-height: 1.6">Subscribe to receive special offers and Kilifi news.</p>
 <sc-if value="{{ subscribed }}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 0; padding: 14px 16px; border: 1px solid rgba(255,255,255,0.35); font-size: 15.5px; color: #FFFFFF">Asante! You’re on the list.</p></sc-if>
@@ -316,7 +324,7 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </div>
 </div>
 <div style="max-width: 1120px; margin: 0 auto; padding: 22px 40px 30px; border-top: 1px solid rgba(255,255,255,0.14); display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 12px 32px; font-size: 14.5px; color: #B9C7BD">
-<span>© 2026 Comfy Dhows Hotel. All Rights Reserved.</span><a href="#contact" style="color: #B9C7BD">Privacy Policy</a><a href="#contact" style="color: #B9C7BD">Terms &amp; Conditions</a>
+<span>© 2026 Comfy Dhows Hotel. All Rights Reserved.</span>
 </div>
 </footer>
 
@@ -339,11 +347,12 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 </div>
 <sc-if value="{{ tableForm }}" hint-placeholder-val="{{ true }}">
 <p style="margin: 4px 0 18px; font-size: 16px; color: #6B5F57">Lunch or dinner in the garden. Hotel guests and visitors welcome.</p>
-<sc-if value="{{ hasPicks }}" hint-placeholder-val="{{ false }}"><div class="picks"><p style="margin: 0; font-size: 13.5px; font-weight: 700; letter-spacing: 0.14em; color: #6B5F57">YOUR DISHES</p><ul><sc-for list="{{ picks }}" as="p" hint-placeholder-count="2"><li><span>{{ p.qty }} × {{ p.name }}</span><span>KES {{ p.lineText }}</span></li></sc-for></ul><p style="margin: 0; font-size: 15.5px; font-weight: 600">Total KES {{ pickTotal }} <span style="font-weight: 400; color: #6B5F57">≈ US${{ pickUsd }} · pay at the hotel</span></p></div></sc-if>
+<sc-if value="{{ hasPicks }}" hint-placeholder-val="{{ false }}"><div class="picks"><p style="margin: 0; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em; color: #6B5F57">YOUR DISHES</p><ul><sc-for list="{{ picks }}" as="p" hint-placeholder-count="2"><li><span>{{ p.qty }} × {{ p.name }}</span><span>KES {{ p.lineText }}</span></li></sc-for></ul><p style="margin: 0; font-size: 15.5px; font-weight: 600">Total KES {{ pickTotal }} <span style="font-weight: 400; color: #6B5F57">≈ US${{ pickUsd }} · pay at the hotel</span></p></div></sc-if>
 <sc-if value="{{ noPicks }}" hint-placeholder-val="{{ true }}"><p style="margin: -8px 0 16px; font-size: 15.5px; color: #6B5F57">No dishes chosen yet. That’s fine: order when you arrive, or close this and tap <strong>Add</strong> on the menu.</p></sc-if>
 <label style="display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Date<input type="date" min="{{ tToday }}" value="{{ tDate }}" onChange="{{ setTDate }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px; background: #FFFFFF"></label>
+<sc-if value="{{ tTomorrow }}" hint-placeholder-val="{{ false }}"><p style="margin: 8px 0 0; font-size: 15px; color: #6B5F57">Today’s tables have finished, so this starts from tomorrow.</p></sc-if>
 <p style="margin: 18px 0 8px; font-size: 14.5px; font-weight: 600; color: #4E4540">Time</p>
-<div role="group" aria-label="Time" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
+<div role="group" aria-label="Time" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(56px, 1fr)); gap: 6px">
 <sc-for list="{{ times }}" as="t" hint-placeholder-count="5"><button type="button" class="chip" aria-pressed="{{ t.pressed }}" onClick="{{ t.pick }}" style="background: {{ t.bg }}; color: {{ t.fg }}; border-color: {{ t.bd }}">{{ t.t }}</button></sc-for>
 </div>
 <div style="display: flex; align-items: center; justify-content: space-between; margin: 18px 0 4px">
@@ -354,8 +363,8 @@ html.scrolled header.site .lang{color:#1F1A17;border-color:#D9CCB8}
 <button type="button" aria-label="More people" disabled="{{ tAtMax }}" onClick="{{ tMore }}" style="width: 44px; height: 44px; border-radius: 999px; border: 1px solid #6B5F57; background: #FFFFFF; font-size: 20px; cursor: pointer">+</button>
 </span></div>
 <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px">
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" value="{{ tName }}" onChange="{{ setTName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
-<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Name<input type="text" autocomplete="name" id="t-name" value="{{ tName }}" onChange="{{ setTName }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
+<label style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 6px; font-size: 14.5px; font-weight: 600; color: #4E4540">Phone or WhatsApp<input type="tel" autocomplete="tel" inputmode="tel" placeholder="+254" id="t-phone" value="{{ tPhone }}" onChange="{{ setTPhone }}" style="min-height: 50px; padding: 0 14px; border: 1px solid #CDBFA9; border-radius: 4px; font: inherit; font-size: 17px"></label>
 </div>
 <sc-if value="{{ hasTErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin: 14px 0 0; padding: 10px 14px; background: #F7E3DC; color: #8F2A10; font-size: 15.5px">{{ tErr }}</p></sc-if>
 <button type="button" class="bz" onClick="{{ sendTable }}" disabled="{{ tSaving }}" style="margin-top: 20px; width: 100%; min-height: 54px; border: 0; border-radius: 4px; background: #8C6B3E; color: #FFFFFF; font: inherit; font-size: 15.5px; font-weight: 600; letter-spacing: 0.08em; cursor: pointer">{{ tBtn }}</button>
@@ -404,7 +413,20 @@ class Component extends DCLogic {
     this.watchWa();
     this.watchScroll();
   }
-  addDays(n) { const d = new Date(); d.setDate(d.getDate() + n); return d.toISOString().slice(0, 10); }
+  addDays(n) { return new Date(Date.now() + n * 86400000).toLocaleDateString('en-CA', { timeZone: 'Africa/Nairobi' }); }
+  focusOn(id) { setTimeout(() => { const el = document.getElementById(id); if (el) { el.focus({ preventScroll: true }); el.scrollIntoView({ block: 'center' }); } }, 30); }
+  shift(d, n) { const x = new Date(d + 'T12:00:00Z'); x.setUTCDate(x.getUTCDate() + n); return x.toISOString().slice(0, 10); }
+  tableTimes(day) {
+    // Hotel time: hide slots that have passed or are under 30 minutes away.
+    const all = ['12:30', '13:30', '19:00', '20:00', '21:00'];
+    if (day !== this.addDays(0)) return all;
+    const at = new Date(Date.now() + 30 * 60000), cut = at.toLocaleDateString('en-CA', { timeZone: 'Africa/Nairobi' }) !== day ? '99' : at.toLocaleTimeString('en-GB', { timeZone: 'Africa/Nairobi', hour: '2-digit', minute: '2-digit' });
+    return all.filter((t) => t >= cut);
+  }
+  loadStay() {
+    // Dates the guest picked earlier in this visit.
+    try { const t = JSON.parse(sessionStorage.getItem('cdh_stay') || 'null'); if (t && t.in >= this.addDays(0) && t.out > t.in) Object.assign(this.state, { arrive: t.in, leave: t.out, adults: t.adults || 2, children: t.children || 0, touched: true }); } catch (e) {}
+  }
   post(url, body) {
     return fetch(url, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) })
       .then((r) => r.json().catch(() => ({})).then((j) => { if (!r.ok) throw new Error(j.error || 'Request failed'); return j; }));
@@ -432,10 +454,12 @@ class Component extends DCLogic {
       try { navigator.sendBeacon('/api/enquiries', new Blob([body], { type: 'application/json' })); } catch (x) {}
     }, true);
   }
-  bookUrl(room) {
+  bookUrl(room, sure) {
     const s = this.state, p = new URLSearchParams();
-    if (s.arrive) p.set('in', s.arrive);
-    if (s.leave) p.set('out', s.leave);
+    if ((s.touched || sure) && s.arrive && s.leave) {
+      p.set('in', s.arrive); p.set('out', s.leave);
+      if (s.touched) try { sessionStorage.setItem('cdh_stay', JSON.stringify({ in: s.arrive, out: s.leave, adults: s.adults, children: s.children })); } catch (e) {}
+    }
     if (s.adults) p.set('adults', String(s.adults));
     if (s.children != null) p.set('children', String(s.children));
     if (room) p.set('room', room);
@@ -446,10 +470,10 @@ class Component extends DCLogic {
     // Hotel WhatsApp number, international format without + (e.g. 2547XXXXXXXX). Empty = links go to the contact section.
     const WHATSAPP = '254716114989';
     const wa = (t) => WHATSAPP ? 'https://wa.me/' + WHATSAPP + '?text=' + encodeURIComponent(t) : '#contact';
-    const d0 = new Date(); const iso = (d) => d.toISOString().slice(0, 10);
-    const tDate = s.tDate || iso(d0);
+    const firstDay = this.tableTimes(this.addDays(0)).length ? this.addDays(0) : this.addDays(1);
+    const tDate = s.tDate && s.tDate >= firstDay ? s.tDate : firstDay, slots = this.tableTimes(tDate), tTime = slots.includes(s.tTime) ? s.tTime : '';
     const nice = new Date(tDate + 'T12:00:00').toLocaleDateString(window.CDH_LOCALE||'en-GB', { weekday: 'short', day: 'numeric', month: 'short' });
-    const summary = nice + ' · ' + (s.tTime || '') + ' · ' + s.tPeople + (s.tPeople === 1 ? ' person' : ' people');
+    const summary = nice + ' · ' + (tTime || '') + ' · ' + s.tPeople + (s.tPeople === 1 ? ' person' : ' people');
     return {
       toTopClick: (e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); },
       bookHref: this.bookUrl(''), waHref: wa('Hello Comfy Dhows, I have a question about a stay.'), waTarget: WHATSAPP ? '_blank' : '_self',
@@ -457,8 +481,8 @@ class Component extends DCLogic {
       tableOpen: !!s.tableOpen, tableForm: !!s.tableOpen && !s.tDone, tableDone: !!s.tableOpen && !!s.tDone,
       openTable: () => this.setState({ tableOpen: true, menuOpen: false, tDone: false, tErr: '' }),
       closeTable: () => { const done = s.tDone && s.tSaved; if (done) { try { sessionStorage.removeItem('cdh_picks'); } catch (e) {} } this.setState(done ? { tableOpen: false, picks: {} } : { tableOpen: false }); },
-      tToday: iso(d0), tDate, setTDate: (e) => this.setState({ tDate: e.target.value, tErr: '' }),
-      times: ['12:30', '13:30', '19:00', '20:00', '21:00'].map((t) => ({ t, pressed: s.tTime === t ? 'true' : 'false', bg: s.tTime === t ? '#8C6B3E' : '#FFFFFF', fg: s.tTime === t ? '#FFFFFF' : '#1F1A17', bd: s.tTime === t ? '#8C6B3E' : '#CDBFA9', pick: () => this.setState({ tTime: t, tErr: '' }) })),
+      tToday: firstDay, tTomorrow: firstDay !== this.addDays(0), tDate, setTDate: (e) => this.setState({ tDate: e.target.value, tErr: '' }),
+      times: slots.map((t) => ({ t, pressed: tTime === t ? 'true' : 'false', bg: tTime === t ? '#8C6B3E' : '#FFFFFF', fg: tTime === t ? '#FFFFFF' : '#1F1A17', bd: tTime === t ? '#8C6B3E' : '#CDBFA9', pick: () => this.setState({ tTime: t, tErr: '' }) })),
       tPeople: s.tPeople, tAtMin: s.tPeople <= 1, tAtMax: s.tPeople >= 12,
       tLess: () => this.setState({ tPeople: Math.max(1, s.tPeople - 1) }), tMore: () => this.setState({ tPeople: Math.min(12, s.tPeople + 1) }),
       tName: s.tName, setTName: (e) => this.setState({ tName: e.target.value, tErr: '' }),
@@ -466,11 +490,11 @@ class Component extends DCLogic {
       tErr: s.tErr, hasTErr: !!s.tErr, tSaved: !!s.tSaved, tNotSaved: !s.tSaved, tBtn: s.tSaving ? 'SENDING…' : 'REQUEST TABLE', tSaving: !!s.tSaving, tSummary: summary, hasWa: !!WHATSAPP,
       tWaHref: wa('Hello Comfy Dhows, I would like to book a table: ' + summary + '. Name: ' + s.tName + '.' + this.pickText()),
       sendTable: () => {
-        if (!s.tTime) return this.setState({ tErr: 'Pick a time for your table.' });
-        if (!s.tName.trim()) return this.setState({ tErr: 'Add your name so we know who is coming.' });
-        if (s.tPhone.replace(/\D/g, '').length < 9) return this.setState({ tErr: 'Add a phone or WhatsApp number so we can confirm.' });
+        if (!tTime) return this.setState({ tErr: 'Pick a time for your table.' });
+        if (!s.tName.trim()) return this.setState({ tErr: 'Add your name so we know who is coming.' }, this.focusOn('t-name'));
+        if (s.tPhone.replace(/\D/g, '').length < 9) return this.setState({ tErr: 'Add a phone or WhatsApp number so we can confirm.' }, this.focusOn('t-phone'));
         this.setState({ tSaving: true, tErr: '' });
-        this.post('/api/tables', { date: tDate, time: s.tTime, people: s.tPeople, name: s.tName.trim(), phone: s.tPhone.trim(), meals: this.pickList().map((p) => ({ name: p.name, qty: p.qty, price: p.price })) })
+        this.post('/api/tables', { date: tDate, time: tTime, people: s.tPeople, name: s.tName.trim(), phone: s.tPhone.trim(), meals: this.pickList().map((p) => ({ name: p.name, qty: p.qty, price: p.price })) })
           .then(() => this.setState({ tSaving: false, tSaved: true, tDone: true }))
           .catch(() => this.setState({ tSaving: false, tSaved: false, tDone: true }));
       }
@@ -479,7 +503,7 @@ class Component extends DCLogic {
 
   menuData() {
     // Generic dishes and prices (KES) until the hotel sends its own menu.
-    return [{"id":"breakfast","name":"Breakfast","sw":"Kiamsha kinywa","time":"Served 7–10 am","from":7,"to":10,"theme":"morn","img":"/img/69f3d0668abd38b51999cb36dc49fad2.jpg","alt":"The veranda in soft morning light, set for breakfast","mood":"Slow mornings on the veranda: fresh chai, warm mandazi and fruit from the coast. Included for hotel guests; visitors welcome.","groups":[{"name":"","items":[["full-breakfast","Full Swahili breakfast","Mandazi, eggs your way, sausages, grilled tomato, fresh fruit and a pot of chai.",900,["House favourite"]],["mandazi-chai","Mandazi and chai","Warm coconut doughnuts with spiced Kenyan tea.",350,["Vegetarian"]],["vitumbua","Vitumbua","Little Swahili coconut rice cakes, golden and soft, with honey.",400,["Vegetarian"]],["omelette","Spanish omelette","Eggs with onion, peppers and tomato, toast on the side.",600,["Vegetarian"]],["fruit-plate","Fresh fruit plate","Mango, pawpaw, pineapple and passion fruit, as the season brings.",500,["Vegan"]],["coffee","Kenyan coffee","Freshly brewed, black or white.",250,[]]]}]},{"id":"lunch","name":"Lunch","sw":"Chakula cha mchana","time":"Served 12–3 pm","from":12,"to":15,"theme":"noon","img":"/img/6a6cbb38f1bfd461aacada8cb987f3ed.jpg","alt":"Loungers and a shaded umbrella beside the garden pool","mood":"Light, bright plates by the pool. Coast salads, crisp samosas and Lamu-style biryani, with a cold juice on the side.","groups":[{"name":"Light bites","items":[["samosas","Samosas (3)","Beef or vegetable, with tamarind dip.",450,[]],["bhajia","Bhajia","Crisp spiced potato fritters with chilli and lime.",400,["Vegetarian","Spicy"]],["kachumbari","Kachumbari salad","Tomato, red onion, coriander and a little chilli.",300,["Vegan"]],["wings","Pili pili chicken wings","Grilled with chilli and honey.",750,["Spicy"]]]},{"name":"Lunch plates","items":[["biryani","Chicken biryani","Lamu-style spiced rice with raita and kachumbari.",1250,[]],["pilau","Beef pilau","Slow-cooked spiced rice with tender beef.",1100,[]],["maharagwe","Coconut bean curry","Red beans simmered in coconut milk, with chapati.",750,["Vegetarian"]],["burger","Beef burger","Toasted bun, cheese, pickles and fries.",1050,[]]]}]},{"id":"dinner","name":"Dinner","sw":"Chakula cha jioni","time":"Served 6:30–10 pm","from":18.5,"to":22,"theme":"eve","img":"/img/ab8960e259542de9f3dae45fafbb704b.jpg","alt":"The pool and garden lit up with warm lights in the evening","mood":"Lantern-lit evenings in the garden. Seafood and nyama choma off the charcoal grill, slow Swahili curries and something sweet to finish.","groups":[{"name":"From the charcoal grill","items":[["prawns","Grilled prawns","Garlic, lime and pili pili butter, with chips or rice.",2200,[]],["snapper","Whole grilled snapper","With coconut rice and kachumbari.",1900,[]],["nyama-choma","Nyama choma (500 g)","Goat grilled slowly over charcoal, with ugali and kachumbari.",1400,[]]]},{"name":"Swahili classics","items":[["samaki-kupaka","Fish in coconut curry","Catch of the day in a tamarind and coconut sauce (samaki wa kupaka).",1450,["House favourite"]],["kuku-kupaka","Chicken in coconut sauce","Charcoal-grilled chicken in a creamy coconut and lime sauce (kuku wa kupaka).",1300,[]]]},{"name":"To finish","items":[["sorbet","Mango sorbet","Made with ripe coast mangoes.",450,["Vegan"]],["rice-pudding","Coconut rice pudding","With cardamom and a little cinnamon.",450,["Vegetarian"]],["fruit-salad","Fruit salad","Seasonal fruit with honey yoghurt.",400,["Vegetarian"]]]}]},{"id":"drinks","name":"Drinks","sw":"","time":"All day","theme":"day","img":"","alt":"","mood":"Fresh juices, Kenyan coffee and cold drinks by the pool. Alcohol served to guests 18 and over.","groups":[{"name":"","items":[["passion","Fresh passion juice","Squeezed to order.",300,["Vegan"]],["dawa","Dawa cocktail","Vodka, lime and honey, muddled over ice.",700,[]],["tusker","Tusker lager","Cold, 500 ml.",350,[]],["soda","Soda or water","Coke, Fanta, Sprite or still water.",150,["Vegan"]]]}]},{"id":"kids","name":"For children","sw":"","time":"Lunch and dinner","theme":"day","img":"","alt":"","mood":"Smaller, milder plates for under-12s.","groups":[{"name":"","items":[["kids-chicken","Chicken and chips","Grilled chicken pieces with fries.",650,[]],["kids-fish","Fish fingers and chips","With a little tomato sauce.",650,[]],["kids-pasta","Pasta with tomato sauce","Simple and mild.",550,["Vegetarian"]]]}]}];
+    return [{"id":"breakfast","name":"Breakfast","sw":"Kiamsha kinywa","time":"Served 7–10 am","from":7,"to":10,"theme":"morn","img":"/img/69f3d0668abd38b51999cb36dc49fad2.jpg","alt":"A wooden veranda with chairs looking out over green trees","mood":"Slow mornings on the veranda: fresh chai, warm mandazi and fruit from the coast. Included for hotel guests; visitors welcome.","groups":[{"name":"","items":[["full-breakfast","Full Swahili breakfast","Mandazi, eggs your way, sausages, grilled tomato, fresh fruit and a pot of chai.",900,["House favourite"]],["mandazi-chai","Mandazi and chai","Warm coconut doughnuts with spiced Kenyan tea.",350,["Vegetarian"]],["vitumbua","Vitumbua","Little Swahili coconut rice cakes, golden and soft, with honey.",400,["Vegetarian"]],["omelette","Spanish omelette","Eggs with onion, peppers and tomato, toast on the side.",600,["Vegetarian"]],["fruit-plate","Fresh fruit plate","Mango, pawpaw, pineapple and passion fruit, as the season brings.",500,["Vegan"]],["coffee","Kenyan coffee","Freshly brewed, black or white.",250,[]]]}]},{"id":"lunch","name":"Lunch","sw":"Chakula cha mchana","time":"Served 12–3 pm","from":12,"to":15,"theme":"noon","img":"/img/6a6cbb38f1bfd461aacada8cb987f3ed.jpg","alt":"Loungers and a shaded umbrella beside the garden pool","mood":"Light, bright plates by the pool. Coast salads, crisp samosas and Lamu-style biryani, with a cold juice on the side.","groups":[{"name":"Light bites","items":[["samosas","Samosas (3)","Beef or vegetable, with tamarind dip.",450,[]],["bhajia","Bhajia","Crisp spiced potato fritters with chilli and lime.",400,["Vegetarian","Spicy"]],["kachumbari","Kachumbari salad","Tomato, red onion, coriander and a little chilli.",300,["Vegan"]],["wings","Pili pili chicken wings","Grilled with chilli and honey.",750,["Spicy"]]]},{"name":"Lunch plates","items":[["biryani","Chicken biryani","Lamu-style spiced rice with raita and kachumbari.",1250,[]],["pilau","Beef pilau","Slow-cooked spiced rice with tender beef.",1100,[]],["maharagwe","Coconut bean curry","Red beans simmered in coconut milk, with chapati.",750,["Vegetarian"]],["burger","Beef burger","Toasted bun, cheese, pickles and fries.",1050,[]]]}]},{"id":"dinner","name":"Dinner","sw":"Chakula cha jioni","time":"Served 6:30–10 pm","from":18.5,"to":22,"theme":"eve","img":"/img/ab8960e259542de9f3dae45fafbb704b.jpg","alt":"The pool and garden lit up with warm lights in the evening","mood":"Lantern-lit evenings in the garden. Seafood and nyama choma off the charcoal grill, slow Swahili curries and something sweet to finish.","groups":[{"name":"From the charcoal grill","items":[["prawns","Grilled prawns","Garlic, lime and pili pili butter, with chips or rice.",2200,[]],["snapper","Whole grilled snapper","With coconut rice and kachumbari.",1900,[]],["nyama-choma","Nyama choma (500 g)","Goat grilled slowly over charcoal, with ugali and kachumbari.",1400,[]]]},{"name":"Swahili classics","items":[["samaki-kupaka","Fish in coconut curry","Catch of the day in a tamarind and coconut sauce (samaki wa kupaka).",1450,["House favourite"]],["kuku-kupaka","Chicken in coconut sauce","Charcoal-grilled chicken in a creamy coconut and lime sauce (kuku wa kupaka).",1300,[]]]},{"name":"To finish","items":[["sorbet","Mango sorbet","Made with ripe coast mangoes.",450,["Vegan"]],["rice-pudding","Coconut rice pudding","With cardamom and a little cinnamon.",450,["Vegetarian"]],["fruit-salad","Fruit salad","Seasonal fruit with honey yoghurt.",400,["Vegetarian"]]]}]},{"id":"drinks","name":"Drinks","sw":"","time":"All day","theme":"day","img":"","alt":"","mood":"Fresh juices, Kenyan coffee and cold drinks by the pool. Alcohol served to guests 18 and over.","groups":[{"name":"","items":[["passion","Fresh passion juice","Squeezed to order.",300,["Vegan"]],["dawa","Dawa cocktail","Vodka, lime and honey, muddled over ice.",700,[]],["tusker","Tusker lager","Cold, 500 ml.",350,[]],["soda","Soda or water","Coke, Fanta, Sprite or still water.",150,["Vegan"]]]}]},{"id":"kids","name":"For children","sw":"","time":"Lunch and dinner","theme":"day","img":"","alt":"","mood":"Smaller, milder plates for under-12s.","groups":[{"name":"","items":[["kids-chicken","Chicken and chips","Grilled chicken pieces with fries.",650,[]],["kids-fish","Fish fingers and chips","With a little tomato sauce.",650,[]],["kids-pasta","Pasta with tomato sauce","Simple and mild.",550,["Vegetarian"]]]}]}];
   }
   pickList() {
     const s = this.state, out = [];

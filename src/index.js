@@ -181,6 +181,7 @@ async function createTable(req, env) {
   const people = Math.max(1, Math.min(12, parseInt(d.people, 10) || 0));
   if (!isDate(date) || date < today()) return bad("Check the date.");
   if (!/^\d{2}:\d{2}$/.test(time)) return bad("Pick a time.");
+  if (date === today() && time < new Date(Date.now() + 3 * 3600 * 1000).toISOString().slice(11, 16)) return bad("That time has passed. Pick a later one.");
   if (!name || digits(phone).length < 9) return bad("Add your name and phone.");
   // Dishes picked on the menu page: a pre-order request, paid at the hotel. Kept short and plain.
   const meals = (Array.isArray(d.meals) ? d.meals : []).slice(0, 30).map((m) => ({
